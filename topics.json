@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "nuclear-submarine",
+  "topic": "How a Nuclear Submarine Works",
+  "angle": "hull, reactor, propulsion, air and water, sonar, diving and surfacing, life aboard for months",
+  "status": "todo"
+ },
+ {
+  "slug": "f1-engine",
+  "topic": "Inside a Formula 1 Engine",
+  "angle": "the hybrid power unit: turbo, combustion, MGU-K, MGU-H, energy store, cooling, 15,000 rpm",
+  "status": "todo"
+ },
+ {
+  "slug": "hoover-dam",
+  "topic": "How the Hoover Dam Was Built and How It Works",
+  "angle": "diverting the Colorado, pouring concrete, cooling pipes, turbines, spillways, power to millions",
+  "status": "todo"
+ },
+ {
+  "slug": "aircraft-carrier",
+  "topic": "How an Aircraft Carrier Works",
+  "angle": "flight deck, catapults, arresting wires, reactors, the crew city below deck",
+  "status": "todo"
+ },
+ {
+  "slug": "jet-engine",
+  "topic": "How a Jet Engine Works",
+  "angle": "fan, compressor, combustor, turbine, thrust, why it doesn't melt",
+  "status": "todo"
+ },
+ {
+  "slug": "rocket-launch",
+  "topic": "What Happens Inside a Rocket During Launch",
+  "angle": "tanks, engines, staging, guidance, max-q, orbit",
+  "status": "todo"
+ },
+ {
+  "slug": "elevator-skyscraper",
+  "topic": "How Skyscraper Elevators Work",
+  "angle": "cables, counterweights, safety brakes, destination dispatch, the tallest shafts",
+  "status": "todo"
+ },
+ {
+  "slug": "nuclear-power-plant",
+  "topic": "How a Nuclear Power Plant Works",
+  "angle": "fuel rods, control rods, steam loop, turbine, cooling towers, safety systems",
+  "status": "todo"
+ },
+ {
+  "slug": "container-ship",
+  "topic": "How a Giant Container Ship Works",
+  "angle": "hull, engine the size of a house, ballast, cranes, navigating ports",
+  "status": "todo"
+ },
+ {
+  "slug": "internet-undersea-cables",
+  "topic": "How the Internet Crosses the Ocean",
+  "angle": "undersea cables, laying ships, repeaters, landing stations, repairs",
+  "status": "todo"
+ },
+ {
+  "slug": "tunnel-boring-machine",
+  "topic": "How Tunnel Boring Machines Dig Under Cities",
+  "angle": "cutterhead, segments, muck removal, steering underground",
+  "status": "todo"
+ },
+ {
+  "slug": "roller-coaster",
+  "topic": "How a Roller Coaster Works",
+  "angle": "lift hill, launch systems, wheels, brakes, g-forces, safety",
+  "status": "todo"
+ },
+ {
+  "slug": "locomotive",
+  "topic": "How a Diesel-Electric Train Works",
+  "angle": "engine, generator, traction motors, brakes, pulling a mile of cargo",
+  "status": "todo"
+ },
+ {
+  "slug": "helicopter",
+  "topic": "How a Helicopter Flies",
+  "angle": "rotor, swashplate, tail rotor, autorotation, controls",
+  "status": "todo"
+ },
+ {
+  "slug": "panama-canal",
+  "topic": "How the Panama Canal Works",
+  "angle": "locks, lakes, water saving basins, lifting ships 85 feet",
+  "status": "todo"
+ },
+ {
+  "slug": "bridge-suspension",
+  "topic": "How a Suspension Bridge Holds Up",
+  "angle": "towers, main cables, anchorages, deck, wind and earthquakes",
+  "status": "todo"
+ },
+ {
+  "slug": "stealth-fighter",
+  "topic": "How Stealth Aircraft Hide From Radar",
+  "angle": "shape, materials, internal bays, heat signature (public information only)",
+  "status": "todo"
+ },
+ {
+  "slug": "electric-car",
+  "topic": "How an Electric Car Works",
+  "angle": "battery pack, motor, inverter, regenerative braking, charging",
+  "status": "todo"
+ },
+ {
+  "slug": "cruise-ship",
+  "topic": "How a Cruise Ship Works",
+  "angle": "engines, power plant, water and waste, stabilizers, feeding 6,000 people",
+  "status": "todo"
+ },
+ {
+  "slug": "data-center",
+  "topic": "How a Data Center Works",
+  "angle": "servers, cooling, power, backups, a click's journey",
+  "status": "todo"
+ },
+ {
+  "slug": "mri-machine",
+  "topic": "How an MRI Machine Works",
+  "angle": "superconducting magnet, liquid helium, radio waves, the image",
+  "status": "todo"
+ },
+ {
+  "slug": "hot-air-balloon-vs-blimp",
+  "topic": "How Airships and Balloons Fly",
+  "angle": "lift gas, envelope, ballast, steering",
+  "status": "todo"
+ },
+ {
+  "slug": "formula-1-car-aero",
+  "topic": "How a Formula 1 Car Uses Air",
+  "angle": "wings, floor, diffuser, DRS, downforce vs drag",
+  "status": "todo"
+ },
+ {
+  "slug": "oil-rig",
+  "topic": "How an Offshore Oil Rig Works",
+  "angle": "platform types, drilling, blowout preventer, crew life",
+  "status": "todo"
+ },
+ {
+  "slug": "wind-turbine",
+  "topic": "How a Giant Wind Turbine Works",
+  "angle": "blades, nacelle, gearbox, generator, yaw, grid",
+  "status": "todo"
+ }
+]

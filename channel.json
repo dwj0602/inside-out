@@ -1,0 +1,27 @@
+{
+ "channel": "Inside Out",
+ "handle": "@InsideOutHowItWorks",
+ "accent": "#FF8A1F",
+ "remote": "https://github.com/dwj0602/inside-out",
+ "raw": "https://raw.githubusercontent.com/dwj0602/inside-out/media",
+ "publish_weekday": 1,
+ "publish_hour": 15,
+ "short_slots": [
+  [
+   2,
+   15
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   6,
+   15
+  ]
+ ],
+ "comment_prompt": "What should we take apart next? Tell me in the comments.",
+ "close_chapter": "What should we take apart next?",
+ "min_chapters": 6,
+ "max_chapters": 10
+}
