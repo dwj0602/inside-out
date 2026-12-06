@@ -48,3 +48,31 @@ def run(cmd, **kw):
 def fmt_ts(sec):
     sec = int(sec)
     return '%d:%02d' % (sec // 60, sec % 60) if sec < 3600 else '%d:%02d:%02d' % (sec // 3600, sec // 60 % 60, sec % 60)
+
+
+_SMALL = {'a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'in', 'of', 'on', 'or', 'the', 'to', 'vs', 'via'}
+
+
+def headline(text):
+    """Title-case a chapter name for a Short title, keeping small words lower and acronyms/numbers as written:
+    'Four 30-ton propellers' -> 'Four 30-Ton Propellers', 'Stopping in 300 feet' -> 'Stopping in 300 Feet'."""
+    words = text.split(' ')
+    out = []
+    for i, w in enumerate(words):
+        if i and w.lower() in _SMALL:
+            out.append(w.lower())
+            continue
+        out.append('-'.join(p[:1].upper() + p[1:] if p[:1].isalpha() else p for p in w.split('-')))
+    return ' '.join(out)
+
+
+def short_title(video_title, tag, name):
+    """Inside Out Short title: the part first (it is what the Short shows, and it keeps the 7 Shorts from looking
+    identical where titles are cut short), then the video title for search.
+    'The Catapult: An Electric Slingshot | How a Nuclear Aircraft Carrier Actually Works #shorts'
+    (Before Dec 2026 this copied What If's question format and printed 'How a ... Works? The Catapult: ...'.)"""
+    part = '%s: %s' % ((tag or '').title(), headline(name)) if tag else headline(name)
+    title = '%s | %s #shorts' % (part, video_title.rstrip('?').strip())
+    if len(title) > 100:
+        title = '%s #shorts' % part
+    return title[:100]

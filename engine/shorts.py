@@ -11,7 +11,7 @@ import os
 import subprocess
 import sys
 
-from common import episode, run, timeline
+from common import episode, run, short_title, timeline
 
 EP, BUILD, S = episode(sys.argv[1])
 T = timeline(BUILD)
@@ -92,9 +92,7 @@ for k, sid in enumerate(pick[:N], 1):
          '-movflags', '+faststart', out])
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % min(dur / 2, 6), '-i', out, '-frames:v', '1',
                     '-vf', 'scale=540:-2', os.path.join(BUILD, 'check', 'short%d.jpg' % k)])
-    title = '%s %s: %s #shorts' % (S.get('title', '').rstrip('?') + '?', (sc.get('tag') or '').title(), sc['name'])
-    if len(title) > 100:
-        title = '%s: %s #shorts' % ((sc.get('tag') or '').title(), sc['name'])
+    title = short_title(S.get('title', ''), sc.get('tag'), sc['name'])
     shorts.append({'file': 'short%d.mp4' % k, 'scene': sid, 'level': sc['level'], 'duration_s': dur,
                    'title': title[:100],
                    'description': '%s: %s. One part of "%s".' % ((sc.get('tag') or '').title(), sc['name'], S.get('title', '')),
