@@ -1,5 +1,13 @@
 [
  {
+  "slug": "aircraft-carrier",
+  "topic": "How an Aircraft Carrier Works",
+  "angle": "flight deck, catapults, arresting wires, reactors, the crew city below deck",
+  "status": "done",
+  "why": "Week of Dec 7, 2026: Pearl Harbor 85th anniversary; keel laid Dec 5 for USS Doris Miller (CVN-81, named for a Pearl Harbor hero); USS John F. Kennedy powered Naval Station Norfolk from its reactors on Dec 1.",
+  "episode": 1
+ },
+ {
   "slug": "nuclear-submarine",
   "topic": "How a Nuclear Submarine Works",
   "angle": "hull, reactor, propulsion, air and water, sonar, diving and surfacing, life aboard for months",
@@ -15,12 +23,6 @@
   "slug": "hoover-dam",
   "topic": "How the Hoover Dam Was Built and How It Works",
   "angle": "diverting the Colorado, pouring concrete, cooling pipes, turbines, spillways, power to millions",
-  "status": "todo"
- },
- {
-  "slug": "aircraft-carrier",
-  "topic": "How an Aircraft Carrier Works",
-  "angle": "flight deck, catapults, arresting wires, reactors, the crew city below deck",
   "status": "todo"
  },
  {

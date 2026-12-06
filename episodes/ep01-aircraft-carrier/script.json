@@ -1,0 +1,493 @@
+{
+ "episode": 1,
+ "slug": "aircraft-carrier",
+ "topic": "Aircraft Carrier",
+ "title": "How a Nuclear Aircraft Carrier Actually Works",
+ "next_topic": "a Nuclear Submarine",
+ "short_kicker": "HOW AN AIRCRAFT CARRIER WORKS",
+ "highlight": [
+  "EMALS",
+  "meatball",
+  "bolter",
+  "tailhook",
+  "island"
+ ],
+ "voice": "bm_george",
+ "speed": 0.96,
+ "thumb": {
+  "left": [
+   "hull",
+   1.0
+  ],
+  "right": [
+   "wires",
+   1.0
+  ],
+  "word": "100,000 TONS",
+  "left_label": "OUTSIDE",
+  "right_label": "INSIDE"
+ },
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A jet hits the deck at one hundred fifty miles an hour.",
+     "A jet hits the deck at 150 miles an hour."
+    ],
+    [
+     "It has about three hundred feet to stop.",
+     "It has about 300 feet to stop."
+    ],
+    [
+     "How does a ship catch it, and launch the next one?"
+    ],
+    [
+     "The ship weighs about a hundred thousand tons.",
+     "The ship weighs about 100,000 tons."
+    ],
+    [
+     "Two nuclear reactors. More than forty-five hundred people.",
+     "2 nuclear reactors. More than 4,500 people."
+    ],
+    [
+     "This is how an aircraft carrier works, from the inside out."
+    ]
+   ]
+  },
+  {
+   "id": "hull",
+   "level": 1,
+   "name": "How 100,000 tons floats",
+   "fact": "Ford class: about 100,000 tons at full load",
+   "fact_at": 2,
+   "lines": [
+    [
+     "How does a hundred thousand tons of steel float?",
+     "How does 100,000 tons of steel float?"
+    ],
+    [
+     "The answer is shape."
+    ],
+    [
+     "The hull pushes aside about a hundred thousand tons of seawater.",
+     "The hull pushes aside about 100,000 tons of seawater."
+    ],
+    [
+     "The water pushes back up with the same force, and the ship floats."
+    ],
+    [
+     "This is a Ford-class carrier, the newest design in the U.S. Navy.",
+     "This is a Ford-class carrier, the newest design in the US Navy."
+    ],
+    [
+     "It's one thousand and ninety-two feet long.",
+     "It's 1,092 feet long."
+    ],
+    [
+     "That's about three football fields, end zones included.",
+     "That's about 3 football fields, end zones included."
+    ],
+    [
+     "The flight deck is two hundred fifty-six feet wide, almost twice the hull's width at the waterline.",
+     "The flight deck is 256 feet wide, almost twice the hull's width at the waterline."
+    ],
+    [
+     "And just days ago, in Virginia, workers laid the keel of the next one.",
+     "And just days ago, in Virginia, workers laid the keel of the next one."
+    ],
+    [
+     "The future U.S.S. Doris Miller, named for a hero of Pearl Harbor.",
+     "The future USS Doris Miller, named for a hero of Pearl Harbor."
+    ],
+    [
+     "She's expected in twenty thirty-four.",
+     "She's expected in 2034."
+    ]
+   ],
+   "tag": "THE HULL"
+  },
+  {
+   "id": "reactor",
+   "level": 2,
+   "name": "Two reactors, one refuel",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Deep inside the hull sit two nuclear reactors."
+    ],
+    [
+     "Inside each one, splitting atoms heats water kept under huge pressure, so it can't boil."
+    ],
+    [
+     "The hot water runs through a steam generator, and boils a second, separate loop of water."
+    ],
+    [
+     "The reactor's water stays sealed in its own loop. Only the second loop's steam moves on."
+    ],
+    [
+     "That steam spins turbines. Some turn the propellers. Others make electricity."
+    ],
+    [
+     "A Ford-class carrier makes about three times the electrical power of earlier carriers.",
+     "A Ford-class carrier makes about 3 times the electrical power of earlier carriers."
+    ],
+    [
+     "On December first, the U.S.S. John F. Kennedy did something new.",
+     "On December 1, the USS John F. Kennedy did something new."
+    ],
+    [
+     "It powered its Virginia naval base, with up to thirty-six megawatts.",
+     "It powered its Virginia naval base, with up to 36 megawatts."
+    ],
+    [
+     "That's about the peak summer demand of twenty thousand homes.",
+     "That's about the peak summer demand of 20,000 homes."
+    ],
+    [
+     "And the fuel lasts decades. One refueling, halfway through a fifty-year life.",
+     "And the fuel lasts decades. One refueling, halfway through a 50-year life."
+    ]
+   ],
+   "tag": "THE REACTORS"
+  },
+  {
+   "id": "props",
+   "level": 3,
+   "name": "Four 30-ton propellers",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "From the turbines, four long steel shafts run back toward the stern."
+    ],
+    [
+     "Each one ends in a bronze propeller, twenty-one feet across.",
+     "Each one ends in a bronze propeller, 21 feet across."
+    ],
+    [
+     "And each propeller weighs thirty tons.",
+     "And each propeller weighs 30 tons."
+    ],
+    [
+     "Together, they push the ship to more than thirty knots.",
+     "Together, they push the ship to more than 30 knots."
+    ],
+    [
+     "That's over thirty-four miles an hour. For a ship this heavy, that's fast.",
+     "That's over 34 miles an hour. For a ship this heavy, that's fast."
+    ],
+    [
+     "And speed isn't just for getting places."
+    ],
+    [
+     "For launches and landings, the carrier usually turns into the wind."
+    ],
+    [
+     "Wind plus the ship's own speed means more air flowing over the wings."
+    ],
+    [
+     "So jets need less speed of their own to fly."
+    ],
+    [
+     "In a way, the whole ship becomes part of the runway."
+    ]
+   ],
+   "tag": "PROPELLERS"
+  },
+  {
+   "id": "crew",
+   "level": 4,
+   "name": "A city at sea",
+   "fact": "Ford class: 4,539 people (ship, air wing, staff)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "A ship like this is also home, for about four thousand five hundred people.",
+     "A ship like this is also home, for about 4,500 people."
+    ],
+    [
+     "Ship's crew, air wing, and staff. About six hundred fewer than the older Nimitz class.",
+     "Ship's crew, air wing, and staff. About 600 fewer than the older Nimitz class."
+    ],
+    [
+     "All of them need fresh water. Lots of it."
+    ],
+    [
+     "So the ship pulls in seawater, boils it into steam, and condenses it back into pure water."
+    ],
+    [
+     "A carrier makes about four hundred thousand gallons a day.",
+     "A carrier makes about 400,000 gallons a day."
+    ],
+    [
+     "That's more than half an Olympic pool, every single day."
+    ],
+    [
+     "It goes to the reactor plants, the kitchens, the showers and the laundry."
+    ],
+    [
+     "The Navy calls a carrier a store, a restaurant, a police station, a power plant and an airport, all in one."
+    ],
+    [
+     "With hundreds of thousands of pounds of food packed below decks."
+    ]
+   ],
+   "tag": "THE CREW"
+  },
+  {
+   "id": "island",
+   "level": 5,
+   "name": "The control tower at sea",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Up top, one tower rises from the flight deck. The island."
+    ],
+    [
+     "It sits on the right-hand side, and it's the ship's command center."
+    ],
+    [
+     "The bridge, where the ship is steered, is up here."
+    ],
+    [
+     "So is Primary Flight Control, the control tower for the flight deck."
+    ],
+    [
+     "There, the air boss watches every launch and landing, and talks to pilots by radio."
+    ],
+    [
+     "On the Ford, the island is smaller, and sits about one hundred forty feet further back.",
+     "On the Ford, the island is smaller, and sits about 140 feet further back."
+    ],
+    [
+     "Why move it? To free up deck space for refueling and rearming jets."
+    ],
+    [
+     "Jets can be refueled and rearmed in one stop, a bit like a racing pit stop."
+    ],
+    [
+     "The Navy says the Ford can launch about a third more flights per day than a Nimitz."
+    ]
+   ],
+   "tag": "THE ISLAND"
+  },
+  {
+   "id": "deck",
+   "level": 6,
+   "name": "Five acres, two runways",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "The flight deck covers about five acres.",
+     "The flight deck covers about 5 acres."
+    ],
+    [
+     "Sounds huge. Until you try to land a jet on it."
+    ],
+    [
+     "So the deck works like two runways at once."
+    ],
+    [
+     "Jets launch from four catapults, two at the bow and two on the angled side.",
+     "Jets launch from 4 catapults, 2 at the bow and 2 on the angled side."
+    ],
+    [
+     "Landings happen on that strip, angled off to the left."
+    ],
+    [
+     "If a jet misses, it simply flies off the end and tries again."
+    ],
+    [
+     "Below the deck is the hangar, where jets are fixed and stored."
+    ],
+    [
+     "Three huge elevators lift them up to the deck. Older carriers have four.",
+     "3 huge elevators lift them up to the deck. Older carriers have 4."
+    ],
+    [
+     "Weapons get their own lifts too. Eleven of them, rising from magazines deep inside.",
+     "Weapons get their own lifts too. 11 of them, rising from magazines deep inside."
+    ],
+    [
+     "Each can carry twenty-four thousand pounds per trip, more than double the old ones.",
+     "Each can carry 24,000 pounds per trip, more than double the old ones."
+    ],
+    [
+     "Altogether, the Ford can carry more than seventy-five aircraft.",
+     "Altogether, the Ford can carry more than 75 aircraft."
+    ]
+   ],
+   "tag": "FLIGHT DECK"
+  },
+  {
+   "id": "catapult",
+   "level": 7,
+   "name": "An electric slingshot",
+   "fact": "A steam catapult uses about 1,350 lb of steam per launch",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Now, the fun part. The launch."
+    ],
+    [
+     "Older carriers use steam catapults, powered by steam from the reactors."
+    ],
+    [
+     "The Ford uses something new. An electromagnetic catapult, called ee-mals.",
+     "The Ford uses something new. An electromagnetic catapult, called EMALS."
+    ],
+    [
+     "Under the deck runs a track of electric coils, about a football field long."
+    ],
+    [
+     "Think of an electric motor, unrolled flat."
+    ],
+    [
+     "The coils switch on in sequence, and a moving magnetic field drags a shuttle down the track."
+    ],
+    [
+     "The jet's nose gear is hooked to that shuttle."
+    ],
+    [
+     "Between launches, four heavy spinning rotors store up energy from the ship."
+    ],
+    [
+     "Then they release it in a burst lasting two to three seconds.",
+     "Then they release it in a burst lasting 2 to 3 seconds."
+    ],
+    [
+     "That can throw a hundred-thousand-pound aircraft to around one hundred fifty miles an hour.",
+     "That can throw a 100,000-pound aircraft to around 150 miles an hour."
+    ],
+    [
+     "And it's ready for the next jet in under a minute."
+    ]
+   ],
+   "tag": "THE CATAPULT"
+  },
+  {
+   "id": "landing",
+   "level": 8,
+   "name": "Flying the meatball",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Landing is the hard part."
+    ],
+    [
+     "The pilot lines up behind the ship, on a steady descent."
+    ],
+    [
+     "On the left side of the deck is a light system pilots call the meatball."
+    ],
+    [
+     "A special lens shows a glowing amber ball, next to a row of green lights."
+    ],
+    [
+     "Ball above the green lights? You're high. Below them? You're low."
+    ],
+    [
+     "Ball centered means you're right on the glide path."
+    ],
+    [
+     "Landing signal officers watch every approach, and talk the pilot down."
+    ],
+    [
+     "There's no gentle float like an airliner. The jet flies straight into the deck."
+    ],
+    [
+     "Touchdown comes at about one hundred forty to one hundred fifty miles an hour.",
+     "Touchdown comes at about 140 to 150 miles an hour."
+    ],
+    [
+     "And the instant the wheels hit, the pilot pushes to full power."
+    ],
+    [
+     "If the hook misses, the jet flies off and goes around. That's a bolter."
+    ]
+   ],
+   "tag": "THE LANDING"
+  },
+  {
+   "id": "wires",
+   "level": 9,
+   "name": "Stopping in 300 feet",
+   "fact": "Ford's gear replaces the older hydraulic Mk 7 system",
+   "fact_at": 4,
+   "lines": [
+    [
+     "So how does it stop?"
+    ],
+    [
+     "Under the tail hangs a strong steel hook. The tailhook."
+    ],
+    [
+     "Across the landing area lie steel cables, just over an inch thick."
+    ],
+    [
+     "Older carriers stretch four across the deck. The Ford uses three.",
+     "Older carriers stretch 4 across the deck. The Ford uses 3."
+    ],
+    [
+     "When the hook snags one, machines below the deck fight back."
+    ],
+    [
+     "On the Ford, that's Advanced Arresting Gear. Water turbines, working with a big electric motor."
+    ],
+    [
+     "Spotters call out each jet's type, so the gear can be set for its weight."
+    ],
+    [
+     "From about one hundred fifty miles an hour, to a full stop, in roughly three hundred feet.",
+     "From about 150 miles an hour, to a full stop, in roughly 300 feet."
+    ],
+    [
+     "About one football field. The one we started with."
+    ],
+    [
+     "Then the hook drops the cable, it rewinds, and the deck is ready again."
+    ],
+    [
+     "Catch, launch, repeat. That's how an aircraft carrier works."
+    ]
+   ],
+   "tag": "THE WIRES"
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "What should we take apart next?"
+    ],
+    [
+     "Tell me in the comments."
+    ],
+    [
+     "Next time: how a nuclear submarine works."
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  "catapult",
+  "wires",
+  "landing",
+  "reactor",
+  "deck",
+  "props",
+  "hull"
+ ]
+}

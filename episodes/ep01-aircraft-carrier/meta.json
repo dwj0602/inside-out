@@ -1,0 +1,52 @@
+{
+ "title": "How a Nuclear Aircraft Carrier Actually Works",
+ "title_tests": [
+  "How a Nuclear Aircraft Carrier Actually Works",
+  "How a 100,000-Ton Aircraft Carrier Actually Works",
+  "How an Aircraft Carrier Actually Works"
+ ],
+ "description": "A jet hits the deck at about 150 mph and has roughly 300 feet to stop. We cut a 100,000-ton Ford-class aircraft carrier open, blueprint style, to show how it floats, how two nuclear reactors power it, how an electric catapult throws jets into the sky and how steel cables catch them again. It's timely, too: days ago the keel of the future USS Doris Miller was laid, and USS John F. Kennedy just powered its home base from its own reactors.",
+ "tags": [
+  "how it works",
+  "aircraft carrier",
+  "nuclear aircraft carrier",
+  "how aircraft carriers work",
+  "USS Gerald R. Ford",
+  "Ford class carrier",
+  "EMALS",
+  "electromagnetic catapult",
+  "arrested landing",
+  "arresting gear",
+  "navy",
+  "engineering",
+  "explained",
+  "blueprint",
+  "USS John F. Kennedy",
+  "USS Doris Miller"
+ ],
+ "hashtags": [
+  "#engineering",
+  "#howitworks",
+  "#aircraftcarrier"
+ ],
+ "sources": [
+  "Ford and Nimitz class: size, speed, crew, 50-year life with one refueling, 33% more sorties (US Navy fact file): https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/aircraft-carriers-cvn/",
+  "Three times the electrical generating capacity (US Navy, All Hands): https://allhands.navy.mil/Features/Ford",
+  "USS John F. Kennedy powers Naval Station Norfolk, Dec 1, 2026 (Interesting Engineering): https://interestingengineering.com/military/uss-john-f-kennedy-makes-history",
+  "USS Doris Miller keel laying, Dec 5, 2026 (WTKR): https://www.wtkr.com/news/military/navy-marks-major-milestone-in-building-aircraft-carrier-named-after-pearl-harbor-hero-doris-miller",
+  "Four bronze propellers, 21 ft, 30 tons each (HII Newport News Shipbuilding): https://hii.com/news/photo-release-newport-news-shipbuilding-installs-30-ton-propellers-on-aircraft-carrier-gerald-r-ford-cvn",
+  "Flight deck about 5 acres; island about 140 ft further aft (The War Zone): https://www.twz.com/sea/why-the-ford-class-carriers-island-superstructure-is-located-so-far-back",
+  "Island moved 140 ft aft, three aircraft elevators (Scientific American): https://www.scientificamerican.com/article/americas-first-next-gen-aircraft-ca-2013-11/",
+  "11 advanced weapons elevators, 24,000 lb vs 10,000 lb loads (Naval News): https://www.navalnews.com/?p=40131",
+  "About 400,000 gallons of fresh water a day (US Navy): https://www.navy.mil/Press-Office/News-Stories/Article/2253374/abraham-lincoln-makes-potable-water/",
+  "A carrier as store, restaurant, police station, power plant and airport (US Navy): https://www.navy.mil/Press-Office/News-Stories/Article/2250407/truman-a-city-at-sea",
+  "EMALS overview (NAVAIR): https://www.navair.navy.mil/product/Electromagnetic-Aircraft-Launch-System-EMALS",
+  "EMALS: 2-3 second power pulse, four systems per carrier (IEEE Spectrum): https://spectrum.ieee.org/a-hightech-launchsystem-for-carriers",
+  "EMALS: linear induction motor, four energy-storage rotors, 100,000 lb to 130 knots, steam use per launch (summary of IEEE papers): https://en.wikipedia.org/wiki/Electromagnetic_Aircraft_Launch_System",
+  "EMALS recharge under a minute; AAG three-wire system (General Atomics): https://www.ga.com/images/products/defense/emals/2604_ALRE_DATASHEET-E.pdf",
+  "Advanced Arresting Gear: water turbines and induction motor, replaces Mk 7: https://en.wikipedia.org/wiki/Advanced_Arresting_Gear",
+  "Landing at 140-150 mph, stopping in about 300 ft, cables just over an inch thick, the lens (PBS Frontline): https://www.pbs.org/wgbh/pages/frontline/shows/navy/enterprise/launchland/land1.html",
+  "Full power at touchdown, landing signal officers, four wires on Nimitz class (The War Zone): https://www.twz.com/3559/how-to-land-a-fighter-on-an-aircraft-carrier-on-a-stormy-night",
+  "Primary Flight Control, the air boss, gear set by aircraft weight (DVIDS, US Navy): https://dvidshub.net/news/255098/up-tower"
+ ]
+}
