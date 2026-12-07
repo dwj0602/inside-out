@@ -61,7 +61,7 @@ Prefer manufacturers, agencies, engineering papers, museums and major outlets. K
 {"episode": 1, "slug": "nuclear-submarine", "topic": "Nuclear Submarine",
  "title": "How a Nuclear Submarine Actually Works", "next_topic": "a Formula 1 Engine",
  "short_kicker": "HOW A NUCLEAR SUBMARINE WORKS",
- "highlight": [], "voice": "bm_george", "speed": 0.96,
+ "highlight": [], "voice": "bm_george", "speed": 1.0,
  "thumb": {"left": ["c1", 5.0], "right": ["c5", 6.0], "word": "NUCLEAR SUB", "left_label": "OUTSIDE", "right_label": "INSIDE"},
  "scenes": [
   {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
@@ -88,6 +88,37 @@ Prefer manufacturers, agencies, engineering papers, museums and major outlets. K
 - `fact` + `fact_at` on 3-5 parts, under 60 characters. Runtime target 7-9 minutes.
 - Voice: `bm_george` (calm British explainer; default for this channel). Keep the same voice every video.
 
+**Engagement rules (added Dec 7, 2026: Daniel asked for more engaging, more entertaining videos).**
+Video 1's hook and comparisons were strong. It lacked pull between parts and had runs of back-to-back numbers. On this
+channel "entertaining" means wonder, surprise and a little wit. The content rules above still win over every rule here.
+- **End every part on a pull, never on a spec.** The last line of each part except the final one is a question, a
+  "but there's a problem" or a hand-off the next part answers ("All that power has to go somewhere. Which brings us to
+  the catapult."). If a part ends on a number, add one more line.
+- **Plant one open loop early and pay it off late.** In the cold open or part 1, promise something specific the viewer
+  only gets near the end ("And the strangest part of this ship isn't the reactor. It's what happens when a landing
+  goes wrong."). It must be true, and the video must pay it off.
+- **Re-hook at the halfway point.** One line around the middle says the coolest part is still coming and why. Only if
+  it is true.
+- **Turn 1-2 surprising numbers into a guess.** Ask, pause on a short line, then reveal: "How long does the catapult
+  take to hit launch speed? Guess." / "Shorter." / "About two seconds." Use it on the most surprising number.
+- **Never stack numbers.** No two lines in a row that each carry a spec. Every big number gets a comparison a kid
+  would get ("about three football fields, end zones included") or a reaction line.
+- **Personality.** A wry aside or playful comparison every 2-3 parts ("The Navy calls this a 'bolter'. Pilots call it
+  embarrassing."). Never mean, never about real people.
+- **One "would you" moment.** Midway, put the viewer inside the machine with a choice ("Would you trust one steel
+  cable to stop you from 150 miles an hour?"). The close's comment question refers back to it.
+- **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per part.
+- **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
+  asked for goes. Never pad to reach the runtime; add a better real detail instead.
+- **Every part must work as a Short** (7 become Shorts, watched by people who never saw the video). Line 1 of each
+  part is a surprising fact or a vivid image, under 12 words, that makes sense with no context ("A jet hits the deck
+  at one hundred fifty miles an hour." works; "This is the hull." does not). The part's last line also lands on its
+  own, so the Short ends on a punch, not mid-thought.
+- **Close:** the comment question names the "would you" moment or the part people liked most, then the next-topic
+  tease with one concrete hook detail ("Next time: a ship that hides under the ocean for months. How a nuclear
+  submarine works.").
+- **Voice speed 1.0** (was 0.96) for a brisker read. If the total falls under 6:00, add a real detail, not filler.
+
 ## 5. Voice
 
 ```bash
@@ -102,7 +133,9 @@ Look for this channel: **blueprint**. Deep navy background (`#0b3a6e` to `#06254
 machine drawn as clean light-blue line art (`#cfe8ff`, stroke 3-6 px) in cutaway, the part being explained filled or
 glowing in the orange accent (`#FF8A1F`), callout lines with labels, arrows showing flow (air, steam, power, water)
 that animate along paths, and the small faceless gray `person()` for scale. Camera pushes into each part. Every part
-needs at least 2 shots with motion (rotating parts, flowing arrows, counters, exploded views sliding apart).
+needs at least 3 shots with motion (rotating parts, flowing arrows, counters, exploded views sliding apart), and
+something new on screen every 4-6 seconds: a cut, a camera push, a counter, a callout popping in. No static hold longer
+than 6 seconds. Give the guess beats and the "would you" moment their own shot (big counter, or the viewer's view).
 
 ```python
 from engine import *
@@ -145,7 +178,7 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 ## 9. Sound, assembly, thumbnail, Shorts
 
 ```bash
-python3 engine/mix.py episodes/epNN-slug        # add 8-15 cues in episodes/epNN-slug/sfx.py (see reference)
+python3 engine/mix.py episodes/epNN-slug        # add 15-25 cues in episodes/epNN-slug/sfx.py (see reference): most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 (default: 7 parts spread across the video, last first)
