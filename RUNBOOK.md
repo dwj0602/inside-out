@@ -5,9 +5,10 @@ open, blueprint style, and shows how they really work ("How a Nuclear Submarine 
 Nobody reviews the video before it goes public, so the quality bar is yours. If you cannot reach it, **do not
 publish**: end with a clear message saying what went wrong.
 
-How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-7.mp4` and
+How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-N.mp4` and
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
-it uploads the video scheduled for **Tuesday 3:00 PM New York time** and the 7 Shorts one a day: Tuesday evening, then Wednesday through Monday.
+it uploads the video scheduled for the next free slot, **Tuesday or Friday 3:00 PM New York time** (2 videos a week since
+Dec 11, 2026; `publish_weekdays` in channel.json), and one Short per part, about 3 a day (7 PM the day the video goes public, then 9 AM, 1 PM and 7 PM) until the next video, set by `short_slots` in channel.json.
 Schedule and labels live in `channel.json`.
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
@@ -29,7 +30,7 @@ Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 ```bash
 python3 -c "import json;e=json.load(open('episodes.json'));print(e[-1] if e else 'no episodes yet')"
 ```
-If the last episode's `publish_at` is in the future (one is already queued for this Tuesday), **stop now** and reply
+If the last episode's `publish_at` is in the future (the next video is already queued), **stop now** and reply
 "Video N is already queued for <date>; nothing to do."
 
 ## 1. Setup
@@ -110,7 +111,7 @@ channel "entertaining" means wonder, surprise and a little wit. The content rule
 - **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per part.
 - **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
   asked for goes. Never pad to reach the runtime; add a better real detail instead.
-- **Every part must work as a Short** (7 become Shorts, watched by people who never saw the video). Line 1 of each
+- **Every part must work as a Short** (every part becomes a Short, watched by people who never saw the video). Line 1 of each
   part is a surprising fact or a vivid image, under 12 words, that makes sense with no context ("A jet hits the deck
   at one hundred fifty miles an hour." works; "This is the hull." does not). The part's last line also lands on its
   own, so the Short ends on a punch, not mid-thought.
@@ -181,10 +182,10 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 python3 engine/mix.py episodes/epNN-slug        # add 15-25 cues in episodes/epNN-slug/sfx.py (see reference): most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 (default: 7 parts spread across the video, last first)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one per part of 16 s or more (default order: last first)
 ```
-Set `"shorts": ["c5", "c3", "c1", "c4", "c2", "c6", "c7"]` in script.json to choose the 7 most visual parts (strongest
-first; they post Tuesday evening, then Wednesday through Monday). Each must be 16-60 s. Read the 7 previews.
+Set `"shorts"` in script.json to EVERY part, most visual first (e.g. `["c5", "c3", "c1", "c4", "c2", "c6", "c7", "c8"]`); they
+post about 3 a day in that order. Each must be 16-60 s. Read every preview.
 
 ## 10. `meta.json`
 
