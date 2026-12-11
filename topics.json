@@ -11,12 +11,14 @@
   "slug": "nuclear-submarine",
   "topic": "How a Nuclear Submarine Works",
   "angle": "hull, reactor, propulsion, air and water, sonar, diving and surfacing, life aboard for months",
-  "status": "todo"
+  "status": "done",
+  "why": "Dec 2026: USS Arkansas (SSN 800), the 27th Virginia-class sub, finished its first sea trials (HII, Dec 4) with Navy delivery planned by year end; already promised in Episode 1's outro and Extra Short x01.",
+  "episode": 2
  },
  {
   "slug": "f1-engine",
   "topic": "Inside a Formula 1 Engine",
-  "angle": "the hybrid power unit: turbo, combustion, MGU-K, MGU-H, energy store, cooling, 15,000 rpm",
+  "angle": "the hybrid power unit: turbo V6, MGU-K braking-energy recovery, battery, cooling, sustainable fuel (the 2026 rules dropped the MGU-H; check the current rules before writing)",
   "status": "todo"
  },
  {

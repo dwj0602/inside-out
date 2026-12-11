@@ -1,0 +1,54 @@
+{
+ "title": "How a Nuclear Submarine Actually Works",
+ "title_tests": [
+  "How a Nuclear Submarine Actually Works",
+  "How a Nuclear Submarine Works, 800 Feet Down",
+  "How a Nuclear Submarine Stays Underwater for Months"
+ ],
+ "description": "800 feet down, the ocean presses on every square foot of hull with more than 25 tons. We cut a Virginia-class nuclear attack submarine open, blueprint style, to show how it sinks on purpose, how one reactor is designed to run it for 33 years without refueling, how it makes its own oxygen from seawater, why its cameras are aimed with a video game controller, and how it gets back up, sometimes through Arctic ice. It's timely, too: the newest Virginia-class boat, Arkansas (SSN 800), just finished its first sea trials.",
+ "tags": [
+  "how it works",
+  "nuclear submarine",
+  "how submarines work",
+  "virginia class submarine",
+  "attack submarine",
+  "submarine explained",
+  "USS Arkansas",
+  "SSN 800",
+  "ballast tanks",
+  "pump jet propulsor",
+  "photonics mast",
+  "sonar",
+  "navy",
+  "engineering",
+  "explained",
+  "blueprint",
+  "USS Delaware"
+ ],
+ "hashtags": [
+  "#engineering",
+  "#howitworks",
+  "#submarine"
+ ],
+ "sources": [
+  "Virginia class: 377 ft, about 7,800 tons, 25+ knots, crew of 145, photonics masts, water-backed Large Aperture Bow array (US Navy fact file): https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169558/",
+  "Dives in excess of 800 ft, stays submerged up to three months (HII infographic): https://hii.com/wp-content/uploads/2022/11/Virginia-Class-Submarine-Infographic.pdf",
+  "Reactor designed for the whole 33-year life without refueling, sealed primary loop, separate steam loop, turbine generators, Nautilus' first core (DOE / US Navy Naval Nuclear Propulsion Program): https://www.energy.gov/sites/default/files/2021-07/2020%20United%20States%20Naval%20Nuclear%20Propulsion%20Program%20v3.pdf",
+  "Arkansas (SSN 800) completes initial sea trials, delivery planned by year end (HII release via ASDNews, Dec 4, 2026): https://asdnews.com/news/defense/2026/12/04/hiis-newport-news-shipbuilding-completes-initial-sea-trials-virginiaclass-submarine-arkansas-ssn-800",
+  "Arkansas: first time at sea, 27th Virginia-class sub (The Defense Post, Dec 7, 2026): https://thedefensepost.com/2026/12/07/hii-arkansas-virginia-submarine/",
+  "Pressure rises one atmosphere every 33 ft (NOAA): https://oceanservice.noaa.gov/facts/pressure.html",
+  "Little significant sunlight below about 200 m / 650 ft (NOAA): https://oceanservice.noaa.gov/facts/light_travel.html",
+  "Ballast and trim tanks, high-pressure air, dive planes (Galveston Naval Museum): https://www.galvestonnavalmuseum.com/post/how-submarines-dive-float-and-surface-the-science-behind-their-movements",
+  "Tanks let water in or blow it out with air (Washington State University): https://askdruniverse.wsu.edu/2020/03/20/how-do-you-make-submarines/",
+  "Propulsors improve efficiency and reduce sonar signature (BAE Systems): https://www.baesystems.com/en-us/product/submarine-products-and-technology",
+  "Rubberized tiles on Virginia-class hulls absorb sound (IEEE Spectrum): https://spectrum.ieee.org/submarine-stealth",
+  "Hull treatment absorbs sonar (AP via Bangor Daily News): https://www.bangordailynews.com/2010/10/03/news/maine-shipyard-repairs-navy-subs-after-stealthy-skin-falls-away/",
+  "Photonics masts let the control room move down a deck; fly-by-wire with two sailors instead of five (Undersea Warfare magazine): https://issuu.com/julianne.m.johnson/docs/usw_spring_2010/s/10628311",
+  "Xbox controllers for the camera masts: under $30 vs $38,000, from USS Colorado (AP via CBS News): https://www.cbsnews.com/news/xbox-360-controllers-periscopes-navy-submarines/",
+  "Oxygen by electrolysis, CO2 scrubbers, distillers (Submarine Force Museum): https://ussnautilus.org/wp-content/uploads/2022/03/harris-_How-Do-Submariners-Breathe-Underwater.pdf",
+  "Hot racking; endurance limited by food (The Day): https://portal.ct.gov/OMA/In-the-News/2017-News/48-Hours-On-The-USS-John-Warner",
+  "90 to 120 days of food, more than 1,000 lb of coffee (The Day): https://portal.ct.gov/OMA/In-the-News/2016-News/Special-Guests-Get-A-Taste-Of-Submarine-Cuisine",
+  "From 18-hour to 24-hour days on submarines (AP): https://www.arkansasonline.com/news/2014/apr/20/navy-oks-changes-submariners-sleep-schedules/",
+  "USS Delaware breaks through Arctic ice, ICE CAMP 2026 (US Fleet Forces): https://www.usff.navy.mil/Press-Room/Photo-Gallery/igphoto/2003896031/"
+ ]
+}

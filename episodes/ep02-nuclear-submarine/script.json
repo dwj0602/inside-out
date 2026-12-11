@@ -1,0 +1,141 @@
+{
+ "episode": 2,
+ "slug": "nuclear-submarine",
+ "topic": "Nuclear Submarine",
+ "title": "How a Nuclear Submarine Actually Works",
+ "next_topic": "a Formula 1 Engine",
+ "short_kicker": "HOW A NUCLEAR SUBMARINE WORKS",
+ "highlight": ["Arkansas", "hot", "racking", "electrolysis", "Xbox", "Nautilus", "propulsor", "photonics", "Delaware", "passive", "sonar", "Never."],
+ "voice": "bm_george",
+ "speed": 1.0,
+ "thumb": {"left": ["c1", 1.0], "right": ["c9", 1.0], "word": "800 FT DOWN", "left_label": "OUTSIDE", "right_label": "INSIDE"},
+ "scenes": [
+  {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [
+   ["Eight hundred feet down. Over twenty-five tons on every square foot.", "800 feet down. Over 25 tons on every square foot."],
+   ["Inside, a hundred and forty-five people eat, sleep and work.", "Inside, 145 people eat, sleep and work."],
+   ["How do they breathe, sink on purpose, and get back up?"],
+   ["Their power comes from a nuclear reactor that never needs air."],
+   ["And sometimes, they come up through solid ice."],
+   ["This is how a nuclear submarine works, from the inside out."]
+  ]},
+  {"id": "c1", "level": 1, "tag": "THE HULL", "name": "Built to be squeezed", "fact": "Virginia class: 377 ft long, about 7,800 tons", "fact_at": 1, "lines": [
+   ["A submarine is a steel tube the ocean is trying to crush."],
+   ["This is a Virginia-class attack sub, longer than a football field."],
+   ["Earlier this month, the newest one, Arkansas, went to sea for the first time."],
+   ["Officially, these subs dive deeper than eight hundred feet.", "Officially, these subs dive deeper than 800 feet."],
+   ["The real limit is secret."],
+   ["Every thirty-three feet down adds another atmosphere of pressure.", "Every 33 feet down adds another atmosphere of pressure."],
+   ["So the deeper you go, the harder the sea squeezes."],
+   ["At eight hundred feet, it's over twenty-five tons on every square foot.", "At 800 feet, it's over 25 tons on every square foot."],
+   ["Like four big elephants, standing on one floor tile.", "Like 4 big elephants, standing on one floor tile."],
+   ["That's why the hull is a round tube. A circle spreads the squeeze evenly, all the way around."],
+   ["So how do you sink something this heavy on purpose, and stop exactly where you want?"]
+  ]},
+  {"id": "c2", "level": 2, "tag": "DIVING", "name": "Sinking on purpose", "fact": null, "fact_at": null, "lines": [
+   ["To dive, a submarine lets the sea pour into its tanks."],
+   ["Big ballast tanks sit at the front and back of the hull."],
+   ["On the surface, they're full of air, so the sub floats like an empty bottle."],
+   ["To dive, vents on top open. Air rushes out, and seawater floods in from below."],
+   ["Now it's about as heavy as the water around it, and it slips under."],
+   ["Smaller trim tanks fine-tune the balance, moving water forward or back."],
+   ["Then it flies. Fins called planes tilt, like the wings of an airplane."],
+   ["Just two sailors fly it, a pilot and a copilot. Older subs needed five.", "Just 2 sailors fly it, a pilot and a copilot. Older subs needed 5."],
+   ["It's fly-by-wire, like a modern jet."],
+   ["Sinking is the easy part. Staying down for months takes serious power."]
+  ]},
+  {"id": "c3", "level": 3, "tag": "THE REACTOR", "name": "33 years, no refueling", "fact": "Naval reactors use a sealed, all-welded primary loop", "fact_at": 2, "lines": [
+   ["Deep inside, one nuclear reactor splits uranium atoms to make heat."],
+   ["That heat goes into water kept under so much pressure, it can't boil."],
+   ["It runs in a sealed loop, and boils a second, separate loop into steam."],
+   ["The steam spins turbines. Some turn the propeller shaft. Others make all the electricity."],
+   ["It burns nothing. So unlike a diesel engine, it never needs air."],
+   ["The first nuclear sub, Nautilus, got new fuel after more than sixty-two thousand miles.", "The first nuclear sub, Nautilus, got new fuel after more than 62,000 miles."],
+   ["That's about two and a half trips around the Earth.", "That's about 2 and a half trips around the Earth."],
+   ["So how often does this one refuel? Guess."],
+   ["Never."],
+   ["Its reactor is designed to last all thirty-three years of its life.", "Its reactor is designed to last all 33 years of its life."],
+   ["But spinning turbines make noise. And noise is how submarines get caught."]
+  ]},
+  {"id": "c4", "level": 4, "tag": "THE PROPULSOR", "name": "Quiet on purpose", "fact": null, "fact_at": null, "lines": [
+   ["At the back of this sub, there's no ordinary propeller."],
+   ["The turbines turn one long shaft, running back to the stern."],
+   ["At the end is a pump-jet propulsor: spinning blades inside a ring-shaped duct."],
+   ["The duct makes it more efficient, and much harder to hear."],
+   ["Top speed? Officially, more than twenty-five knots.", "Top speed? Officially, more than 25 knots."],
+   ["The real number is secret too."],
+   ["That's over twenty-eight miles an hour, underwater. Faster than cars may drive on most neighborhood streets.", "That's over 28 miles an hour, underwater. Faster than cars may drive on most neighborhood streets."],
+   ["And the hull itself fights noise."],
+   ["It's covered in rubbery tiles that soak up sound."],
+   ["They absorb sonar pings, instead of bouncing them back like an echo."],
+   ["So if a submarine hides by staying quiet, how does it find anything? It listens."]
+  ]},
+  {"id": "c5", "level": 5, "tag": "SONAR", "name": "Listening in the dark", "fact": "Newer Virginias: water-backed Large Aperture Bow array", "fact_at": 4, "lines": [
+   ["Below about six hundred fifty feet, sunlight barely reaches.", "Below about 650 feet, sunlight barely reaches."],
+   ["A submarine has no windows anyway. So it finds its way by sound."],
+   ["Mostly, it just listens. That's called passive sonar."],
+   ["Ships, propellers, even whales make sounds that travel far underwater."],
+   ["In the bow sits a huge array of underwater microphones."],
+   ["Older subs used a big air-filled sphere. Newer Virginias use a water-backed array that's cheaper to build and maintain."],
+   ["More arrays line its sides, like ears along the hull."],
+   ["Computers and sonar operators pick out ships from whales and waves."],
+   ["And the coolest part is still coming: how a sub gets back up, sometimes through solid ice."],
+   ["But first, a hundred and forty-five people inside need something more basic than sound. Air.", "But first, 145 people inside need something more basic than sound. Air."]
+  ]},
+  {"id": "c6", "level": 6, "tag": "AIR AND WATER", "name": "Air made from the sea", "fact": null, "fact_at": null, "lines": [
+   ["A submarine makes its own oxygen, from seawater."],
+   ["First, distillers turn seawater into fresh water."],
+   ["Some of it is for drinking, cooking and showers."],
+   ["Some goes into a machine that runs electricity through it."],
+   ["That splits water into hydrogen and oxygen. It's called electrolysis."],
+   ["The oxygen goes into the air. The hydrogen is safely disposed of."],
+   ["What about the carbon dioxide everyone breathes out?"],
+   ["Scrubbers pull it out of the air. Then it's squeezed and pumped overboard."],
+   ["So nearly every breath on board was made by the ship."],
+   ["Would you breathe machine-made air for three months?", "Would you breathe machine-made air for 3 months?"]
+  ]},
+  {"id": "c7", "level": 7, "tag": "THE MASTS", "name": "Cameras, not a periscope", "fact": "Xbox controllers began with USS Colorado (SSN 788)", "fact_at": 7, "lines": [
+   ["This submarine has no periscope. It uses cameras instead."],
+   ["Two photonics masts slide up from the sail, on telescoping arms."],
+   ["Each one carries visible and infrared cameras."],
+   ["Because nothing pokes down through the hull, the control room moved down a deck, into a wider part of the ship."],
+   ["The view shows up on screens in the control room."],
+   ["So what do sailors use to aim those cameras? Guess."],
+   ["A video game controller."],
+   ["An Xbox controller, which usually costs under thirty dollars.", "An Xbox controller, which usually costs under $30."],
+   ["Younger sailors already know it, so it takes less training."],
+   ["The old handgrip and control panel? About thirty-eight thousand dollars.", "The old handgrip and control panel? About $38,000."],
+   ["Cameras show the world outside. But life inside is a whole other story."]
+  ]},
+  {"id": "c8", "level": 8, "tag": "LIFE ABOARD", "name": "Three sailors, two beds", "fact": "Crew of 145: 17 officers and 128 enlisted (Navy)", "fact_at": 1, "lines": [
+   ["On a submarine, three sailors can share two beds.", "On a submarine, 3 sailors can share 2 beds."],
+   ["It's called hot racking. The bunk is still warm when the next sailor climbs in."],
+   ["There's no sunrise down here. No sunset. Just the clock."],
+   ["For decades, sub crews even ran on eighteen-hour days.", "For decades, sub crews even ran on 18-hour days."],
+   ["The Navy found that wore people out. Now crews keep a regular day."],
+   ["A sub like this can stay underwater for up to about three months.", "A sub like this can stay underwater for up to about 3 months."],
+   ["And the limit isn't air or fuel. It's food."],
+   ["Food is packed into every spare inch."],
+   ["Including more than a thousand pounds of coffee.", "Including more than 1,000 pounds of coffee."],
+   ["Priorities."],
+   ["Getting down is easy. Getting back up in a hurry is where it gets wild."]
+  ]},
+  {"id": "c9", "level": 9, "tag": "SURFACING", "name": "Back up, through the ice", "fact": null, "fact_at": null, "lines": [
+   ["In an emergency, a submarine can blast itself to the surface."],
+   ["Normally, surfacing is calm. The planes tilt up, and the sub climbs."],
+   ["Compressed air pushes water out of the ballast tanks, and the sub gets lighter than the sea."],
+   ["But in an emergency, the crew can blow the main tanks all at once."],
+   ["High-pressure air drives the water out, and the sub races for the surface."],
+   ["And in the Arctic, a sub can come up through the ice."],
+   ["This March, U.S.S. Delaware broke up through Arctic ice, to start three weeks of research and testing.", "This March, USS Delaware broke up through Arctic ice, to start 3 weeks of research and testing."],
+   ["Imagine opening the hatch, and stepping out onto a frozen ocean."],
+   ["Sink on purpose. Breathe air made from seawater. Come back up through ice."],
+   ["That's how a nuclear submarine works."]
+  ]},
+  {"id": "close", "level": 99, "name": "Close", "fact": null, "fact_at": null, "lines": [
+   ["So, would you breathe machine-made air for three months? And what should we take apart next?", "So, would you breathe machine-made air for 3 months? And what should we take apart next?"],
+   ["Tell me in the comments."],
+   ["Next time: an engine that turns its own braking into extra power. How a Formula One engine works.", "Next time: an engine that turns its own braking into extra power. How a Formula 1 engine works."]
+  ]}
+ ],
+ "shorts": ["c9", "c7", "c1", "c6", "c3", "c2", "c4", "c8", "c5"]
+}
