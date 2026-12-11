@@ -1,0 +1,116 @@
+{
+ "episode": 901,
+ "slug": "nuclear-sub-short",
+ "topic": "Nuclear Submarine",
+ "title": "How a Nuclear Submarine Works",
+ "next_topic": "a Nuclear Submarine",
+ "short_kicker": "HOW A NUCLEAR SUBMARINE WORKS",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": [
+  "Never",
+  "steam"
+ ],
+ "voice": "bm_george",
+ "speed": 1.04,
+ "shorts": [
+  "c1"
+ ],
+ "shorts_count": 1,
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "How does a submarine run for decades without refueling?"
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "SEA TRIALS",
+   "name": "Inside the Newest Attack Sub",
+   "fact": "SSN 800: the 27th Virginia-class sub",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Last week, America's newest attack sub went to sea for the first time."
+    ],
+    [
+     "It's longer than a football field, and runs on one nuclear reactor."
+    ],
+    [
+     "Inside, splitting uranium atoms makes heat."
+    ],
+    [
+     "That heat goes into water kept under pressure, so it can't boil."
+    ],
+    [
+     "That heats a second loop of water into steam."
+    ],
+    [
+     "The steam spins turbines that turn the shaft and make power."
+    ],
+    [
+     "How often does it refuel? Guess."
+    ],
+    [
+     "Never. The reactor is designed to last all thirty-three years of its life.",
+     "Never. The reactor is designed to last all 33 years of its life."
+    ],
+    [
+     "To dive, it floods tanks with seawater, and gets heavier than the sea."
+    ],
+    [
+     "To surface, compressed air blows the water out."
+    ],
+    [
+     "And no periscope. Just cameras on telescoping masts."
+    ],
+    [
+     "A hundred and thirty-two people live inside. Would you?",
+     "132 people live inside. Would you?"
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Tell me in the comments."
+    ]
+   ]
+  }
+ ],
+ "extra_title": "How a Nuclear Submarine Works (America's Newest Just Went to Sea)",
+ "extra_description": "USS Arkansas (SSN 800), the 27th Virginia-class attack submarine, just finished its first sea trials, and the shipyard plans to deliver it to the Navy by the end of the year. Here is how a boat like it works: a reactor that heats pressurized water, a second loop that makes steam, turbines that turn the shaft and make electricity, and ballast tanks that let it dive and surface. Its reactor is designed to last the whole 33-year life of the ship without refueling.\n\n132 people live inside. Would you? Tell me in the comments.\n\nFull video soon.",
+ "hashtags": [
+  "#howitworks",
+  "#submarine",
+  "#engineering"
+ ],
+ "tags": [
+  "how it works",
+  "nuclear submarine",
+  "submarine",
+  "virginia class",
+  "uss arkansas",
+  "engineering",
+  "nuclear reactor",
+  "shorts"
+ ],
+ "sources": [
+  "HII, Newport News Shipbuilding completes initial sea trials of Arkansas (SSN 800), Dec 4 2026: https://www.asdnews.com/news/defense/2026/12/04/hiis-newport-news-shipbuilding-completes-initial-sea-trials-virginiaclass-submarine-arkansas-ssn-800",
+  "U.S. Navy fact file, Attack Submarines (SSN): https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/article/2169558/attack-submarines-ssn/",
+  "U.S. Naval Nuclear Propulsion Program (DOE/Navy report): https://www.energy.gov/sites/default/files/2021-07/2020%20United%20States%20Naval%20Nuclear%20Propulsion%20Program%20v3.pdf",
+  "University of Illinois Physics Van, Submarine moving up and down: https://van.physics.illinois.edu/ask/listing/2172"
+ ]
+}
