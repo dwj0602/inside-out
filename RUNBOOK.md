@@ -62,7 +62,7 @@ Prefer manufacturers, agencies, engineering papers, museums and major outlets. K
 {"episode": 1, "slug": "nuclear-submarine", "topic": "Nuclear Submarine",
  "title": "How a Nuclear Submarine Actually Works", "next_topic": "a Formula 1 Engine",
  "short_kicker": "HOW A NUCLEAR SUBMARINE WORKS",
- "highlight": [], "voice": "bm_george", "speed": 1.0,
+ "highlight": [], "voice": "bm_george", "speed": 1.05,
  "thumb": {"left": ["c1", 5.0], "right": ["c5", 6.0], "word": "NUCLEAR SUB", "left_label": "OUTSIDE", "right_label": "INSIDE"},
  "scenes": [
   {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
@@ -118,7 +118,36 @@ channel "entertaining" means wonder, surprise and a little wit. The content rule
 - **Close:** the comment question names the "would you" moment or the part people liked most, then the next-topic
   tease with one concrete hook detail ("Next time: a ship that hides under the ocean for months. How a nuclear
   submarine works.").
-- **Voice speed 1.0** (was 0.96) for a brisker read. If the total falls under 6:00, add a real detail, not filler.
+- **Voice speed 1.05** (1.0 until Dec 13, 2026) for a brisker, more energetic read. If the total falls under 6:00, add a real detail, not filler.
+
+**Story rules (added Dec 13, 2026: Daniel asked for videos that tell a story and are entertaining, not just facts).**
+These sit on top of the hook and engagement rules; the content rules above still win over every rule here.
+- **One story, one main character: you.** Before writing lines, write the story in 3 sentences in your notes: what
+  you want, what goes wrong or gets harder, how it ends. If you can't, the video is a list of facts; rethink it.
+- **Shape:** the cold open drops the viewer into the most intense moment, then rewinds. Chapters climb: each one
+  raises the stakes or adds a new problem. Around two thirds in comes a turn (a setback, a surprise, a hard choice).
+  The last chapter is the climax and pays off the cold open.
+- **Every chapter is a scene, not a topic.** Open on a specific moment (where you are, what is happening, what you
+  want right now), put something at risk (time, money, safety, pride, a choice), let the facts happen to you inside
+  that moment, and end on a turn or a punch. "The reactor splits uranium" is a topic; "Your first watch in the
+  reactor room. One gauge flickers." is a scene that can then explain the reactor.
+- **Every Short is a complete micro-story** (each chapter becomes a Short): hook in the first line, a problem by
+  line 3, a turn in the middle, and a last line that pays off or leaves a sharp question. Read each chapter alone and
+  ask: would a stranger watch to the end?
+- **Recurring people and objects.** Give the story 1-2 recurring, fictional, ordinary characters or objects (a
+  sister, a crewmate, a coach, an old controller) that come back and pay off at the end. Never real individuals.
+- **Show the feeling, then the fact.** A sensory beat (cold air, shaking hands, a buzzing phone) before the number,
+  then a reaction after it. Short quoted lines of dialogue are welcome ("Your coach just says: again.").
+- **Narrator energy:** confident, conversational, contractions, present tense. Never "In this chapter", "Let's look
+  at", "It's important to note".
+- **Music is part of the story** (see step 9): punch lines of 3 words or fewer get the beat cut out under them, so
+  save them for the moments that should hit hardest.
+- **Inside Out: make each video one mission through the machine.** Put the viewer aboard with a job and a goal
+  ("Your first patrol. Ninety days. Nobody can know you're there." / "You're riding one jet from the hangar to the
+  catapult."). Order the parts in the order the mission meets them, and make each part's engineering the thing that
+  solves the problem the mission just hit. Mark imagined situations as imagined ("Imagine the alarm goes off.").
+  Every engineering fact stays real and sourced; a scenario is a frame, never an invented spec, never classified-
+  sounding detail, and emergencies are about how the machine responds, never how to cause or defeat anything.
 
 ## 5. Voice
 
@@ -184,6 +213,9 @@ python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one per part of 16 s or more (default order: last first)
 ```
+
+Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
+
 Set `"shorts"` in script.json to EVERY part, most visual first (e.g. `["c5", "c3", "c1", "c4", "c2", "c6", "c7", "c8"]`); they
 post about 3 a day in that order. Each must be 16-60 s. Read every preview.
 
