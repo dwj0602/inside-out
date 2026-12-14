@@ -22,6 +22,13 @@
   "status": "todo"
  },
  {
+  "slug": "stealth-fighter",
+  "topic": "How Stealth Aircraft Hide From Radar",
+  "angle": "shape, materials, internal bays, heat signature (public information only)",
+  "status": "todo",
+  "why": "Weekly review Dec 13, 2026: Inside Out's two military videos are its best by far (nuclear submarine Short 1,288 views; the carrier's jet-landing Shorts 237 and 159, vs 1-26 for its other parts), so the remaining military-aircraft topic moves up to right after the F1 engine (video 3, already teased in video 2's outro). Public information only. The timely-topic check can still override."
+ },
+ {
   "slug": "hoover-dam",
   "topic": "How the Hoover Dam Was Built and How It Works",
   "angle": "diverting the Colorado, pouring concrete, cooling pipes, turbines, spillways, power to millions",
@@ -97,12 +104,6 @@
   "slug": "bridge-suspension",
   "topic": "How a Suspension Bridge Holds Up",
   "angle": "towers, main cables, anchorages, deck, wind and earthquakes",
-  "status": "todo"
- },
- {
-  "slug": "stealth-fighter",
-  "topic": "How Stealth Aircraft Hide From Radar",
-  "angle": "shape, materials, internal bays, heat signature (public information only)",
   "status": "todo"
  },
  {
