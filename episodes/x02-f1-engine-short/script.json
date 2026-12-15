@@ -1,0 +1,117 @@
+{
+ "episode": 902,
+ "slug": "f1-engine-short",
+ "topic": "Formula 1 Engine",
+ "title": "Inside a Formula 1 Engine",
+ "next_topic": "a Formula 1 Engine",
+ "short_kicker": "HOW AN F1 ENGINE WORKS",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": [
+  "electric",
+  "generator",
+  "battery"
+ ],
+ "voice": "bm_george",
+ "speed": 1.05,
+ "shorts": [
+  "c1"
+ ],
+ "shorts_count": 1,
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "How does an F1 engine run half on electricity?"
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "ONE LAP",
+   "name": "Half Electric",
+   "fact": "Old F1 engines: about 20% electric power",
+   "fact_at": 1,
+   "lines": [
+    [
+     "F1's youngest-ever champion just got his trophy. He's twenty.",
+     "F1's youngest-ever champion just got his trophy. He's 20."
+    ],
+    [
+     "His engine is built to be half electric. Ride one lap inside it."
+    ],
+    [
+     "Behind the driver: a one-point-six-litre V6, turbocharged.",
+     "Behind the driver: a 1.6-litre V6, turbocharged."
+    ],
+    [
+     "Turn one. He brakes hard."
+    ],
+    [
+     "A motor in the drivetrain flips into a generator."
+    ],
+    [
+     "It turns speed into electricity for the battery."
+    ],
+    [
+     "On the straight, it's a motor again. Guess how strong."
+    ],
+    [
+     "Three hundred fifty kilowatts.",
+     "350 kilowatts."
+    ],
+    [
+     "Almost triple the old one. About four hundred seventy horsepower.",
+     "Almost triple the old one. About 470 horsepower."
+    ],
+    [
+     "Drain the battery too early, and the next straight gets slow."
+    ],
+    [
+     "This year, managing that battery became part of how races are won."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "What should we take apart next? Tell me in the comments."
+    ]
+   ]
+  }
+ ],
+ "extra_title": "How an F1 Engine Works in 2026 (Built to Be Half Electric)",
+ "extra_description": "On December 12, F1's youngest-ever world champion received his trophy at the FIA gala in Shanghai, closing the first season of F1's new engine rules. Here is how a 2026 F1 power unit works: a 1.6-litre turbocharged V6, no MGU-H any more, and an electric motor-generator that recovers energy under braking and gives back 350 kW, almost three times the old 120 kW. The rules aim for a roughly 50/50 split between combustion and electric power, up from about 20% electric before, and managing the battery became a big part of racing.\n\nWhat should we take apart next? Tell me in the comments.\n\nFull video soon.",
+ "hashtags": [
+  "#howitworks",
+  "#f1",
+  "#engineering"
+ ],
+ "tags": [
+  "how it works",
+  "f1 engine",
+  "formula 1",
+  "f1 2026",
+  "hybrid engine",
+  "mgu-k",
+  "engineering",
+  "shorts"
+ ],
+ "sources": [
+  "Formula 1, 2026 regulations explained: F1's new power units: https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd",
+  "The Race, F1 2026 new engine rules explained: https://www.the-race.com/formula-1/f1-2026-new-power-unit-engine-rules-explained/",
+  "Honda, 2026 F1 explained: https://global.honda/en/F1/features/f1-explained/06/",
+  "Motor Sport, Abu Dhabi brings a mixed first year of F1's new rules to a close (Dec 3 2026): https://www.motorsportmagazine.com/articles/single-seaters/f1/abu-dhabi-brings-a-mixed-first-year-of-f1s-new-rules-to-a-close/",
+  "Crash.net, FIA gala in Shanghai (Dec 12 2026): https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala"
+ ]
+}
