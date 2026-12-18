@@ -9,7 +9,7 @@ How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbna
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
 it uploads the video scheduled for its `publish_at`: one video every other day at **3:00 PM New York time** since
 Dec 13, 2026 (Dec 13, 15, 17 ..., shared with What If It Was You; the other two channels post on the days in between; `cycle_anchor` in
-channel.json, see `engine/schedule.py`), and one Short per part, spread evenly from 8 AM to 9 PM over the two days until
+channel.json, see `engine/schedule.py`), and the best 5 parts as Shorts, spread evenly from 8 AM to 9 PM over the two days until
 the next video, so the channel posts Shorts every day. This task runs every night; step 0 makes it a no-op while the
 last video is still queued, so it builds on the evening a video goes public.
 Schedule and labels live in `channel.json`.
@@ -54,6 +54,14 @@ searching this week (news, viral stories, new films or shows, anniversaries, sea
 or a new topic that fits this channel's format and rules. If one is clearly timely, move it to the front (or add it)
 and write one line in its `"why"` field saying why now. Otherwise keep the order. Never pick a topic only because it
 is trending if it breaks the content rules.
+
+**Pick subjects people already search for (added Dec 18, 2026; Shorts views showed it).** The topic is a real,
+named thing, event or habit with search demand this month: check with 2-3 WebSearches that people are talking about it
+now. An invented scenario is fine only when it is tied to a real, named subject in the title and in line 1 of each
+chapter. The content rules above still win.
+For this channel: a machine, vehicle or structure people are searching for this month (a launch, a new ship, a
+crash investigation, a record). The Nuclear Submarine Shorts, which named the submarine in line 1, got about 1K
+views each; the Aircraft Carrier Shorts, which didn't, got 4-237.
 
 ## 3. Research (WebSearch, 10-20 searches)
 
@@ -116,10 +124,15 @@ channel "entertaining" means wonder, surprise and a little wit. The content rule
 - **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per part.
 - **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
   asked for goes. Never pad to reach the runtime; add a better real detail instead.
-- **Every part must work as a Short** (every part becomes a Short, watched by people who never saw the video). Line 1 of each
+- **Every part must work as a Short** (the best 5 become Shorts, watched by people who never saw the video; write
+  every part so it could be one). Line 1 of each
   part is a surprising fact or a vivid image, under 12 words, that makes sense with no context ("A jet hits the deck
   at one hundred fifty miles an hour." works; "This is the hull." does not). The part's last line also lands on its
   own, so the Short ends on a punch, not mid-thought.
+- **Line 1 of every part names the subject in plain words** (added Dec 18, 2026), so a viewer who lands on its Short
+  knows what the video is about within 2 seconds. Use the word a person would search for ("submarine", "aircraft carrier", "rocket"), not a pronoun
+  or a scene detail alone. Example: "An aircraft carrier's hull is a floating city of steel." not "Deep inside the hull..." Before drawing scenes, count the parts whose line 1 contains the topic
+  word; every one must pass.
 - **Close:** the comment question names the "would you" moment or the part people liked most, then the next-topic
   tease with one concrete hook detail ("Next time: a ship that hides under the ocean for months. How a nuclear
   submarine works.").
@@ -223,7 +236,7 @@ Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usag
 python3 engine/mix.py episodes/epNN-slug        # add 15-25 cues in episodes/epNN-slug/sfx.py (see reference): most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one per part of 16 s or more (default order: last first)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4, the best 5 parts of 16 s or more
 ```
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
@@ -234,8 +247,10 @@ so it sits at `../channel-music`. mix.py prints `music tracks ...` when it uses 
 `no tracks found, generated score`, the episode fell back to the generated music: say so in your end summary. Never copy
 tracks into this public repo, and never add or remove tracks yourself.
 
-Set `"shorts"` in script.json to EVERY part, most visual first (e.g. `["c5", "c3", "c1", "c4", "c2", "c6", "c7", "c8"]`); they
-post in that order, spread over the two days until the next video. Each must be 16-60 s. Read every preview.
+Set `"shorts"` in script.json to the 5 strongest parts, most visual first (e.g. `["c5", "c3", "c1", "c4", "c2"]`;
+Dec 18, 2026, Daniel's choice: fewer, stronger Shorts; `"shorts_count"` changes the number). Pick parts whose line 1
+names the subject and that land alone. They post in that order, spread over the two days until the next video. Each
+must be 16-60 s. Read every preview.
 
 ## 10. `meta.json`
 
