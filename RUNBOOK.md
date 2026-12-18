@@ -215,7 +215,7 @@ the engineering in every frame makes sense (parts in the right place, flows in t
 ```bash
 cd episodes/epNN-slug && nohup python3 ../../engine/render.py . --jobs 2 > build/render.log 2>&1 &
 ```
-Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 minutes). Every scene must end `rc=0`.
+Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usage) (shell calls time out after 10 minutes). Every scene must end `rc=0`.
 
 ## 9. Sound, assembly, thumbnail, Shorts
 
