@@ -1,0 +1,49 @@
+{
+ "title": "How an F1 Engine Actually Works",
+ "title_tests": [
+  "How an F1 Engine Actually Works",
+  "How an F1 Engine Works: 11 Seconds of Battery",
+  "How a 2026 F1 Engine Runs Half on Electricity"
+ ],
+ "description": "Flat out, an F1 car's battery is empty in about 11 seconds. We cut a 2026-style Formula 1 power unit open, blueprint style, and ride one imagined race from the driver's seat: the 1.6-litre V6 allowed to spin 15,000 times a minute, the turbo that made clean starts harder this year, the brakes that turn speed into electricity, the 350 kW electric motor, the fuel made from waste, why drivers lift off on purpose, and how overtake mode decides a last-lap pass. Timely, too: the first season of F1's new half-electric engines has just ended, and F1 plans to shift the balance back toward the engine in 2027.",
+ "tags": [
+  "how it works",
+  "f1 engine",
+  "formula 1 engine",
+  "how f1 engines work",
+  "f1 2026",
+  "f1 power unit",
+  "hybrid engine",
+  "mgu-k",
+  "turbo lag",
+  "overtake mode",
+  "super clipping",
+  "energy recovery",
+  "sustainable fuel",
+  "engineering",
+  "explained",
+  "blueprint"
+ ],
+ "hashtags": [
+  "#engineering",
+  "#howitworks",
+  "#f1"
+ ],
+ "sources": [
+  "Engine, turbo, battery and MGU-K specs; engines per driver per season (Mercedes-AMG F1 W17 2026 spec sheet): https://www.mercedesamgf1.com/f1-w17-2026-technical-specifications",
+  "MGU-H deleted, MGU-K 350 kW (was 120), ~50% electric, overtake mode replaces DRS, sustainable fuel (Formula 1): https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd",
+  "Engine ~400 kW; electric push fades from 290 km/h, zero at 355 km/h; overtake mode 350 kW to 337 km/h (Formula 1/FIA): https://www.formula1.com/en/latest/article/explained-2026-power-unit-regulations-fia.68izKQ2tn1voQPWvgLVMXN",
+  "160 kg of fuel per race in 2013 vs a 70 kg target; over 1,000 hp (Formula 1): https://www.formula1.com/en/latest/article/more-efficient-less-fuel-and-carbon-net-zero-7-things-you-need-to-know-about.ZhtzvU3cPCv8QO7jtFxQR",
+  "Energy-based fuel flow, 100% sustainable fuel (Honda): https://global.honda/en/F1/features/2026_Commentary/regulations/",
+  "Turbo lag; grid panels flash blue for 5 s before the start (Formula 1): https://www.formula1.com/en/latest/article/explained-why-race-starts-will-be-different-in-2026.7ADR4zkfl299T7i3ZYVTYK",
+  "MGU-K can't push until about 50 km/h at the start (ESPN): https://africa.espn.com/f1/story/_/id/48087647/craziest-f1-start-ever-why-australian-grand-prix-2026-see-chaos-off",
+  "Brakes up to 1,200 °C (Formula 1): https://www.formula1.com/en/latest/article.watch-the-drivers-rely-heavily-on-their-brakes-at-high-speed-monza-so-how-do.3SBdVFYO9vIr1XM9nLVs1S.html",
+  "Energy recovery eases the rear brakes (The Drive): https://www.thedrive.com/news/how-brembo-redesigned-f1-brakes-for-the-2026-power-unit-revolution",
+  "Clipping and super clipping; 350 kW and 250 kW recovery (RACER): https://racer.com/racerpedia/series-guides/formula-1/what-is-clipping-and-super-clipping",
+  "4 MJ isn't enough for a flat-out lap; lift and coast; 2027: electric 350 to 300 kW (Motor Sport): https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-2027-engine-regulations-how-and-why-the-power-unit-rules-are-changing/",
+  "Mercedes F1 engine over 50% efficient on the dyno, 2017 (Motorsport.com): https://www.motorsport.com/f1/news/mercedes-f1-engine-hits-new-benchmark-on-dyno-952330/",
+  "Most road cars about 30% efficient (Jalopnik): https://jalopnik.com/2147096/f1-vs-car-engines-thermal-efficiency/",
+  "One atmosphere per 33 ft of seawater (NOAA): https://oceanservice.noaa.gov/facts/pressure.html",
+  "Our math: 4 MJ / 350 kW = 11.4 s; 4 MJ = 1.1 kWh, about 1 h of a 1,000 W microwave; 350 bar = about 3,500 m of seawater. The race, driver and engineer Sam are imagined."
+ ]
+}

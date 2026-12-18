@@ -16,5 +16,14 @@
   "publish_at_local": "Tue Dec 15 2026 03:00 PM ET",
   "duration_s": 498.4,
   "created_at": "2026-12-11T23:50:18Z"
+ },
+ {
+  "episode": 3,
+  "slug": "f1-engine",
+  "title": "How an F1 Engine Actually Works",
+  "publish_at": "2026-12-19T20:00:00Z",
+  "publish_at_local": "Sat Dec 19 2026 03:00 PM ET",
+  "duration_s": 424.5,
+  "created_at": "2026-12-18T01:18:01Z"
  }
 ]
