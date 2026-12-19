@@ -24,11 +24,12 @@
   "episode": 3
  },
  {
-  "slug": "stealth-fighter",
-  "topic": "How Stealth Aircraft Hide From Radar",
-  "angle": "shape, materials, internal bays, heat signature (public information only)",
-  "status": "todo",
-  "why": "Weekly review Dec 13, 2026: Inside Out's two military videos are its best by far (nuclear submarine Short 1,288 views; the carrier's jet-landing Shorts 237 and 159, vs 1-26 for its other parts), so the remaining military-aircraft topic moves up to right after the F1 engine (video 3, already teased in video 2's outro). Public information only. The timely-topic check can still override."
+  "slug": "stealth-bomber",
+  "topic": "How a Stealth Bomber Hides From Radar",
+  "angle": "shape, edges, coatings, buried engines, cooled exhaust, contrails, long missions (public information only)",
+  "status": "done",
+  "why": "Weekly review Dec 13, 2026: Inside Out's two military videos are its best by far (nuclear submarine Short 1,288 views; the carrier's jet-landing Shorts 237 and 159, vs 1-26 for its other parts), so the remaining military-aircraft topic moves up to right after the F1 engine (video 3, already teased in video 2's outro). Public information only. The timely-topic check can still override. Dec 19, 2026: built as a stealth bomber (B-2 outline, B-21 as the news hook: the Air Force agreed to raise B-21 production capacity 25% this year, first operational one due at Ellsworth AFB in 2027; F-47 and B-21 guides in the news the week of Dec 17). Video 3's outro promised 'how stealth aircraft hide'.",
+  "episode": 4
  },
  {
   "slug": "hoover-dam",

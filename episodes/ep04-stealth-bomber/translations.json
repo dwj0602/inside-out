@@ -1,0 +1,87 @@
+{
+ "es": {
+  "title": "Cómo se esconde realmente un bombardero furtivo del radar",
+  "intro": "Un bombardero furtivo mide 172 pies (52 metros) de envergadura, y el radar está hecho justo para encontrar algo así. Abrimos, al estilo de un plano técnico, un ala volante tipo B-2 y vivimos un vuelo de entrenamiento imaginario desde el asiento del piloto: por qué el eco del radar se debilita tan rápido con la distancia, por qué no tiene cola, por qué todos sus bordes apuntan en las mismas pocas direcciones, los recubrimientos que absorben el radar, los cuatro motores ocultos dentro del ala, el escape enfriado y extendido sobre una cubierta de losetas, la estela que el radar no ve pero cualquiera puede ver, y la misión récord de 44 horas. Y llega en buen momento: la Fuerza Aérea está acelerando la producción del próximo bombardero furtivo, el B-21 Raider, y el primero operativo debe llegar a la base de Ellsworth en 2027. Todo aquí es información pública.\n\n¿Qué deberíamos desarmar la próxima vez? Cuéntanoslo en los comentarios.",
+  "chapters": [
+   "Introducción",
+   "El radar: gritar en un cañón",
+   "Las matemáticas: encoger, no desaparecer",
+   "La forma: sin cola, sin esquinas",
+   "Los bordes: cada línea alineada",
+   "La piel: un recubrimiento que bebe radar",
+   "Los motores: cuatro reactores escondidos",
+   "El calor: enfriar tu aliento",
+   "La estela: una línea en el cielo",
+   "El largo viaje: cuarenta y cuatro horas",
+   "¿Qué deberíamos desarmar la próxima vez?"
+  ]
+ },
+ "pt": {
+  "title": "Como um bombardeiro furtivo se esconde do radar de verdade",
+  "intro": "Um bombardeiro furtivo tem 172 pés (52 metros) de envergadura, e o radar foi feito justamente para encontrar algo assim. Abrimos, no estilo de uma planta técnica, uma asa voadora do tipo B-2 e acompanhamos um voo de treino imaginário do assento do piloto: por que o eco do radar enfraquece tão rápido com a distância, por que ele não tem cauda, por que todas as bordas apontam para as mesmas poucas direções, os revestimentos que absorvem o radar, os quatro motores escondidos dentro da asa, o escapamento resfriado e espalhado sobre um deck de placas, o rastro que o radar não vê mas qualquer pessoa vê, e a missão recorde de 44 horas. E chega na hora certa: a Força Aérea está acelerando a produção do próximo bombardeiro furtivo, o B-21 Raider, e o primeiro operacional deve chegar à base de Ellsworth em 2027. Tudo aqui é informação pública.\n\nO que devemos desmontar na próxima vez? Conte nos comentários.",
+  "chapters": [
+   "Introdução",
+   "O radar: gritar num cânion",
+   "A matemática: encolher, não sumir",
+   "A forma: sem cauda, sem cantos",
+   "As bordas: cada linha alinhada",
+   "O revestimento: uma pele que bebe radar",
+   "Os motores: quatro jatos escondidos",
+   "O calor: esfriando o seu sopro",
+   "O rastro: uma linha no céu",
+   "A longa jornada: quarenta e quatro horas",
+   "O que devemos desmontar na próxima vez?"
+  ]
+ },
+ "hi": {
+  "title": "स्टेल्थ बॉम्बर रडार से असल में कैसे छिपता है",
+  "intro": "एक स्टेल्थ बॉम्बर के पंख 172 फ़ीट (52 मीटर) चौड़े होते हैं, और रडार ठीक ऐसी ही चीज़ ढूँढने के लिए बना है। हम ब्लूप्रिंट स्टाइल में B-2 जैसे फ़्लाइंग विंग को खोलते हैं और पायलट की सीट से एक काल्पनिक ट्रेनिंग फ़्लाइट करते हैं: दूरी बढ़ने पर रडार की गूँज इतनी जल्दी क्यों कमज़ोर होती है, इसमें पूँछ क्यों नहीं है, इसके सारे किनारे कुछ गिनी-चुनी दिशाओं में ही क्यों होते हैं, रडार को सोखने वाली कोटिंग, पंख के अंदर छिपे चार इंजन, ठंडा करके टाइलों वाले डेक पर फैलाया गया एग्ज़ॉस्ट, वह सफ़ेद लकीर जो रडार नहीं देख पाता पर कोई भी देख सकता है, और 44 घंटे का रिकॉर्ड मिशन। सही समय पर भी: एयर फ़ोर्स अगले स्टेल्थ बॉम्बर B-21 रेडर का उत्पादन तेज़ कर रही है, और पहला ऑपरेशनल विमान 2027 में एल्सवर्थ एयर फ़ोर्स बेस पहुँचना है। यहाँ सब कुछ सार्वजनिक जानकारी है।\n\nअगली बार हमें क्या खोलकर देखना चाहिए? कमेंट में बताइए।",
+  "chapters": [
+   "शुरुआत",
+   "रडार: घाटी में आवाज़ लगाना",
+   "गणित: गायब नहीं, छोटा होना",
+   "आकार: न पूँछ, न कोने",
+   "किनारे: हर लकीर एक सीध में",
+   "परत: रडार को पीने वाली कोटिंग",
+   "इंजन: चार जेट छिपाना",
+   "गर्मी: अपनी साँस ठंडी करना",
+   "कॉन्ट्रेल: आसमान में एक लकीर",
+   "लंबा सफ़र: चौवालीस घंटे",
+   "अगली बार हमें क्या खोलकर देखना चाहिए?"
+  ]
+ },
+ "fr": {
+  "title": "Comment un bombardier furtif échappe vraiment au radar",
+  "intro": "Un bombardier furtif mesure 172 pieds (52 mètres) d'envergure, et le radar est fait précisément pour trouver ce genre de chose. Nous ouvrons, façon plan technique, une aile volante de type B-2 et suivons un vol d'entraînement imaginaire depuis le siège du pilote : pourquoi l'écho radar faiblit si vite avec la distance, pourquoi il n'a pas de dérive, pourquoi tous ses bords pointent dans quelques directions seulement, les revêtements qui absorbent le radar, les quatre moteurs cachés dans l'aile, l'échappement refroidi et étalé sur un pont recouvert de tuiles, la traînée que le radar ne voit pas mais que tout le monde voit, et la mission record de 44 heures. Et c'est d'actualité : l'US Air Force accélère la production du prochain bombardier furtif, le B-21 Raider, et le premier appareil opérationnel doit arriver à la base d'Ellsworth en 2027. Tout ici est de l'information publique.\n\nQue devrions-nous démonter la prochaine fois ? Dites-le-nous en commentaire.",
+  "chapters": [
+   "Introduction",
+   "Le radar : crier dans un canyon",
+   "Les maths : rétrécir, pas disparaître",
+   "La forme : ni dérive, ni angles",
+   "Les bords : chaque ligne alignée",
+   "La peau : un revêtement qui boit le radar",
+   "Les moteurs : cacher quatre réacteurs",
+   "La chaleur : refroidir son souffle",
+   "La traînée : une ligne dans le ciel",
+   "Le long trajet : quarante-quatre heures",
+   "Que devrions-nous démonter la prochaine fois ?"
+  ]
+ },
+ "de": {
+  "title": "Wie sich ein Tarnkappenbomber wirklich vor dem Radar versteckt",
+  "intro": "Ein Tarnkappenbomber hat 172 Fuß (52 Meter) Spannweite, und Radar ist genau dafür gebaut, so etwas zu finden. Wir schneiden einen Nurflügel im Stil der B-2 im Blaupausen-Look auf und erleben einen erfundenen Trainingsflug vom Pilotensitz aus: warum das Radarecho mit der Entfernung so schnell schwächer wird, warum er kein Leitwerk hat, warum alle Kanten in nur wenige Richtungen zeigen, die Beschichtungen, die Radar schlucken, die vier im Flügel versteckten Triebwerke, der gekühlte Abgasstrahl über einem gekachelten Deck, der Kondensstreifen, den das Radar nicht sieht, aber jeder andere, und die Rekordmission von 44 Stunden. Und es passt zur Zeit: Die US Air Force beschleunigt die Produktion des nächsten Tarnkappenbombers, der B-21 Raider, und die erste einsatzbereite Maschine soll 2027 auf der Ellsworth Air Force Base ankommen. Alles hier sind öffentliche Informationen.\n\nWas sollen wir als Nächstes zerlegen? Schreib es in die Kommentare.",
+  "chapters": [
+   "Einstieg",
+   "Das Radar: Rufen in einer Schlucht",
+   "Die Mathematik: schrumpfen statt verschwinden",
+   "Die Form: kein Leitwerk, keine Ecken",
+   "Die Kanten: jede Linie ausgerichtet",
+   "Die Haut: eine Schicht, die Radar trinkt",
+   "Die Triebwerke: vier Jets verstecken",
+   "Die Hitze: den Atem kühlen",
+   "Der Kondensstreifen: eine Linie am Himmel",
+   "Die lange Reise: vierundvierzig Stunden",
+   "Was sollen wir als Nächstes zerlegen?"
+  ]
+ }
+}

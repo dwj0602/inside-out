@@ -1,0 +1,45 @@
+{
+ "title": "How a Stealth Bomber Actually Hides From Radar",
+ "title_tests": [
+  "How a Stealth Bomber Actually Hides From Radar",
+  "How a Stealth Bomber Actually Works",
+  "How the B-2 Stealth Bomber Hides From Radar"
+ ],
+ "description": "A stealth bomber is 172 feet wide, and radar is built to find exactly that kind of thing. We cut a B-2-style flying wing open, blueprint style, and ride one imagined training flight from the pilot's seat: why radar echoes fade so fast with distance, why the shape has no tail, why every edge points the same few ways, the coatings that soak up radar, the four engines buried inside the wing, the exhaust cooled and spread over a tiled deck, the contrail that radar can't see but anyone can, and the 44-hour record mission. Timely, too: the Air Force is speeding up production of the next stealth bomber, the B-21 Raider, with the first operational one due at Ellsworth Air Force Base in 2027. Everything here is public information.",
+ "tags": [
+  "how it works",
+  "stealth bomber",
+  "b-2 spirit",
+  "b-2 bomber",
+  "how stealth works",
+  "stealth technology",
+  "how stealth aircraft hide from radar",
+  "radar",
+  "b-21 raider",
+  "flying wing",
+  "air force",
+  "aviation",
+  "engineering",
+  "explained",
+  "blueprint"
+ ],
+ "hashtags": [
+  "#engineering",
+  "#howitworks",
+  "#stealth"
+ ],
+ "sources": [
+  "B-2 size, engines (four GE F118, 17,300 lb each), crew, range (6,000 nm unrefueled), ceiling (Northrop Grumman): https://www.northropgrumman.com/what-we-do/aircraft/b-2-stealth-bomber/technical-details",
+  "B-2 inventory (20), unit cost ($1.157 billion, FY1998 dollars), reduced signatures, composites and special coatings (U.S. Air Force fact sheet, Whiteman AFB): https://www.whiteman.af.mil/About/Fact-Sheets/Display/Article/886024/",
+  "Engines inside the wing hide the fans; longest sortie just over 44 hours (Los Alamos National Laboratory): https://www.lanl.gov/media/publications/national-security-science/0320-a-wealth-of-stealth",
+  "44-hour mission: two pilots, a modified Army cot, a small toilet (Air & Space Forces Magazine): https://www.airandspaceforces.com/air-force-b-2-spirit-stealth-bomber/",
+  "Radar echo falls with the fourth power of distance; a 1,000x smaller radar cross section cuts detection range about 5.6x (U.S. Air Force Academy course reading): https://usafa-ece.github.io/ece-495-ew/block01/L03_RadarRangeEquation_Reading.html",
+  "Faceted first stealth designs from 2D software; curved surfaces from Tacit Blue led to the B-2 (DARPA): https://www.darpa.mil/news/features/stealth",
+  "Hopeless Diamond model, hexagonal panels aligned with the trailing edge, attention to hinges and doors (Air & Space Forces Magazine): https://www.airandspaceforces.com/article/1192stealth/",
+  "Coatings applied and cured in climate-controlled B-2 hangars (U.S. Air Force): https://www.af.mil/News/Article-Display/Article/135377/new-hangars-establish-bomber-deployment-option",
+  "Low-observable maintenance at Whiteman: 200+ people, paint guns, sanders, razor blades; stealth is the only defense (U.S. Air Force): https://www.whiteman.af.mil/News/Features/Display/Article/325798/lo-section-maintains-stealth/",
+  "Exhaust cooled with bypass air, flattened, over a titanium deck with heat-resistant tiles; chevrons speed mixing (Aviation Week): https://aviationweek.com/aerospace/program-management/closer-look-stealth-part-5-nozzles-exhausts",
+  "Pilot Alert System lidar to warn B-2 crews of contrails (Aviation Week, 1996): https://aviationweek.com/board-lidar-system-detect-b-2-contrails",
+  "B-21 production capacity up 25%, first operational aircraft to Ellsworth AFB in 2027 (Defense News, Feb 2026): https://www.defensenews.com/industry/techwatch/2026/02/24/us-air-force-accelerates-b-21-raider-production-projects-2027-fielding/"
+ ]
+}
