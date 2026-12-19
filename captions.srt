@@ -1,0 +1,487 @@
+1
+00:00:00,600 --> 00:00:05,179
+172 feet of bomber. And a radar is staring
+at it.
+
+2
+00:00:05,289 --> 00:00:09,761
+Imagine a training flight. Your job: cross
+that radar unseen.
+
+3
+00:00:09,870 --> 00:00:12,507
+How do you hide something this big from
+radar?
+
+4
+00:00:12,617 --> 00:00:16,703
+Only 20 of these fly. Each cost over $1
+billion.
+
+5
+00:00:16,813 --> 00:00:20,162
+And the hardest thing to hide isn't on
+radar at all.
+
+6
+00:00:20,272 --> 00:00:23,799
+This is how a stealth bomber works, from
+the inside out.
+
+7
+00:00:26,409 --> 00:00:29,582
+A stealth bomber's real enemy is an echo.
+
+8
+00:00:29,691 --> 00:00:33,912
+40,000 feet. Night. Ahead of you, a wall
+of radar.
+
+9
+00:00:34,023 --> 00:00:38,770
+In the right seat, Ray, your mission
+commander, pours coffee from his thermos.
+
+10
+00:00:38,880 --> 00:00:41,753
+Radar works like shouting in a canyon.
+
+11
+00:00:41,862 --> 00:00:46,188
+It fires a pulse of radio waves, then
+listens for the echo.
+
+12
+00:00:46,298 --> 00:00:49,060
+That echo flies at the speed of light.
+
+13
+00:00:49,170 --> 00:00:53,651
+From 100 miles out, it's back in about
+1/1,000 of a second.
+
+14
+00:00:53,761 --> 00:00:57,473
+Time the echo, and the radar knows exactly
+where you are.
+
+15
+00:00:57,582 --> 00:01:00,511
+Ray sips his coffee. So we just don't
+echo?
+
+16
+00:01:00,622 --> 00:01:03,265
+Not quite. Everything echoes a little.
+
+17
+00:01:03,375 --> 00:01:05,591
+But the physics has a loophole.
+
+18
+00:01:07,501 --> 00:01:11,508
+A stealth bomber doesn't need to vanish.
+It just needs to shrink.
+
+19
+00:01:11,618 --> 00:01:15,627
+Your echo has to fly out, bounce, and come
+all the way back.
+
+20
+00:01:15,737 --> 00:01:20,396
+So it fades twice. Double the distance,
+and it's 16 times weaker.
+
+21
+00:01:20,506 --> 00:01:22,281
+That works in your favor.
+
+22
+00:01:22,392 --> 00:01:27,273
+Shrink your echo 1,000 times. How much
+closer must the radar get?
+
+23
+00:01:27,723 --> 00:01:28,570
+Guess.
+
+24
+00:01:29,019 --> 00:01:31,343
+About 5.6 times closer.
+
+25
+00:01:31,453 --> 00:01:36,249
+A radar that once saw you from far away
+now has to be almost underneath you.
+
+26
+00:01:36,359 --> 00:01:39,691
+How small is a stealth bomber's echo,
+exactly?
+
+27
+00:01:40,140 --> 00:01:41,320
+Classified.
+
+28
+00:01:41,771 --> 00:01:45,063
+But you can see how it's done. It starts
+with the shape.
+
+29
+00:01:46,973 --> 00:01:50,309
+A stealth bomber has no tail. That's on
+purpose.
+
+30
+00:01:50,419 --> 00:01:54,771
+Look out at your wing. One long, smooth
+blade, with nothing sticking up.
+
+31
+00:01:54,882 --> 00:02:00,436
+A tail fin meeting a body makes a corner.
+And corners throw radar straight back.
+
+32
+00:02:00,546 --> 00:02:06,054
+Think of a tilted mirror. Shine a flashlight at
+it, and the light flies off somewhere else.
+
+33
+00:02:06,164 --> 00:02:09,755
+That's the trick of the shape. Send the
+echo anywhere but home.
+
+34
+00:02:09,865 --> 00:02:13,953
+The first stealth jet was all flat panels,
+like a cut gem.
+
+35
+00:02:14,063 --> 00:02:19,213
+Its 1970s software could only predict
+echoes from flat shapes.
+
+36
+00:02:19,323 --> 00:02:23,352
+One early test model got a nickname: the
+Hopeless Diamond.
+
+37
+00:02:23,462 --> 00:02:28,464
+By your bomber's time, computers could
+handle curves. So the wing got smooth.
+
+38
+00:02:28,573 --> 00:02:32,314
+But even a smooth wing has edges. And
+edges flash.
+
+39
+00:02:34,224 --> 00:02:38,128
+On a stealth bomber, the edges all point
+the same few ways.
+
+40
+00:02:38,238 --> 00:02:43,194
+An edge catches radar and flashes it back,
+like a knife blade in the sun.
+
+41
+00:02:43,304 --> 00:02:47,242
+So designers line every edge up with a few
+main directions.
+
+42
+00:02:47,352 --> 00:02:51,266
+Then all the flashes fire out in just a
+few narrow beams.
+
+43
+00:02:51,376 --> 00:02:54,808
+Miss those beams, and the radar sees
+almost nothing.
+
+44
+00:02:54,918 --> 00:02:59,170
+On the first stealth jet, even the panels
+underneath were six-sided.
+
+45
+00:02:59,280 --> 00:03:02,409
+That way every seam matched the edge of
+the wing.
+
+46
+00:03:02,519 --> 00:03:06,761
+Engineers fussed over door hinges. Gaps.
+Even screws.
+
+47
+00:03:06,872 --> 00:03:09,877
+One open panel could undo all of it.
+
+48
+00:03:09,986 --> 00:03:14,176
+So the shape bends the echo away. The skin
+swallows the rest.
+
+49
+00:03:16,087 --> 00:03:19,611
+A stealth bomber's skin is made to soak up
+radar.
+
+50
+00:03:19,720 --> 00:03:23,966
+It's built mostly of composites, then
+covered in special coatings.
+
+51
+00:03:24,076 --> 00:03:28,681
+Radar that hits it is partly absorbed, and
+turned into a whisper of heat.
+
+52
+00:03:28,791 --> 00:03:30,748
+And that skin is fussy.
+
+53
+00:03:30,858 --> 00:03:35,608
+The coatings have to be applied and cured
+in climate-controlled hangars.
+
+54
+00:03:35,718 --> 00:03:39,784
+At home base, over 200 people work on
+keeping it stealthy.
+
+55
+00:03:39,893 --> 00:03:43,549
+Their tools? Paint guns, sanders, and
+razor blades.
+
+56
+00:03:43,660 --> 00:03:48,383
+The Air Force says this stealth is the
+bomber's only defense in combat.
+
+57
+00:03:48,492 --> 00:03:51,547
+Would you bet your whole mission on a coat
+of paint?
+
+58
+00:03:51,657 --> 00:03:56,693
+So far, the radar sees almost nothing. But
+the hardest part is still ahead.
+
+59
+00:03:56,803 --> 00:03:59,744
+Starting with four very hot jet engines.
+
+60
+00:04:01,653 --> 00:04:05,785
+A stealth bomber hides four jet engines
+inside its wing.
+
+61
+00:04:05,895 --> 00:04:10,475
+Each one pushes with 17,300 pounds of
+thrust.
+
+62
+00:04:10,585 --> 00:04:14,854
+About the weight of four family SUVs.
+Times four engines.
+
+63
+00:04:14,964 --> 00:04:18,573
+But a jet engine's spinning fan is a radar
+mirror.
+
+64
+00:04:18,683 --> 00:04:21,893
+Hundreds of metal blades, all glinting at
+once.
+
+65
+00:04:22,003 --> 00:04:26,704
+So the engines sit buried in the wing, and
+the fans hide deep inside.
+
+66
+00:04:26,813 --> 00:04:30,184
+Air slips in through openings on top of
+the wing.
+
+67
+00:04:30,294 --> 00:04:34,273
+From below, radar never gets a straight
+look at those blades.
+
+68
+00:04:34,383 --> 00:04:38,139
+Radar problem solved. Ray nods. Then
+frowns.
+
+69
+00:04:38,249 --> 00:04:42,002
+Jet engines make heat. Lots of it. And
+heat glows.
+
+70
+00:04:43,912 --> 00:04:48,428
+A stealth bomber's exhaust could glow like
+a torch on a heat camera.
+
+71
+00:04:48,538 --> 00:04:52,025
+So before it leaves, it's mixed with cool
+outside air.
+
+72
+00:04:52,135 --> 00:04:55,732
+Then it's flattened, and pushed out over
+the top of the wing.
+
+73
+00:04:55,842 --> 00:05:01,108
+Out there, it runs across a titanium deck
+lined with heat-resistant tiles.
+
+74
+00:05:01,218 --> 00:05:04,719
+From below, the wing itself blocks the
+hottest part.
+
+75
+00:05:04,829 --> 00:05:08,159
+Sawtooth edges stir the plume, so it cools
+faster.
+
+76
+00:05:08,269 --> 00:05:11,204
+To a heat camera on the ground, you're a
+smudge.
+
+77
+00:05:11,314 --> 00:05:15,205
+Radar, handled. Heat, handled. You're
+feeling invisible.
+
+78
+00:05:15,315 --> 00:05:19,126
+Then Ray glances at a warning light. We've
+got a problem.
+
+79
+00:05:21,036 --> 00:05:25,922
+A stealth bomber can be invisible to radar
+and still draw on the sky.
+
+80
+00:05:26,031 --> 00:05:30,360
+Behind you, a white line is stretching for
+miles. A contrail.
+
+81
+00:05:30,470 --> 00:05:35,022
+Water from the exhaust freezes into ice
+crystals in the cold air.
+
+82
+00:05:35,132 --> 00:05:38,037
+A bright white arrow, pointing straight at
+you.
+
+83
+00:05:38,147 --> 00:05:41,488
+Radar can't see it. But anyone who looks
+up can.
+
+84
+00:05:41,598 --> 00:05:46,368
+In the 1990s, the Air Force paid for a
+laser sensor to catch this.
+
+85
+00:05:46,479 --> 00:05:52,076
+It's called the Pilot Alert System. It warns
+the crew as a contrail starts to form.
+
+86
+00:05:52,186 --> 00:05:56,058
+Then you can climb or drop, until the line
+fades away.
+
+87
+00:05:56,169 --> 00:05:59,230
+Ray watches the white line vanish. Better.
+
+88
+00:05:59,339 --> 00:06:02,790
+You're through. Now comes the longest
+part. Getting home.
+
+89
+00:06:04,700 --> 00:06:09,236
+A stealth bomber once flew a mission that
+lasted 44 hours.
+
+90
+00:06:09,346 --> 00:06:13,393
+Two pilots. One army cot. One very small
+toilet.
+
+91
+00:06:13,503 --> 00:06:16,244
+They slept in turns, behind their seats.
+
+92
+00:06:16,354 --> 00:06:21,027
+On a full tank, this bomber flies about
+6,000 nautical miles.
+
+93
+00:06:21,137 --> 00:06:24,178
+That's farther than Los Angeles to Tokyo.
+
+94
+00:06:24,288 --> 00:06:27,897
+Need more? A tanker meets you in midair,
+and you fill up.
+
+95
+00:06:28,006 --> 00:06:30,966
+Ray shakes his thermos. Empty. Worth it.
+
+96
+00:06:31,077 --> 00:06:37,098
+So how do you hide something this big?
+Shape. Edges. Skin. Buried engines. Cool breath.
+
+97
+00:06:37,208 --> 00:06:41,265
+And the next one is already flying. The
+B-21 Raider.
+
+98
+00:06:41,375 --> 00:06:48,356
+This year the Air Force agreed to build them
+faster. The first should reach its base in 2027.
+
+99
+00:06:50,766 --> 00:06:55,651
+So, would you bet your mission on a coat
+of paint? And what should we take apart next?
+
+100
+00:06:55,761 --> 00:06:57,455
+Tell me in the comments.
+
+101
+00:06:57,565 --> 00:07:02,639
+Next time: a wall of concrete holding back
+a whole lake. How the Hoover Dam works.
