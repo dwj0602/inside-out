@@ -1,10 +1,13 @@
 """Scene-building helpers shared by every episode (from Episode 1).
 
-Ctx(sc)        -> line timings for one scene: C.L(i) start, C.E(i) end, C.p(i,t) progress 0..1, C.cut(i) shot cut time
+Ctx(sc)        -> line timings for one scene: C.L(i) start, C.E(i) end, C.p(i,t) progress 0..1, C.cut(i) shot cut time,
+                  C.beats = music beat times inside the scene (scene time; render.py sets BEATS from build/beats.json)
 run_shots(c,t,shots) -> crossfades between shots [(start_time, fn(c, t, shot_t)), ...]
 cam / shake / pill / pop -> camera zoom, camera shake, label pills, pop-in easing
 """
 from engine import *
+
+BEATS = []   # music beat times in timeline seconds (engine/beatsync.py); empty before the mix exists
 
 
 class Ctx:
@@ -14,18 +17,31 @@ class Ctx:
         self.dur = sc['end'] - sc['start']
         self.ls = [l['start'] - sc['start'] for l in sc['lines']]
         self.ld = [l['dur'] for l in sc['lines']]
+        self.beats = [round(b - self.start, 3) for b in BEATS if self.start <= b < sc['end']]
+
+    def _i(self, i):
+        """Forgiving line index: floats round down, out-of-range clamps to the first/last line (Gemini's scene code
+        often asks for a line the scene does not have, and one bad index used to crash the whole build)."""
+        try:
+            i = int(i)
+        except (TypeError, ValueError):
+            i = 0
+        n = len(self.ls)
+        return max(-n, min(n - 1, i)) if n else 0
 
     def L(self, i):
-        return self.ls[i]
+        return self.ls[self._i(i)] if self.ls else 0.0
 
     def E(self, i):
-        return self.ls[i] + self.ld[i]
+        return self.ls[self._i(i)] + self.ld[self._i(i)] if self.ls else self.dur
 
     def p(self, i, t):
-        return clamp((t - self.ls[i]) / max(0.01, self.ld[i]))
+        if not self.ls:
+            return clamp(t / max(0.01, self.dur))
+        return clamp((t - self.L(i)) / max(0.01, self.ld[self._i(i)]))
 
     def cut(self, i):
-        return max(0.0, self.ls[i] - 0.12)
+        return max(0.0, self.L(i) - 0.12)
 
 
 def run_shots(c, t, shots, xf=0.32):

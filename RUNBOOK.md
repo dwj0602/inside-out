@@ -319,6 +319,11 @@ Open each chapter on a question most viewers can't answer about the machine, hol
 mechanism with an X-ray cutaway sweep ("wait, THAT's how it works?"). When picking topics, favour extreme or secretive
 machines and everyday mechanisms with a surprising inside (nuclear subs, stealth jets, bank vaults, casino tricks, locks).
 
+Beat-drawn blueprints (Dec 20, 2026, Daniel's pick): each X-ray reveal draws the machine as a blueprint whose
+strokes land one per music beat (engine.blueprint + blueprint_grid), so it works on mute. mix.py now runs before
+render.py and writes build/beats.json (engine/beatsync.py finds the beats in the music bed); render.py gives each
+scene C.beats. Stills made before the mix use a steady beat every 0.5 s.
+
 ### Brain tricks and psychology experiments, only when relevant
 When it fits the topic naturally, add ONE short "try it right now" moment the viewer does in real time: a quick illusion,
 memory or attention test, or a "your brain is lying to you right now" reveal, with a short pause line ("Try it. Three

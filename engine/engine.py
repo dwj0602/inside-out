@@ -824,3 +824,88 @@ def stamp(c, s, x, y, t_rel, size=90, color='#ff4d4d', rot=-8):
     rrect(c, -w / 2 - 24, -size * 0.92, w / 2 + 24, size * 0.28, 10, P(color, a, stroke=7))
     text(c, s, 0, 0, size, 'anton', color, a)
     c.restore()
+
+
+# ---------------- blueprints that draw themselves on the beat (Inside Out, Dec 20, 2026) ----------------
+def blueprint_grid(c, a=1.0, step=60, bg='#0A2342', line='#1F4F8A'):
+    """Full-frame blueprint paper: deep blue with a fine grid and a stronger line every 4 squares."""
+    fill(c, bg, a)
+    for i, x in enumerate(range(0, W + 1, step)):
+        c.drawLine(x, 0, x, H, P(line, a * (0.55 if i % 4 == 0 else 0.25), stroke=2 if i % 4 == 0 else 1))
+    for i, y in enumerate(range(0, H + 1, step)):
+        c.drawLine(0, y, W, y, P(line, a * (0.55 if i % 4 == 0 else 0.25), stroke=2 if i % 4 == 0 else 1))
+
+
+def _polyline_part(pts, f):
+    """The first fraction f (0..1) of a polyline, by length, and the point where it stops."""
+    if f >= 1.0 or len(pts) < 2:
+        return list(pts), pts[-1]
+    seg = [((pts[i + 1][0] - pts[i][0]) ** 2 + (pts[i + 1][1] - pts[i][1]) ** 2) ** 0.5 for i in range(len(pts) - 1)]
+    goal, out = sum(seg) * max(0.0, f), [pts[0]]
+    for i, L in enumerate(seg):
+        if goal <= L:
+            k = goal / L if L else 0.0
+            tip = (lerp(pts[i][0], pts[i + 1][0], k), lerp(pts[i][1], pts[i + 1][1], k))
+            return out + [tip], tip
+        goal -= L
+        out.append(pts[i + 1])
+    return out, pts[-1]
+
+
+def _num(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def _as_strokes(strokes):
+    """Accept the shapes Gemini writes: a list of polylines, one polyline, flat [x0, y0, x1, y1, ...] lists, or
+    {"points": [...]} dicts. Anything else is dropped instead of crashing the render."""
+    if not isinstance(strokes, (list, tuple)) or not strokes:
+        return []
+    first = strokes[0]
+    if _num(first) or (isinstance(first, (list, tuple)) and len(first) == 2 and all(_num(v) for v in first)):
+        strokes = [strokes]   # a single polyline
+    out = []
+    for st in strokes:
+        if isinstance(st, dict):
+            st = st.get('points') or st.get('pts') or []
+        if not isinstance(st, (list, tuple)):
+            continue
+        if st and all(_num(v) for v in st):
+            st = list(zip(st[0::2], st[1::2]))
+        pts = [(float(q[0]), float(q[1])) for q in st if isinstance(q, (list, tuple)) and len(q) >= 2 and _num(q[0]) and _num(q[1])]
+        if len(pts) >= 2:
+            out.append(pts)
+    return out
+
+
+def blueprint(c, strokes, t, beats=None, start=0.0, color='#cfe8ff', width=5, draw_time=0.22, a=1.0, step=0.5):
+    """Draw a blueprint one stroke per music beat. strokes: list of polylines, each a list of (x, y) points in the
+    1920x1080 frame, in drawing order (outline, then inner parts, then leader lines). From scene time `start`, every
+    beat in `beats` (pass C.beats) traces the next stroke in over draw_time seconds and flashes it as it lands, so the
+    drawing keeps time with the music and still reads as a satisfying build on mute. Without beats it uses a steady
+    beat every `step` seconds. Finished strokes stay. Returns how many strokes are fully drawn."""
+    strokes = _as_strokes(strokes)
+    beats = [b for b in (beats or []) if _num(b)]
+    times = [b for b in beats if b >= start]
+    if not times:
+        times = [start + step * i for i in range(len(strokes))]
+    while times and len(times) < len(strokes):
+        times.append(times[-1] + step)
+    done = 0
+    for pts, b in zip(strokes, times):
+        if t < b or len(pts) < 2:
+            break
+        f = clamp((t - b) / draw_time)
+        part, tip = _polyline_part(pts, eout(f))
+        path = skia.Path()
+        path.moveTo(*part[0])
+        for x, y in part[1:]:
+            path.lineTo(x, y)
+        flash = 1.0 - clamp((t - b - draw_time) / 0.35) if f >= 1.0 else 1.0
+        c.drawPath(path, P(color, a * 0.35 * flash, stroke=width * 3.2, blur=8))   # glow, brightest as it lands
+        c.drawPath(path, P(mix(color, '#ffffff', 0.6 * flash), a, stroke=width))
+        if f < 1.0:
+            glow_dot(c, tip[0], tip[1], width * 2.2, '#ffffff', a, flare=False)
+        else:
+            done += 1
+    return done
