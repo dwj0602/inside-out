@@ -852,16 +852,44 @@ def _polyline_part(pts, f):
     return out, pts[-1]
 
 
+def _num(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def _as_strokes(strokes):
+    """Accept the shapes Gemini writes: a list of polylines, one polyline, flat [x0, y0, x1, y1, ...] lists, or
+    {"points": [...]} dicts. Anything else is dropped instead of crashing the render."""
+    if not isinstance(strokes, (list, tuple)) or not strokes:
+        return []
+    first = strokes[0]
+    if _num(first) or (isinstance(first, (list, tuple)) and len(first) == 2 and all(_num(v) for v in first)):
+        strokes = [strokes]   # a single polyline
+    out = []
+    for st in strokes:
+        if isinstance(st, dict):
+            st = st.get('points') or st.get('pts') or []
+        if not isinstance(st, (list, tuple)):
+            continue
+        if st and all(_num(v) for v in st):
+            st = list(zip(st[0::2], st[1::2]))
+        pts = [(float(q[0]), float(q[1])) for q in st if isinstance(q, (list, tuple)) and len(q) >= 2 and _num(q[0]) and _num(q[1])]
+        if len(pts) >= 2:
+            out.append(pts)
+    return out
+
+
 def blueprint(c, strokes, t, beats=None, start=0.0, color='#cfe8ff', width=5, draw_time=0.22, a=1.0, step=0.5):
     """Draw a blueprint one stroke per music beat. strokes: list of polylines, each a list of (x, y) points in the
     1920x1080 frame, in drawing order (outline, then inner parts, then leader lines). From scene time `start`, every
     beat in `beats` (pass C.beats) traces the next stroke in over draw_time seconds and flashes it as it lands, so the
     drawing keeps time with the music and still reads as a satisfying build on mute. Without beats it uses a steady
     beat every `step` seconds. Finished strokes stay. Returns how many strokes are fully drawn."""
-    times = [b for b in (beats or []) if b >= start]
+    strokes = _as_strokes(strokes)
+    beats = [b for b in (beats or []) if _num(b)]
+    times = [b for b in beats if b >= start]
     if not times:
         times = [start + step * i for i in range(len(strokes))]
-    while len(times) < len(strokes):
+    while times and len(times) < len(strokes):
         times.append(times[-1] + step)
     done = 0
     for pts, b in zip(strokes, times):

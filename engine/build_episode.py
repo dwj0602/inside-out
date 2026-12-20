@@ -535,7 +535,8 @@ from scenekit import *
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
   uncovers the hidden mechanism, drawn as a blueprint that keeps time with the music: blueprint_grid(c) for the paper,
   then blueprint(c, STROKES, t, C.beats, start=C.L(0) + 1.5) where STROKES is a module-level list of 14-40 polylines
-  (each a list of (x, y) points in the 1920x1080 frame: outline first, then inner parts, then leader lines to labels).
+  (each a list of (x, y) points in the 1920x1080 frame, e.g. STROKES = [[(560, 300), (1360, 300), (1360, 800)], [(700, 420), (900, 420)]],
+  outline first, then inner parts, then leader lines to labels).
   One stroke lands on each music beat; it returns how many are done, so show each label once its stroke is drawn; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
 - sfx.py defines def cues(m): and calls m.put(effect, time) with effects m.whoosh(), m.boom(), m.ding(), m.beep(),
   m.rumble(d), m.clunk(), m.splash(), m.buzz(), m.popfx(), m.crackle(d) and times from m.L(scene_id, line_index).
