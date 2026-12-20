@@ -123,6 +123,9 @@ def engagement_rules_text():
             '- CURIOSITY GAP / X-RAY REVEAL: open each chapter with a question most viewers cannot answer about the machine, '
             'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
             'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
+            '- BEAT-DRAWN BLUEPRINT: in every xray_reveal chapter, the machine is drawn as a blueprint whose lines land one per '
+            'music beat, so the reveal plays like a satisfying drawing even with the sound off. Write each chapter so one '
+            'line names the part being drawn ("first the outer shell, then the spring...").\n'
         )
     return common + (
         '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
@@ -530,7 +533,10 @@ from scenekit import *
   and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
-  uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
+  uncovers the hidden mechanism, drawn as a blueprint that keeps time with the music: blueprint_grid(c) for the paper,
+  then blueprint(c, STROKES, t, C.beats, start=C.L(0) + 1.5) where STROKES is a module-level list of 14-40 polylines
+  (each a list of (x, y) points in the 1920x1080 frame: outline first, then inner parts, then leader lines to labels).
+  One stroke lands on each music beat; it returns how many are done, so show each label once its stroke is drawn; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
 - sfx.py defines def cues(m): and calls m.put(effect, time) with effects m.whoosh(), m.boom(), m.ding(), m.beep(),
   m.rumble(d), m.clunk(), m.splash(), m.buzz(), m.popfx(), m.crackle(d) and times from m.L(scene_id, line_index).
   Use 15-22 cues, and put a hit (m.boom() or m.ding()) on the line of every reveal: each decision outcome, each
@@ -820,8 +826,9 @@ def main():
         raise SystemExit('Pre-render Visual QA FAILED. Refusing to waste render time or publish.')
 
     # Step 5: Full Render + Mix + Assemble (with 95MB guard) + Thumb + Shorts + Validate
-    run([sys.executable, 'engine/render.py', ep_dir, '--jobs', str(args.jobs)])
+    # mix first: it writes build/beats.json, which render.py hands to the scenes (C.beats) so blueprints land on the beat
     run([sys.executable, 'engine/mix.py', ep_dir])
+    run([sys.executable, 'engine/render.py', ep_dir, '--jobs', str(args.jobs)])
     run([sys.executable, 'engine/assemble.py', ep_dir])
     # thumb.py writes each half's chapter tag at 84 px; a long tag ran into the other half and read as garbled
     # text in the Inside Out dry run, so keep the labels to 2 words / 12 characters.

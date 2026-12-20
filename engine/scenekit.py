@@ -1,10 +1,13 @@
 """Scene-building helpers shared by every episode (from Episode 1).
 
-Ctx(sc)        -> line timings for one scene: C.L(i) start, C.E(i) end, C.p(i,t) progress 0..1, C.cut(i) shot cut time
+Ctx(sc)        -> line timings for one scene: C.L(i) start, C.E(i) end, C.p(i,t) progress 0..1, C.cut(i) shot cut time,
+                  C.beats = music beat times inside the scene (scene time; render.py sets BEATS from build/beats.json)
 run_shots(c,t,shots) -> crossfades between shots [(start_time, fn(c, t, shot_t)), ...]
 cam / shake / pill / pop -> camera zoom, camera shake, label pills, pop-in easing
 """
 from engine import *
+
+BEATS = []   # music beat times in timeline seconds (engine/beatsync.py); empty before the mix exists
 
 
 class Ctx:
@@ -14,6 +17,7 @@ class Ctx:
         self.dur = sc['end'] - sc['start']
         self.ls = [l['start'] - sc['start'] for l in sc['lines']]
         self.ld = [l['dur'] for l in sc['lines']]
+        self.beats = [round(b - self.start, 3) for b in BEATS if self.start <= b < sc['end']]
 
     def L(self, i):
         return self.ls[i]

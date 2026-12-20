@@ -175,6 +175,8 @@ else:
     # lighter ducking than before so the beat keeps moving under the voice
     duck = 1.0 - 0.42 * np.clip(env_s * 1.6, 0, 1)
     MUSIC_LEVEL = 0.26
+import beatsync  # noqa: E402
+beatsync.write(BUILD, music, SR)   # build/beats.json: scenes can land drawings on the beat
 music *= duck.astype(np.float32)
 act = env_s > 0.3
 v_rms = float(np.sqrt(np.mean(voice[act] ** 2)))

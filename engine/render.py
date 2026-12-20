@@ -33,6 +33,9 @@ T = timeline(BUILD)
 import engine  # noqa: E402
 from engine import *  # noqa: E402,F401
 from scenekit import Ctx  # noqa: E402
+import scenekit  # noqa: E402
+import beatsync  # noqa: E402
+scenekit.BEATS[:] = beatsync.load(BUILD)   # C.beats for every scene (empty until mix.py has run)
 import scenes  # noqa: E402  (the episode's scenes.py)
 
 engine.HIGHLIGHT.update(S.get('highlight', []))
