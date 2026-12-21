@@ -8,5 +8,15 @@
   "asset_id": 915339859,
   "size_mb": 131.0,
   "created_at": "2026-12-21T10:46:05Z"
+ },
+ {
+  "episode": 6,
+  "slug": "body-bottom-of-ocean",
+  "title": "Why Titanic Had Shoes But No Skeletons",
+  "ep_dir": "episodes/ep06-body-bottom-of-ocean",
+  "asset": "ep06-body-bottom-of-ocean.tar.gz",
+  "asset_id": 915606006,
+  "size_mb": 134.2,
+  "created_at": "2026-12-21T11:51:18Z"
  }
 ]

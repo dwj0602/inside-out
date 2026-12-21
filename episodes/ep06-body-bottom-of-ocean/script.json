@@ -1,0 +1,514 @@
+{
+ "episode": 6,
+ "slug": "body-bottom-of-ocean",
+ "topic": "What Actually Happens to a Body at the Bottom of the Ocean?",
+ "title": "Why Titanic Had Shoes But No Skeletons",
+ "short_kicker": "ABYSSAL PRESERVATION MYSTERY",
+ "next_topic": "Why Haven't Whales Evolved Gills?",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c1",
+   30.1
+  ],
+  "word": "WHERE ARE BONES",
+  "left_label": "SHIP",
+  "right_label": "MISSING"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "Four thousand meters down, water pressure is enough to flatten steel like paper."
+    ],
+    [
+     "What happens to a human body in that crushing realm changes physics forever."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "PRESSURE",
+   "name": "The Abyssal Crush",
+   "payoff_hook": "1,086 ATM CRUSH",
+   "short_hook": "What four thousand meters does to bone",
+   "fact": "Pressure increases by 1 atmosphere every 10 meters.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The abyssal zone exerts over one thousand atmospheres of merciless crushing weight."
+    ],
+    [
+     "Your lungs collapse instantly into the volume of a ping-pong ball."
+    ],
+    [
+     "Air pockets inside sinuses and eardrums implode as tissues compress tight."
+    ],
+    [
+     "Gases are forced directly into body fluids under extreme physical stress."
+    ],
+    [
+     "Cell membranes made of liquid fats freeze into rigid, unyielding solids."
+    ],
+    [
+     "Proteins unfold and lock permanently, halting every metabolic process cold."
+    ],
+    [
+     "Yet surface physics dictates something even stranger happens to internal cavities."
+    ],
+    [
+     "Water forces its way past biological barriers with microscopic hydraulic power."
+    ],
+    [
+     "The body sinks downward through perpetual darkness at a steady terminal speed."
+    ],
+    [
+     "It passes into absolute blackness where no sunlight has ever penetrated."
+    ],
+    [
+     "Temperatures plunge toward freezing, hovering just a fraction above zero."
+    ],
+    [
+     "But the freezing water is only the beginning of an ecological dismantling."
+    ],
+    [
+     "Something down here is already waiting in the pitch-black silt."
+    ],
+    [
+     "And it is not bacteria that strike first in the deep ocean."
+    ],
+    [
+     "It is an army of armored scavengers with radar-like chemical senses."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "SCAVENGERS",
+   "name": "Deep-Sea Scavengers",
+   "payoff_hook": "HAGFISH & AMPHIPODS",
+   "short_hook": "Armies stripping flesh in the dark",
+   "fact": "Scavengers locate food drops over miles using scent.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Deep-sea scavengers arrive within hours of any sudden food fall."
+    ],
+    [
+     "Swarms of giant amphipods descend like pale, chitinous insects of prey."
+    ],
+    [
+     "They slice through skin using razor-sharp mouthparts adapted for dense bone."
+    ],
+    [
+     "Hagfish slither up next, knotting their muscular bodies to rip away flesh."
+    ],
+    [
+     "These jawless hunters secrete gallons of suffocating, fibrous slime instantly."
+    ],
+    [
+     "They burrow straight inside the torso to consume organs from within."
+    ],
+    [
+     "Soft tissues vanish with astonishing speed in the abyssal food desert."
+    ],
+    [
+     "A complete human frame can be stripped down to bare skeleton quickly."
+    ],
+    [
+     "Crabs and grenadier fish pick clean whatever fragments the swarm leaves."
+    ],
+    [
+     "Nutrients that took decades to build are recycled in mere days."
+    ],
+    [
+     "The seafloor erupts into a frenzied feeding frenzy of bizarre life."
+    ],
+    [
+     "Every calorie is seized by organisms evolved for starvation."
+    ],
+    [
+     "Yet once the flesh is entirely gone, a much stranger mystery remains."
+    ],
+    [
+     "What happens to the hard calcium skeleton left behind in the mud?"
+    ],
+    [
+     "Ordinary decay requires oxygen and bacteria that simply cannot survive here."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "TITANIC",
+   "name": "The Titanic Shoe Mystery",
+   "payoff_hook": "TANNERY LEATHER",
+   "short_hook": "Why Titanic has shoes, no bones",
+   "fact": "Tannin-treated leather resists bacteria for decades.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The Titanic resting place holds thousands of intact leather shoes."
+    ],
+    [
+     "Scattered across the muddy debris field, pairs of boots sit upright."
+    ],
+    [
+     "They mark the exact positions where human passengers met their end."
+    ],
+    [
+     "Yet despite elite expeditions spanning decades, zero human bones remain."
+    ],
+    [
+     "Not a single rib, skull, or femur has ever been recovered."
+    ],
+    [
+     "The secret lies in the tanning chemicals used on Victorian leather."
+    ],
+    [
+     "Vegetable tannins bind to hide proteins, making them toxic to microbes."
+    ],
+    [
+     "Shoes outlast the wearer because chemistry preserves the hide."
+    ],
+    [
+     "Bones, however, are made of calcium phosphate and organic collagen."
+    ],
+    [
+     "At four thousand meters depth, ocean water chemistry turns fiercely acidic."
+    ],
+    [
+     "Cold water holds vastly more dissolved carbon dioxide than warm surface seas."
+    ],
+    [
+     "This creates a corrosive bath that dissolves calcium carbonate relentlessly."
+    ],
+    [
+     "Deep ocean water is actually undersaturated with respect to bone minerals."
+    ],
+    [
+     "Skeletons do not just decay; they dissolve chemically into the brine."
+    ],
+    [
+     "And for the stubborn organic parts left inside, specialized worms take over."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "WORMS",
+   "name": "Bone-Eating Osedax",
+   "payoff_hook": "ROOT-LIKE TENTACLES",
+   "short_hook": "Bizarre worms dissolving solid bones",
+   "fact": "Osedax worms lack mouths and use acid to bore.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Osedax worms attack bare bone with acid-secreting root systems."
+    ],
+    [
+     "These bizarre creatures have no mouths, no stomachs, and no guts."
+    ],
+    [
+     "They pump acid from specialized green roots to dissolve solid bone."
+    ],
+    [
+     "Symbiotic bacteria inside their tissue digest the liberated lipids and fats."
+    ],
+    [
+     "Feathery pink plumes wave in the current, absorbing vital oxygen."
+    ],
+    [
+     "Thousands of microscopic males live entirely inside the females as parasites."
+    ],
+    [
+     "A clean skeleton becomes a vibrant, blooming garden of deep-sea worms."
+    ],
+    [
+     "They bore tunnels deep into the hard matrix of the femur."
+    ],
+    [
+     "Within months, solid bone is transformed into a fragile, spongy lattice."
+    ],
+    [
+     "Eventually, even the structural integrity of the skeleton crumbles."
+    ],
+    [
+     "The last remnants of human architecture dissolve entirely into silt."
+    ],
+    [
+     "This ancient recycling system has operated unchanged for millions of years."
+    ],
+    [
+     "It turns tragedy into raw fuel for strange abyssal ecosystems."
+    ],
+    [
+     "But what about freezing temperatures preserving bodies in other ways?"
+    ],
+    [
+     "Like historic polar expeditions lost in the high-latitude ice."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "PERMAFROST",
+   "name": "Cold Water and Ice Preservation",
+   "payoff_hook": "PERMA-FREEZE LOCK",
+   "short_hook": "Why polar ice preserves history perfectly",
+   "fact": "Freezing halts bacterial reproduction almost entirely.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Cold water and polar ice create a completely different preservation trap."
+    ],
+    [
+     "In sub-zero arctic depths, bacterial metabolism plummets to near zero."
+    ],
+    [
+     "Enzymes stop functioning when kinetic thermal energy is removed."
+    ],
+    [
+     "Bodies lost in polar seas can remain recognizable for decades."
+    ],
+    [
+     "Cellular walls stay intact because ice crystals form slowly."
+    ],
+    [
+     "Forensic details like fingerprints and tattoos endure in the chill."
+    ],
+    [
+     "Shipwrecks trapped in high-latitude fjords act like deep-sea refrigerators."
+    ],
+    [
+     "Wood, textiles, and organic materials defy normal decomposition."
+    ],
+    [
+     "Yet pressure remains the ultimate dictator of deep-sea morphology."
+    ],
+    [
+     "Even frozen tissue yields once bottom currents shift and expose it."
+    ],
+    [
+     "The boundary between preservation and destruction is razor thin."
+    ],
+    [
+     "It all depends on depth, salinity, and local sediment chemistry."
+    ],
+    [
+     "A body dropped in the Mediterranean behaves entirely differently."
+    ],
+    [
+     "High salinity and warm deep water accelerate bacterial breakdown."
+    ],
+    [
+     "Location dictates whether you vanish in days or last for centuries."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "GASES",
+   "name": "The Physics of Buoyancy",
+   "payoff_hook": "BUOYANCY PARADOX",
+   "short_hook": "Why sunken bodies eventually float up",
+   "fact": "Decomposition gases create internal positive buoyancy.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Buoyancy mechanics determine whether a sunken body stays down or rises."
+    ],
+    [
+     "Initial lung collapse makes a body heavier than surrounding seawater."
+    ],
+    [
+     "It plunges straight to the benthic zone without hesitation."
+    ],
+    [
+     "Inside the abyss, however, anaerobic bacteria generate methane and gas."
+    ],
+    [
+     "These gases accumulate rapidly within the abdominal cavity tissues."
+    ],
+    [
+     "As internal pressure builds, density drops below that of water."
+    ],
+    [
+     "A macabre reversal begins as the remains attempt to ascend."
+    ],
+    [
+     "Yet extreme hydrostatic pressure at depth acts as a counterforce."
+    ],
+    [
+     "It compresses generated gases, preventing the body from floating."
+    ],
+    [
+     "Below one thousand meters, the pressure is often too high for gas expansion."
+    ],
+    [
+     "The body remains anchored to the ooze by physical force alone."
+    ],
+    [
+     "Trapped forever in the dark, flat plains of the abyssal zone."
+    ],
+    [
+     "This invisible ceiling of pressure governs all marine dynamics."
+    ],
+    [
+     "It separates the shallow biological world from the deep abyss."
+    ],
+    [
+     "And it creates strange scientific anomalies studied by oceanographers."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "FORENSICS",
+   "name": "Deep-Sea Forensics",
+   "payoff_hook": "FORENSIC RECOVERY",
+   "short_hook": "How investigators solve deep water crimes",
+   "fact": "ROVs can recover evidence from extreme depths.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Forensic oceanography uses robotic submersibles to investigate deep losses."
+    ],
+    [
+     "Remotely operated vehicles map debris fields with millimeter precision."
+    ],
+    [
+     "Sonar scans reveal anomalies buried beneath layers of soft marine snow."
+    ],
+    [
+     "DNA traces lingering in benthic sediment can identify missing vessels."
+    ],
+    [
+     "Clothing fibers trapped in mechanical parts survive centuries."
+    ],
+    [
+     "Investigators piece together maritime disasters using deep-sea clues."
+    ],
+    [
+     "The ocean floor acts as a massive, frigid museum of human history."
+    ],
+    [
+     "Every artifact tells a story of engineering limits tested."
+    ],
+    [
+     "The physics of the abyss spares nothing that enters its realm."
+    ],
+    [
+     "Steel corrodes, bones dissolve, and scavengers consume the rest."
+    ],
+    [
+     "Nothing of human biology remains untouched by the deep."
+    ],
+    [
+     "It is a masterclass in planetary recycling and extreme chemistry."
+    ],
+    [
+     "A stark reminder of our fragility against planetary forces."
+    ],
+    [
+     "Yet marine life found ways to conquer oceans without ever breathing air."
+    ],
+    [
+     "Which brings us to an evolutionary puzzle that defies common sense."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "RECAP",
+   "name": "The Final Abyss",
+   "payoff_hook": "ABYSSAL CYCLE",
+   "short_hook": "The ultimate fate of the deep sea",
+   "fact": "The deep ocean covers over 60 percent of Earth.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The abyssal journey turns organic structures back into elemental building blocks."
+    ],
+    [
+     "Pressure crushes, scavengers strip, acid dissolves, and worms consume."
+    ],
+    [
+     "Every atom of what once lived becomes part of the deep marine snow."
+    ],
+    [
+     "It drifts downward across centuries to feed alien benthic creatures."
+    ],
+    [
+     "Nothing is ever truly lost in the grand cycle of earth biology."
+    ],
+    [
+     "It simply transforms into a different form of extreme life."
+    ],
+    [
+     "The deep sea remains our planet's most alien and unforgiving frontier."
+    ],
+    [
+     "A place where human biology meets its absolute physical match."
+    ],
+    [
+     "The pressure, the cold, and the chemistry leave no stone unturned."
+    ],
+    [
+     "It is the final resting place for millions of tons of history."
+    ],
+    [
+     "And the starting point for entirely new ecosystems of the deep."
+    ],
+    [
+     "From the crushing depths of the abyss, we turn to the surface."
+    ],
+    [
+     "To creatures that conquered water without needing to breathe it."
+    ],
+    [
+     "Why did the greatest beasts in ocean history keep their lungs?"
+    ],
+    [
+     "The answer rewrites everything we know about aquatic evolution."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "The abyss recycles everything, leaving only shoes and dissolved minerals behind."
+    ],
+    [
+     "Next, we crack open Why Haven't Whales Evolved Gills? — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué el Titanic tenía zapatos pero no esqueletos",
+  "intro": "A cuatro mil metros de profundidad, la presión del agua es suficiente para aplastar el acero como si fuera papel. Lo que le ocurre a un cuerpo humano en ese reino aplastante cambia la física para siempre.",
+  "chapters": [
+   "Gancho",
+   "La presión abisal",
+   "Carroñeros marinos",
+   "El misterio de los zapatos",
+   "Osedax devoradores",
+   "Preservación por frío",
+   "Física de la flotabilidad",
+   "Forense submarina",
+   "El abismo final",
+   "¿Qué misterio resolvemos?"
+  ]
+ },
+ "pt": {
+  "title": "Por que o Titanic tinha sapatos, mas não esqueletos",
+  "intro": "A quatro mil metros de profundidade, a pressão da água é suficiente para amassar aço como papel. O que acontece a um corpo humano nesse reino esmagador muda a física para sempre.",
+  "chapters": [
+   "Gancho",
+   "A pressão abissal",
+   "Carniceiros do mar",
+   "O mistério dos sapatos",
+   "Osedax comedores de ossos",
+   "Preservação pelo gelo",
+   "A física da flutuação",
+   "Forense submarina",
+   "O abismo final",
+   "Qual mistério abrir a seguir?"
+  ]
+ },
+ "hi": {
+  "title": "टाइटेनिक में जूते क्यों थे पर कंकाल क्यों नहीं",
+  "intro": "चार हजार मीटर नीचे, पानी का दबाव स्टील को कागज की तरह चपट्टा करने के लिए काफी है। उस कुचलने वाली दुनिया में मानव शरीर के साथ क्या होता है, यह भौतिकी को हमेशा के लिए बदल देता है।",
+  "chapters": [
+   "आकर्षण",
+   "गहरा दबाव",
+   "समुद्री शिकारी",
+   "जूतों का रहस्य",
+   "हड्डियां खाने वाले कीड़े",
+   "ठंडे पानी का संरक्षण",
+   "प्लावकता का भौतिकी",
+   "गहरे समुद्र की फोरेंसिक",
+   "अंतिम अथाह गहराई",
+   "अगला रहस्य क्या सुलझाएं?"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi le Titanic avait des chaussures mais pas de squelettes",
+  "intro": "À quatre mille mètres de profondeur, la pression de l'eau suffit à aplatir l'acier comme du papier. Ce qui arrive à un corps humain dans ce royaume écrasant change la physique pour toujours.",
+  "chapters": [
+   "Accroche",
+   "L'écrasement abyssal",
+   "Charognards des mers",
+   "Le mystère des chaussures",
+   "Vers mangeurs d'os",
+   "Préservation par le froid",
+   "La physique de la flottaison",
+   "Police scientifique sous-marine",
+   "L'abyssal final",
+   "Quel mystère résoudre ensuite ?"
+  ]
+ },
+ "de": {
+  "title": "Warum die Titanic Schuhe, aber keine Skelette hatte",
+  "intro": "Viertausend Meter in der Tiefe reicht der Wasserdruck aus, um Stahl wie Papier zu zerquetschen. Was mit einem menschlichen Körper in diesem erdrückenden Reich passiert, verändert die Physik für immer.",
+  "chapters": [
+   "Haken",
+   "Der Abgrunddruck",
+   "Tiefsee-Aasfresser",
+   "Das Schuh-Mysterium",
+   "Knochenfressende Osedax",
+   "Eiskalte Konservierung",
+   "Die Physik des Auftriebs",
+   "Tiefsee-Forensik",
+   "Der letzte Abgrund",
+   "Welches Geheimnis als nächstes?"
+  ]
+ }
+}
