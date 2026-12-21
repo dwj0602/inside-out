@@ -317,7 +317,7 @@ def main(argv=None):
             elif frame0_snap is not None and (dur - t) <= LOOP_BLEND_S:
                 # Loopable visual beat back to Frame 0 so replays feel seamless
                 blend = E.clamp(1.0 - (dur - t) / LOOP_BLEND_S)
-                c.drawImage(frame0_snap, 0, 0, E.P('#FFFFFF', blend * 0.85))
+                c.drawImage(frame0_snap, 0, 0, skia.SamplingOptions(), E.P('#FFFFFF', blend * 0.85))
 
             if f == mid_frame_idx:
                 preview_arr = out_arr[:, :, :3].copy()
