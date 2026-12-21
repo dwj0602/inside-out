@@ -35,6 +35,8 @@ check(len(v) == 1 and v[0]['width'] == 1920 and v[0]['height'] == 1080, 'video i
 check(len(v) == 1 and v[0].get('r_frame_rate') in ('30/1', '30000/1000'), 'video is 30 fps (%s)' % (v[0].get('r_frame_rate') if v else '-'))
 check(len(a) == 1 and a[0]['codec_name'] == 'aac', 'one AAC audio track')
 check(abs(dur - T['total']) < 1.5, 'duration %.1fs matches timeline %.1fs' % (dur, T['total']))
+MAX_DURATION_SEC = int(os.environ.get('MAX_DURATION_SEC') or CHANNEL.get('max_duration_sec') or 890)
+check(180 <= dur <= MAX_DURATION_SEC, 'duration %.1f min (between 3 min and %ds cap)' % (dur / 60, MAX_DURATION_SEC))
 check(240 <= dur <= 900, 'duration between 4 and 15 minutes (%.1f min)' % (dur / 60))
 check(size_mb < 240, 'file size %.1f MB is under the 240 MB Make limit' % size_mb)
 check(size_mb < 99, 'file size %.1f MB is under GitHub\'s 100 MB file limit (media branch push)' % size_mb)

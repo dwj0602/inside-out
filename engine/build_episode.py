@@ -44,6 +44,7 @@ QUIT_BODY_RE = re.compile(
     re.I,
 )
 LANGS = ('es', 'pt', 'hi', 'fr', 'de')
+MAX_DURATION_SEC = int(os.environ.get('MAX_DURATION_SEC') or CHANNEL.get('max_duration_sec') or 890)
 
 
 def run(cmd, cwd=REPO, capture=False):
@@ -82,11 +83,12 @@ def channel_rules_text():
         )
     if IS_INSIDE_OUT:
         return (
-            'CHANNEL: Inside Out ("How a ___ Actually Works", blueprint-style cutaways of remarkable machines).\n'
-            'CONTENT RULES:\n'
-            '- Real, sourced engineering facts only (list >= 3 authoritative sources/URLs in meta.sources). Never invent specs or claim classified secrets.\n'
-            '- Blueprint cutaway style: crisp light-blue line art (#cfe8ff) on deep blueprint navy, glowing accent (#FF8A1F) on the active subsystem.\n'
-            '- Line 1 of EVERY chapter names the machine/subject in plain words so each Short stands alone.\n'
+            'CHANNEL: Inside Out (2D Animated Science & Animal-Mystery Explainers — biology, ocean mysteries, physics, and extreme engineering).\n'
+            'CONTENT RULES (100% YPP original-education safe):\n'
+            '- Real, peer-reviewed or institution-verified science ONLY (list >= 3 authoritative sources/URLs in meta.sources: Nature, Science, NOAA, NASA, NIH, Smithsonian, universities). Never invent studies or stats.\n'
+            '- 0.00s COLD OPEN: Line 1 of the intro MUST drop a bizarre, verified scientific fact immediately (zero fluff, zero "hey guys", zero slow setup).\n'
+            '- Vibrant 2D illustrated cutaway style (never empty dark navy): rich ocean/sky/lab/earth backgrounds, stylized rigged 2D creatures & cutaway diagrams, animated depth/pressure/scale meters, and crisp non-overlapping callouts.\n'
+            '- Line 1 of EVERY chapter names the creature/phenomenon in plain words so each standalone 9:16 Short hooks immediately.\n'
         )
     return (
         'CHANNEL: What If It Was You ("What If You Were ___?", second-person immersive survival/scenario).\n'
@@ -120,12 +122,11 @@ def engagement_rules_text():
         )
     if IS_INSIDE_OUT:
         return common + (
-            '- CURIOSITY GAP / X-RAY REVEAL: open each chapter with a question most viewers cannot answer about the machine, '
-            'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
-            'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
-            '- BEAT-DRAWN BLUEPRINT: in every xray_reveal chapter, the machine is drawn as a blueprint whose lines land one per '
-            'music beat, so the reveal plays like a satisfying drawing even with the sound off. Write each chapter so one '
-            'line names the part being drawn ("first the outer shell, then the spring...").\n'
+            '- CURIOSITY GAP / X-RAY SCIENCE REVEAL: open each chapter with a bizarre observation or paradox, '
+            'hold the mystery for a line or two, then crack it open with a vibrant 2D illustrated X-ray cutaway & real study citation. '
+            'Mark these chapters "beat": "xray_reveal".\n'
+            '- ENGINEERED 25%/50%/75% AUTO-THUMBNAIL PAYOFFS: include "payoff_hook" (2-4 punchy uppercase words, e.g. "WHY THEY DO IT", "1,086 ATM CRUSH") '
+            'and "short_hook" (4-7 word curiosity hook for native 9:16 Shorts) on every chapter so the 25%, 50%, and 75% frames and Shorts pop immediately.\n'
         )
     return common + (
         '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
@@ -138,8 +139,9 @@ def topic_lean_text():
     if IS_QUIT:
         return 'Favour habits with a clear day-by-day ladder of changes the viewer can feel. '
     if IS_INSIDE_OUT:
-        return ('Favour extreme or secretive machines and everyday mechanisms with a "wait, THAT\'s how it works?" reveal '
-                '(nuclear subs, stealth jets, bank vaults, casino tricks, lock mechanisms). ')
+        return ('Favour high-curiosity 2D science, biology, ocean, aviation, and bizarre animal-mystery explainers '
+                'modeled on @ApexmorphOfficial and @ThePaintExplainer (e.g. why orcas feed humans, why whales lack gills, '
+                'what happens to a body at the bottom of the ocean, why planes avoid Point Nemo, why elephants do not get cancer). ')
     return 'Favour scenarios with real survival decisions the viewer can make ("would you survive", "door A or door B"). '
 
 
@@ -330,7 +332,7 @@ def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     system = (
         f'You are the lead scriptwriter for the YouTube channel "{CHANNEL["channel"]}". '
         'Write crisp, vivid, deeply researched narration in short punchy lines (8-18 words per line) '
-        'that works great both as a 6-8 minute YouTube video and as standalone vertical Shorts. '
+        f'that works great both as an 11:00-14:30 long-form YouTube explainer (strictly under {MAX_DURATION_SEC}s) and as punchy 18-35s native 9:16 vertical Shorts. '
         'Return strictly valid JSON.'
     )
     base_prompt = f"""Write Episode {episode_num} for topic "{topic_obj['topic']}" (slug: "{topic_obj['slug']}").
@@ -341,7 +343,7 @@ Next episode to tease in outro: "{next_name}"
 {engagement_rules_text()}
 HOOK & PACING RULES (strict):
 - First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
-- Pacing: structure each chapter with 7-10 crisp spoken lines (~35-55 seconds per chapter) so total video runtime is 5-8 minutes (~750-1150 words total).
+- Pacing: structure each chapter with 11-14 crisp spoken lines (~65-85 seconds per chapter) so total video runtime lands in the 11:00-14:30 sweet spot (~1,650-2,100 words total, strictly under {MAX_DURATION_SEC} seconds).
 - Include a mid-video re-hook around chapter {target_ch // 2} teasing why the best part is still coming.
 - Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
 - End each chapter on a punchy payoff or a tease of what comes next, in the story's own words.
@@ -442,7 +444,7 @@ def engine_api_reference():
     Gemini kept calling helpers with arguments they do not take (pill(color=...)); this list stops the guessing."""
     import ast
     out = []
-    for name in ('engine.py', 'scenekit.py') + (('quitkit.py',) if IS_QUIT else ()):
+    for name in ('engine.py', 'scenekit.py', 'sciencekit.py') + (('quitkit.py',) if IS_QUIT else ()):
         path = os.path.join(ENGINE, name)
         if not os.path.exists(path):
             continue
@@ -531,8 +533,12 @@ from scenekit import *
 - Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
   render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
   text straight into your code as string literals.
-- Every scene: 2-4 animated shots with a visual change every 15-20 seconds. Keep the captions zone (bottom center, y > 900)
-  and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
+- Every scene: 3-5 lively animated shots with continuous motion (NEVER leave an empty dark background or static pause > 3s).
+  Use sciencekit.py vibrant 2D illustrated backgrounds (ocean_depth_bg, lab_cutaway_bg, sky_atmo_bg, earth_strata_bg),
+  stylized rigged creatures/cutaways (draw_orca, draw_whale_cutaway, draw_octopus, draw_submarine_cutaway, draw_plane_globe),
+  animated meters (depth_meter, pressure_gauge, scale_bar), callout(), and C.beat_pulse(t).
+  When C.is_payoff_window(t) is True, hold a bold, full-frame, centered high-contrast 2D creature/cutaway visual payoff!
+  Keep the captions zone (bottom center, y > 900) and HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
   uncovers the hidden mechanism, drawn as a blueprint that keeps time with the music: blueprint_grid(c) for the paper,
@@ -571,6 +577,8 @@ the second with "# FILE: sfx.py"."""
                         'all drawn text) and return both complete files again:\n' + qa_feedback)
     sp = os.path.join(ep_dir, 'scenes.py')
     xp = os.path.join(ep_dir, 'sfx.py')
+    prev_scenes = open(sp).read() if os.path.exists(sp) else None
+    prev_sfx = open(xp).read() if os.path.exists(xp) else None
     for attempt in range(1, SCENE_ATTEMPTS + 1):
         prompt = base_prompt + ('\n\nYOUR PREVIOUS FILES FAILED WITH THIS ERROR. Fix it and return both complete files again:\n' + err_feedback if err_feedback else '')
         print('Generating scenes.py & sfx.py with Gemini (attempt %d/%d)...' % (attempt, SCENE_ATTEMPTS), flush=True)
@@ -611,6 +619,12 @@ the second with "# FILE: sfx.py"."""
             return
         err_feedback = bad
         print(err_feedback, flush=True)
+    if qa_feedback and prev_scenes is not None:
+        print('WARNING: QA scene regen failed after %d attempts; restoring previous known-good scenes.py/sfx.py.' % SCENE_ATTEMPTS, flush=True)
+        open(sp, 'w').write(prev_scenes)
+        if prev_sfx is not None:
+            open(xp, 'w').write(prev_sfx)
+        return
     raise SystemExit('Failed to generate working scenes.py/sfx.py after %d attempts:\n%s' % (SCENE_ATTEMPTS, err_feedback))
 
 
@@ -842,6 +856,7 @@ def main():
         if sid in tags and not script['thumb'].get(side + '_label'):
             script['thumb'][side + '_label'] = short_label(tags[sid])
     json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
+    run([sys.executable, 'engine/render.py', ep_dir, '--autothumb'])
     run([sys.executable, 'engine/thumb.py', ep_dir])
     run([sys.executable, 'engine/shorts.py', ep_dir])
     run([sys.executable, 'engine/validate.py', ep_dir])
@@ -867,7 +882,7 @@ def main():
     qa_results.append(run_vision_qa(
         'every_short_preview',
         f'Inspect every vertical YouTube Short preview for "{meta["title"]}". '
-        'Check: centered 16:9 frame over blurred background, legible top title, bottom callout visible, '
+        'Check: full-bleed native 9:16 vertical 2D illustrated frame, bold 4-7 word top hook header, big word-by-word highlight captions, '
         'no clipped/overlapping text, and no blank/corrupt frames.',
         [short_sheet] if short_sheet else short_previews,
     ))

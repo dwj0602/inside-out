@@ -1,13 +1,23 @@
-"""Scene-building helpers shared by every episode (from Episode 1).
+"""Scene-building helpers shared by every episode (2026 2D Science & Animal-Mystery Overhaul).
 
 Ctx(sc)        -> line timings for one scene: C.L(i) start, C.E(i) end, C.p(i,t) progress 0..1, C.cut(i) shot cut time,
-                  C.beats = music beat times inside the scene (scene time; render.py sets BEATS from build/beats.json)
+                  C.beats = music beat times inside the scene (scene time; render.py sets BEATS from build/beats.json),
+                  C.beat_pulse(t) = 0..1 impulse synced to music beats,
+                  C.is_payoff_window(t) = True when global timeline time is near 25%, 50%, or 75% auto-thumbnail mark.
 run_shots(c,t,shots) -> crossfades between shots [(start_time, fn(c, t, shot_t)), ...]
 cam / shake / pill / pop -> camera zoom, camera shake, label pills, pop-in easing
 """
-from engine import *
+from engine import *  # noqa: F401,F403
+import beatsync as _beatsync
+from sciencekit import (  # noqa: F401
+    ocean_depth_bg, lab_cutaway_bg, sky_atmo_bg, earth_strata_bg,
+    draw_orca, draw_whale_cutaway, draw_octopus, draw_submarine_cutaway, draw_plane_globe,
+    depth_meter, pressure_gauge, scale_bar, callout, payoff_hero_overlay,
+)
 
 BEATS = []   # music beat times in timeline seconds (engine/beatsync.py); empty before the mix exists
+TOTAL_DUR = 0.0  # total episode duration in timeline seconds (set by render.py)
+PAYOFF_MARKS = ()  # (T25, T50, T75) global timeline timestamps (set by render.py)
 
 
 class Ctx:
@@ -20,8 +30,7 @@ class Ctx:
         self.beats = [round(b - self.start, 3) for b in BEATS if self.start <= b < sc['end']]
 
     def _i(self, i):
-        """Forgiving line index: floats round down, out-of-range clamps to the first/last line (Gemini's scene code
-        often asks for a line the scene does not have, and one bad index used to crash the whole build)."""
+        """Forgiving line index: floats round down, out-of-range clamps to the first/last line."""
         try:
             i = int(i)
         except (TypeError, ValueError):
@@ -42,6 +51,13 @@ class Ctx:
 
     def cut(self, i):
         return max(0.0, self.L(i) - 0.12)
+
+    def beat_pulse(self, t, decay=0.22):
+        return _beatsync.pulse(t, self.beats, decay=decay)
+
+    def is_payoff_window(self, t, margin=2.5):
+        gt = self.start + t
+        return any(abs(gt - m) <= margin for m in PAYOFF_MARKS)
 
 
 def run_shots(c, t, shots, xf=0.32):
@@ -84,5 +100,3 @@ def pill(c, s, x, y, size=34, bg='#0b1020', fg='#ffffff', a=1.0, align='center',
 
 def pop(st, t0, d=0.35):
     return back((st - t0) / d) if st >= t0 else 0.0
-
-

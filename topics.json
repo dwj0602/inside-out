@@ -32,129 +32,123 @@
   "episode": 4
  },
  {
-  "slug": "hoover-dam",
-  "topic": "How the Hoover Dam Was Built and How It Works",
-  "angle": "diverting the Colorado, pouring concrete, cooling pipes, turbines, spillways, power to millions",
+  "slug": "why-orcas-feed-humans",
+  "topic": "Why Do Orcas Keep Trying to Feed Humans?",
+  "angle": "34 documented wild cases (2025 study) of orcas offering rays, fish, and squid to divers and boaters — empathy, play, social bonding, or hunting-school?",
   "status": "todo"
  },
  {
-  "slug": "jet-engine",
-  "topic": "How a Jet Engine Works",
-  "angle": "fan, compressor, combustor, turbine, thrust, why it doesn't melt",
+  "slug": "body-bottom-of-ocean",
+  "topic": "What Actually Happens to a Body at the Bottom of the Ocean?",
+  "angle": "4,000-meter abyssal pressure, freezing water, deep-sea scavengers, bone-eating Osedax worms, and why Titanic had shoes but no skeletons",
   "status": "todo"
  },
  {
-  "slug": "rocket-launch",
-  "topic": "What Happens Inside a Rocket During Launch",
-  "angle": "tanks, engines, staging, guidance, max-q, orbit",
+  "slug": "why-whales-no-gills",
+  "topic": "Why Haven't Whales Evolved Gills?",
+  "angle": "oxygen math in water vs air, warm-blooded mammalian energy demand, Pakicetus land-to-sea evolution, and why lungs beat gills for ocean giants",
   "status": "todo"
  },
  {
-  "slug": "elevator-skyscraper",
-  "topic": "How Skyscraper Elevators Work",
-  "angle": "cables, counterweights, safety brakes, destination dispatch, the tallest shafts",
+  "slug": "pacific-no-fly-zone",
+  "topic": "Why Can't Planes Fly Over This One Part of the Pacific?",
+  "angle": "Point Nemo, ETOPS-180/330 emergency diversion math, jet-stream physics, volcanic ash corridors, and why airlines bend routes around empty ocean",
   "status": "todo"
  },
  {
-  "slug": "nuclear-power-plant",
-  "topic": "How a Nuclear Power Plant Works",
-  "angle": "fuel rods, control rods, steam loop, turbine, cooling towers, safety systems",
+  "slug": "why-octopuses-punch-fish",
+  "topic": "Why Do Octopuses Randomly Punch Fish?",
+  "angle": "interspecies hunting packs with goatfish, spiteful discipline punches caught on camera, and 9 distributed brains controlling 8 independent arms",
   "status": "todo"
  },
  {
-  "slug": "container-ship",
-  "topic": "How a Giant Container Ship Works",
-  "angle": "hull, engine the size of a house, ballast, cranes, navigating ports",
+  "slug": "why-elephants-dont-get-cancer",
+  "topic": "Why Don't Elephants Get Cancer?",
+  "angle": "Peto's Paradox, 20 copies of the TP53 tumor-suppressor gene, and the LIF6 'zombie gene' that destroys damaged cells before tumors form",
   "status": "todo"
  },
  {
-  "slug": "internet-undersea-cables",
-  "topic": "How the Internet Crosses the Ocean",
-  "angle": "undersea cables, laying ships, repeaters, landing stations, repairs",
+  "slug": "mantis-shrimp-boils-water",
+  "topic": "How a 4-Inch Shrimp Boils Water With a Single Punch",
+  "angle": "50-mph spring-loaded dactyl club, cavitation bubbles collapsing at 4,700 C, sonoluminescence flash, and 16 color receptors",
   "status": "todo"
  },
  {
-  "slug": "tunnel-boring-machine",
-  "topic": "How Tunnel Boring Machines Dig Under Cities",
-  "angle": "cutterhead, segments, muck removal, steering underground",
+  "slug": "sharks-older-than-trees",
+  "topic": "Why Sharks Are Older Than Trees (And Saturn's Rings)",
+  "angle": "450-million-year cartilaginous blueprint, ampullae of Lorenzini electroreception, dermal denticles, and surviving all 5 mass extinctions",
   "status": "todo"
  },
  {
-  "slug": "roller-coaster",
-  "topic": "How a Roller Coaster Works",
-  "angle": "lift hill, launch systems, wheels, brakes, g-forces, safety",
+  "slug": "submarine-mariana-trench",
+  "topic": "What Happens to a Submarine at the Bottom of the Mariana Trench?",
+  "angle": "1,086 atm crushing pressure, titanium spheres, syntactic foam buoyancy, and how gelatinous snailfish survive 8,000 meters down",
   "status": "todo"
  },
  {
-  "slug": "locomotive",
-  "topic": "How a Diesel-Electric Train Works",
-  "angle": "engine, generator, traction motors, brakes, pulling a mile of cargo",
+  "slug": "why-crows-hold-grudges",
+  "topic": "Why Crows Remember Your Face for 17 Years",
+  "angle": "University of Washington caveman-mask experiment, generational grudge teaching, and how the avian nidopallium mimics a primate prefrontal cortex",
   "status": "todo"
  },
  {
-  "slug": "helicopter",
-  "topic": "How a Helicopter Flies",
-  "angle": "rotor, swashplate, tail rotor, autorotation, controls",
+  "slug": "how-tardigrades-survive-space",
+  "topic": "How a Microscopic Bear Survives the Vacuum of Outer Space",
+  "angle": "cryptobiosis tun state, glass-forming TDP proteins, Dsup DNA shield against cosmic radiation, and waking up after 30 years frozen",
   "status": "todo"
  },
  {
-  "slug": "panama-canal",
-  "topic": "How the Panama Canal Works",
-  "angle": "locks, lakes, water saving basins, lifting ships 85 feet",
+  "slug": "kola-superdeep-borehole",
+  "topic": "Why Humans Stopped Digging at 7.6 Miles Down",
+  "angle": "Kola Superdeep Borehole, 180 C plastic-like rock, drill-bit physics, unexpected deep-crust water, and the 3,950 miles still untouched",
   "status": "todo"
  },
  {
-  "slug": "bridge-suspension",
-  "topic": "How a Suspension Bridge Holds Up",
-  "angle": "towers, main cables, anchorages, deck, wind and earthquakes",
+  "slug": "pistol-shrimp-louder-than-jet",
+  "topic": "The Tiny Ocean Creature Louder Than a Jet Engine",
+  "angle": "218-decibel snap, asymmetric claw hydraulics, acoustic shockwave stunning prey, and why Navy sonar operators had to map shrimp beds",
   "status": "todo"
  },
  {
-  "slug": "electric-car",
-  "topic": "How an Electric Car Works",
-  "angle": "battery pack, motor, inverter, regenerative braking, charging",
+  "slug": "why-cats-land-on-feet",
+  "topic": "The Impossible Physics of How Cats Always Land on Their Feet",
+  "angle": "zero-angular-momentum righting reflex, flexible spine counter-rotation, inner-ear gyroscope, and terminal velocity survival",
   "status": "todo"
  },
  {
-  "slug": "cruise-ship",
-  "topic": "How a Cruise Ship Works",
-  "angle": "engines, power plant, water and waste, stabilizers, feeding 6,000 people",
+  "slug": "how-mri-reads-your-atoms",
+  "topic": "What an MRI Machine Actually Does to the Atoms in Your Brain",
+  "angle": "3-Tesla superconducting magnet, liquid helium at -269 C, hydrogen proton spin-flip resonance, and turning radio echoes into 3D slices",
   "status": "todo"
  },
  {
-  "slug": "data-center",
-  "topic": "How a Data Center Works",
-  "angle": "servers, cooling, power, backups, a click's journey",
+  "slug": "why-honey-never-spoils",
+  "topic": "Why 3,000-Year-Old Egyptian Honey Is Still Edible",
+  "angle": "osmotic pressure, 17% moisture limit, bee glucose-oxidase hydrogen peroxide, and a pH 3.9 acid barrier bacteria cannot survive",
   "status": "todo"
  },
  {
-  "slug": "mri-machine",
-  "topic": "How an MRI Machine Works",
-  "angle": "superconducting magnet, liquid helium, radio waves, the image",
+  "slug": "how-dolphins-sleep-half-brain",
+  "topic": "How Dolphins Sleep With Half Their Brain Turned Off",
+  "angle": "unihemispheric slow-wave sleep, conscious breathing, one-eye predator watch, and 5-day nonstop alertness after birth",
   "status": "todo"
  },
  {
-  "slug": "hot-air-balloon-vs-blimp",
-  "topic": "How Airships and Balloons Fly",
-  "angle": "lift gas, envelope, ballast, steering",
+  "slug": "why-planes-avoid-tibet",
+  "topic": "Why Commercial Planes Refuse to Fly Over Tibet",
+  "angle": "14,000-foot plateau vs 10,000-foot cabin-depressurization descent rule, 15-minute passenger oxygen limit, and extreme mountain turbulence",
   "status": "todo"
  },
  {
-  "slug": "formula-1-car-aero",
-  "topic": "How a Formula 1 Car Uses Air",
-  "angle": "wings, floor, diffuser, DRS, downforce vs drag",
+  "slug": "why-snakes-dont-poison-themselves",
+  "topic": "Why Venomous Snakes Don't Die When They Bite Themselves",
+  "angle": "mutated nicotinic acetylcholine receptors, circulating blood antitoxins, venom glands vs poison chemistry, and king cobra immunity",
   "status": "todo"
  },
  {
-  "slug": "oil-rig",
-  "topic": "How an Offshore Oil Rig Works",
-  "angle": "platform types, drilling, blowout preventer, crew life",
-  "status": "todo"
- },
- {
-  "slug": "wind-turbine",
-  "topic": "How a Giant Wind Turbine Works",
-  "angle": "blades, nacelle, gearbox, generator, yaw, grid",
+  "slug": "how-trees-talk-underground",
+  "topic": "The Secret Underground Network Connecting Every Tree in a Forest",
+  "angle": "mycorrhizal fungal hyphae, carbon and phosphorus trading, chemical beetle-warning signals, and why mother trees feed shaded saplings",
   "status": "todo"
  }
 ]

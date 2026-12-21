@@ -6,6 +6,7 @@ Usage:
   python engine/render.py EP --still dreamer:4.5,mars:10   # JPEG stills -> build/stills/
   python engine/render.py EP --still dreamer:4.5 --clean   # stills without captions/HUD (thumbnails)
   python engine/render.py EP --sheet               # 3 stills per scene + contact sheets -> build/sheets/
+  python engine/render.py EP --autothumb           # export exact 25%/50%/75% auto-thumbnail frames -> build/check/
 
 EP's scenes.py must define BUILDERS = {scene_id: builder}; builder(C) returns draw(c, t).
 """
@@ -25,6 +26,7 @@ ap.add_argument('--scenes', default='all')
 ap.add_argument('--still', default=None, help='sid:time,sid:time')
 ap.add_argument('--clean', action='store_true', help='stills without captions, HUD and fact cards')
 ap.add_argument('--sheet', action='store_true', help='contact sheets of 3 stills per scene')
+ap.add_argument('--autothumb', action='store_true', help='export 25%/50%/75% auto-thumbnail payoff PNGs')
 ap.add_argument('--jobs', type=int, default=2)
 A = ap.parse_args()
 
@@ -35,7 +37,14 @@ from engine import *  # noqa: E402,F401
 from scenekit import Ctx  # noqa: E402
 import scenekit  # noqa: E402
 import beatsync  # noqa: E402
+import sciencekit  # noqa: E402
+
 scenekit.BEATS[:] = beatsync.load(BUILD)   # C.beats for every scene (empty until mix.py has run)
+TOTAL_DUR = float(T.get('total') or (T['scenes'][-1]['end'] if T.get('scenes') else 0.0))
+PAYOFF_MARKS = (TOTAL_DUR * 0.25, TOTAL_DUR * 0.50, TOTAL_DUR * 0.75) if TOTAL_DUR >= 20.0 else ()
+scenekit.TOTAL_DUR = TOTAL_DUR
+scenekit.PAYOFF_MARKS = PAYOFF_MARKS
+
 import scenes  # noqa: E402  (the episode's scenes.py)
 
 engine.HIGHLIGHT.update(S.get('highlight', []))
@@ -46,9 +55,34 @@ SCENES = {s['id']: s for s in T['scenes']}
 ORDER = [s['id'] for s in T['scenes']]
 FACT_AT = {s['id']: s.get('fact_at') for s in S['scenes']}
 FACT_AT.update({k: v for k, v in getattr(scenes, 'FACT_AT', {}).items() if FACT_AT.get(k) is None})
+PAYOFF_SPEC = {s['id']: s.get('payoff_hook') for s in S['scenes']}
 missing = [s for s in ORDER if s not in scenes.BUILDERS]
 if missing:
     sys.exit('scenes.py has no builder for: %s' % ', '.join(missing))
+
+
+def _payoff_strength(global_t):
+    """Returns (strength 0..1, near_mark bool) for YouTube's 25%/50%/75% auto-thumbnail windows."""
+    if not PAYOFF_MARKS:
+        return 0.0, False
+    dist = min(abs(global_t - m) for m in PAYOFF_MARKS)
+    near = dist <= 2.4
+    if dist <= 0.9:
+        return 1.0, True
+    if dist <= 1.6:
+        return 1.0 - ss(0.9, 1.6, dist), True
+    return 0.0, near
+
+
+def _payoff_headline(sc):
+    custom = PAYOFF_SPEC.get(sc['id'])
+    if custom:
+        return str(custom)
+    name = (sc.get('name') or '').strip()
+    if name:
+        words = name.split()
+        return ' '.join(words[:4])
+    return (S.get('thumb', {}).get('word') or S.get('topic', 'SCIENCE REVEAL'))
 
 
 def build(sid):
@@ -71,25 +105,38 @@ def frame(c, sc, C, draw, spans, t, clean=False):
     draw(c, t)
     if clean:
         return
+    gt = sc['start'] + t
+    p_str, near_payoff = _payoff_strength(gt)
     lvl = sc['level']
     if lvl >= 1 and not sc.get('close'):
-        a = ss(1.15, 1.55, t) * (1 - ss(C.dur - 0.6, C.dur - 0.25, t))
-        hud(c, lvl, sc['name'], a=a, t=t, label=sc.get('tag'), total=TOTAL)
+        a = ss(1.15, 1.55, t) * (1 - ss(C.dur - 0.6, C.dur - 0.25, t)) * (1.0 - p_str)
+        if a > 0.02:
+            hud(c, lvl, sc['name'], a=a, t=t, label=sc.get('tag'), total=TOTAL)
         fi = FACT_AT.get(sc['id'])
-        if fi is not None and sc.get('fact'):
-            t0 = C.ls[fi] + 0.25
-            end = C.ls[fi + 1] - 0.45 if fi + 1 < len(C.ls) else C.dur - 0.6
+        if fi is not None and sc.get('fact') and p_str < 0.25:
+            t0 = C.L(fi) + 0.25
+            end = C.L(fi + 1) - 0.45 if fi + 1 < len(C.ls) else C.dur - 0.6
             fact_card(c, t - t0, max(3.0, end - t0), sc['fact'])
-        level_slam(c, t, lvl, sc['name'], label=sc.get('tag'))
-    for (s0, e0, words) in spans:
-        if s0 <= t < e0:
-            draw_caption(c, words, t - s0)
-            break
-    fin = 1 - clamp(t / 0.2) if sc['id'] != ORDER[0] else 1 - clamp(t / 0.5)
-    fout = ss(C.dur - 0.2, C.dur, t)
-    k = max(fin, fout)
-    if k > 0:
-        fill(c, '#000000', k)
+        # Never draw dark chapter title slam cards near 25%/50%/75% auto-thumbnail marks
+        if not near_payoff:
+            level_slam(c, t, lvl, sc['name'], label=sc.get('tag'))
+
+    if p_str > 0.02:
+        badge = sc.get('tag') or 'INSIDE OUT'
+        sciencekit.payoff_hero_overlay(c, _payoff_headline(sc), badge=badge, accent=engine.YEL, strength=p_str)
+    else:
+        for (s0, e0, words) in spans:
+            if s0 <= t < e0:
+                draw_caption(c, words, t - s0)
+                break
+
+    # Suppress black fades near 25%/50%/75% auto-thumbnail marks so YouTube never picks a dark transition
+    if not near_payoff:
+        fin = 1 - clamp(t / 0.2) if sc['id'] != ORDER[0] else 1 - clamp(t / 0.5)
+        fout = ss(C.dur - 0.2, C.dur, t)
+        k = max(fin, fout)
+        if k > 0:
+            fill(c, '#000000', k)
 
 
 def surface():
@@ -98,17 +145,44 @@ def surface():
     return arr, surf, surf.getCanvas()
 
 
-def still(sid, t, clean=False, outdir=None):
+def still(sid, t, clean=False, outdir=None, ext='jpg', out_path=None):
     import PIL.Image as I
     sc, C, draw, spans = build(sid)
     arr, surf, c = surface()
-    t = min(max(0.0, t), C.dur - 0.05)
+    t = min(max(0.0, t), max(0.0, C.dur - 0.05))
     frame(c, sc, C, draw, spans, t, clean)
-    outdir = outdir or os.path.join(BUILD, 'stills')
-    os.makedirs(outdir, exist_ok=True)
-    fn = os.path.join(outdir, '%s_%06.2f%s.jpg' % (sid, t, '_clean' if clean else ''))
-    I.fromarray(arr[:, :, :3].copy()).save(fn, quality=88)
+    if out_path:
+        os.makedirs(os.path.dirname(out_path), exist_ok=True)
+        fn = out_path
+    else:
+        outdir = outdir or os.path.join(BUILD, 'stills')
+        os.makedirs(outdir, exist_ok=True)
+        fn = os.path.join(outdir, '%s_%06.2f%s.%s' % (sid, t, '_clean' if clean else '', ext))
+    im = I.fromarray(arr[:, :, :3].copy())
+    if fn.lower().endswith('.png'):
+        im.save(fn)
+    else:
+        im.save(fn, quality=90)
     return fn
+
+
+def export_autothumbs():
+    """Export exact 25%, 50%, and 75% frames to build/check/autothumb_{25,50,75}.png for visual verification."""
+    outdir = os.path.join(BUILD, 'check')
+    os.makedirs(outdir, exist_ok=True)
+    out = []
+    for pct, mark in ((25, TOTAL_DUR * 0.25), (50, TOTAL_DUR * 0.50), (75, TOTAL_DUR * 0.75)):
+        target_sc = T['scenes'][-1]
+        for sc in T['scenes']:
+            if sc['start'] <= mark < sc['end']:
+                target_sc = sc
+                break
+        local_t = max(0.0, mark - target_sc['start'])
+        fn = os.path.join(outdir, 'autothumb_%d.png' % pct)
+        still(target_sc['id'], local_t, clean=False, out_path=fn)
+        out.append(fn)
+    print('\n'.join(out))
+    return out
 
 
 def render_scene(sid):
@@ -145,7 +219,7 @@ def sheets():
     files = []
     for sid in ORDER:
         C = Ctx(SCENES[sid])
-        ts = [C.ls[min(1, len(C.ls) - 1)] + 0.6, C.dur * 0.55, C.ls[-1] + C.ld[-1] * 0.6]
+        ts = [C.L(min(1, len(C.ls) - 1)) + 0.6, C.dur * 0.55, C.L(len(C.ls) - 1) + (C.ld[-1] if C.ld else 0.5) * 0.6]
         for t in ts:
             files.append(still(sid, t, outdir=os.path.join(BUILD, 'stills')))
     out = []
@@ -166,6 +240,9 @@ def sheets():
 
 
 if __name__ == '__main__':
+    if A.autothumb:
+        export_autothumbs()
+        sys.exit(0)
     if A.still:
         for item in A.still.split(','):
             sid, tt = item.split(':')

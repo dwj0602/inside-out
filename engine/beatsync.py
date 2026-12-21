@@ -68,3 +68,29 @@ def load(build):
         return json.load(open(p)).get('beats', [])
     except (OSError, ValueError):
         return []
+
+
+def beat_index(t, beat_list):
+    """Number of beats that have occurred at or before time t."""
+    if not beat_list:
+        return int(max(0.0, t) * 2.0)
+    lo, hi = 0, len(beat_list)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if beat_list[mid] <= t:
+            lo = mid + 1
+        else:
+            hi = mid
+    return lo
+
+
+def pulse(t, beat_list, decay=0.22):
+    """Smooth 0..1 impulse that spikes on each music beat and decays exponentially."""
+    if not beat_list:
+        phase = (t * 2.0) % 1.0
+        return float(np.exp(-phase / max(0.05, decay))) * 0.55
+    idx = beat_index(t, beat_list) - 1
+    if idx < 0:
+        return 0.0
+    dt = max(0.0, t - beat_list[idx])
+    return float(np.exp(-dt / max(0.04, decay)))

@@ -13,6 +13,28 @@ SUIT = '#EEF1F6'
 SUIT_D = '#B9C0CC'
 NAVY = '#0B1124'
 
+# Standard vibrant 2D science palette (exported globally so generated scenes never hit NameError)
+RED = '#FF4D5A'
+CORAL = '#FF6B57'
+ORANGE = '#FF8A1F'
+AMBER = '#FFB020'
+GOLD = '#FFD21F'
+LIME = '#A3E635'
+GREEN = '#22C55E'
+MINT = '#34D399'
+TEAL = '#14B8A6'
+CYAN = '#22D3EE'
+SKY = '#38BDF8'
+BLUE = '#3B82F6'
+INDIGO = '#6366F1'
+PURPLE = '#A855F7'
+PINK = '#F472B6'
+WHITE = '#FFFFFF'
+BLACK = '#05070D'
+SLATE = '#1E293B'
+INK = '#09111F'
+
+
 
 def col(h, a=1.0):
     h = h.lstrip('#')

@@ -30,25 +30,36 @@ def _api_key():
     return key
 
 
+def _clean_json_str(s):
+    """Remove trailing commas before } or ] and stray non-printable control chars."""
+    s = re.sub(r',\s*([}\]])', r'\1', s)
+    s = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', s)
+    return s
+
+
 def _extract_json(text):
-    """Parse JSON from a model response, tolerating markdown code fences if present."""
-    raw = text.strip()
-    if raw.startswith('```'):
-        raw = re.sub(r'^```(?:json)?\s*', '', raw)
-        raw = re.sub(r'\s*```$', '', raw).strip()
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        # Fallback: locate the first top-level JSON object or array
-        for open_ch, close_ch in (('{', '}'), ('[', ']')):
-            i = raw.find(open_ch)
-            j = raw.rfind(close_ch)
-            if i != -1 and j > i:
+    """Parse JSON from a model response, tolerating markdown fences, trailing commas, and wrapper prose."""
+    raw = (text or '').strip()
+    if '```' in raw:
+        m = re.search(r'```(?:json)?\s*(.*?)\s*```', raw, re.S)
+        if m:
+            raw = m.group(1).strip()
+    for cand in (raw, _clean_json_str(raw)):
+        try:
+            return json.loads(cand)
+        except json.JSONDecodeError:
+            pass
+    for open_ch, close_ch in (('{', '}'), ('[', ']')):
+        i = raw.find(open_ch)
+        j = raw.rfind(close_ch)
+        if i != -1 and j > i:
+            sub = raw[i:j + 1]
+            for cand in (sub, _clean_json_str(sub)):
                 try:
-                    return json.loads(raw[i:j + 1])
+                    return json.loads(cand)
                 except json.JSONDecodeError:
                     pass
-        raise GeminiError('Gemini did not return valid JSON (first 300 chars): %r' % raw[:300])
+    raise GeminiError('Gemini did not return valid JSON (first 300 chars): %r' % raw[:300])
 
 
 def _post_generate(model, payload, timeout=90, retries=3):
