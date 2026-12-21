@@ -176,14 +176,18 @@ def _draw_word_captions(c, E, chunk_words, t, accent):
     """Natural phrase-grouped kinetic captions strictly inside Google's safe box (x 48..888, y 288..1248)."""
     size = 68
     max_w = SAFE_W - 56
-    space = E.tw(' ', size, 'anton') + 14
+    # Word gap must survive the dark outline (stroke 13 on the active word, 10 on the rest) plus the
+    # 1.12 pop of the active word, otherwise neighbours visually merge (e.g. "FROMINDUSTRIAL").
+    def _space(sz):
+        return E.tw(' ', sz, 'anton') + 14 + 0.20 * sz
+    space = _space(size)
     while True:
         widths = [E.tw(w.upper(), size, 'anton') for (w, _, _) in chunk_words]
         total = sum(widths) + space * max(0, len(widths) - 1)
         if total <= max_w or size <= 40:
             break
         size -= 4
-        space = E.tw(' ', size, 'anton') + 10
+        space = _space(size)
 
     y = CAPTION_Y
     pad_x, pad_y = 26, 20
@@ -193,7 +197,9 @@ def _draw_word_captions(c, E, chunk_words, t, accent):
 
     x = SAFE_CX - total / 2
     for (w, ws, we), wd in zip(chunk_words, widths):
-        active = ws <= t <= we + 0.06
+        # Half-open window: the +0.06 s tail used to overlap the next word's start, so two neighbours were
+        # both "active" (both scaled 1.12) at a word boundary and ran into each other.
+        active = ws <= t < we or (we == chunk_words[-1][2] and ws <= t <= we + 0.06)
         is_key = any(ch.isdigit() for ch in w) or w.strip('.,!?:') in E.HIGHLIGHT
         col_w = '#FFD21F' if active else (accent if is_key else '#FFFFFF')
         sc_w = 1.12 if active else 1.0
