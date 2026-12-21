@@ -1,0 +1,498 @@
+{
+ "episode": 5,
+ "slug": "why-orcas-feed-humans",
+ "topic": "Why Do Orcas Keep Trying to Feed Humans?",
+ "title": "Why Wild Orcas Keep Handing Us Dead Fish",
+ "short_kicker": "WILD ORCAS GIVING US DEAD FISH",
+ "next_topic": "What Actually Happens to a Body at the Bottom of the Ocean?",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c6",
+   6.0
+  ],
+  "word": "WHY THEY FEED US",
+  "left_label": "GIFT",
+  "right_label": "DILEMMA"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "A wild killer whale just surfaced and handed a diver a fresh stingray."
+    ],
+    [
+     "Thirty-four documented cases reveal an unsettling truth."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "THE GIFT",
+   "name": "The 2025 Study",
+   "payoff_hook": "THIRTY FOUR CASES",
+   "short_hook": "Wild orcas keep offering us food",
+   "fact": "34 documented wild cases of orca gifts",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Wild killer whales are swimming up to human divers and offering live rays."
+    ],
+    [
+     "A landmark 2025 marine study compiled thirty four distinct cross species gift events."
+    ],
+    [
+     "These apex predators are not attacking, they are actively sharing their hard caught meals."
+    ],
+    [
+     "Researchers mapped the precise coordinates of every single recorded food drop event."
+    ],
+    [
+     "Boaters in New Zealand watched an orca balance a dead kingfish on its snout."
+    ],
+    [
+     "The animal pushed the fish toward the hull and waited for someone to take it."
+    ],
+    [
+     "Dozens of global marine sightings confirm this is an intentional pattern of behavior."
+    ],
+    [
+     "Marine biologists scanned underwater hydrophone audio searching for unique communication signals."
+    ],
+    [
+     "Every gift exchange shared a mysterious rhythmic click sequence before the drop."
+    ],
+    [
+     "An animated 2D depth meter shows these events happening in surprisingly shallow coastal water."
+    ],
+    [
+     "X-ray cutaways of the whale jaws reveal delicate sensory pits used for gentle handling."
+    ],
+    [
+     "They carry heavy prey with extreme precision without ever puncturing the flesh."
+    ],
+    [
+     "Yet this bizarre generosity hides a deeply unsettling biological motive behind the surface."
+    ],
+    [
+     "Because the next marine pod did something even stranger with their catch."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "THE MIGRATION",
+   "name": "Cultural Transmission",
+   "payoff_hook": "CULTURAL WAVE",
+   "short_hook": "How killer whale traditions spread globally",
+   "fact": "Orca culture spreads across oceans",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Orca cultural traditions spread across distinct family pods like human fashion trends."
+    ],
+    [
+     "A single innovative juvenile in the Pacific started handing dead salmon to kayakers."
+    ],
+    [
+     "Within months, pods thousands of miles away adopted the exact same gift routine."
+    ],
+    [
+     "Animated migration maps track these behavioral waves moving across entire ocean basins."
+    ],
+    [
+     "Older matriarchs watch quietly while younger pod members experiment with human contact."
+    ],
+    [
+     "X-ray illustrations of orca brains highlight the massive paralimbic system driving empathy."
+    ],
+    [
+     "This brain region handles complex social bonding and cross species recognition."
+    ],
+    [
+     "They process human presence not as a threat, but as part of their extended coastal network."
+    ],
+    [
+     "Divers report the whales watching their reactions with intense, unblinking curiosity."
+    ],
+    [
+     "When humans reject the fish, the orcas often retrieve it and try a second time."
+    ],
+    [
+     "They adjust their offering based on whether we swim or stay inside our boats."
+    ],
+    [
+     "This dynamic feedback loop proves advanced cognitive calculation on the animal's part."
+    ],
+    [
+     "But sharing food is only the first step in a much larger educational blueprint."
+    ],
+    [
+     "And the way they teach their calves changes everything we know."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "HUNTING SCHOOL",
+   "name": "Teaching the Young",
+   "payoff_hook": "PRACTICE TARGETS",
+   "short_hook": "Are humans just clumsy hunting targets",
+   "fact": "Orcas use live toys to teach calves",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Killer whale mothers frequently use slow moving boats as floating hunting practice stations."
+    ],
+    [
+     "Calves are nudged toward swimmers to practice carrying awkward, bulky objects."
+    ],
+    [
+     "X-ray cutaways show juvenile teeth growing in and needing durable practice targets."
+    ],
+    [
+     "Humans floating in neoprene wetsuits resemble clumsy, slow moving marine mammals."
+    ],
+    [
+     "Biologists call this alloparenting, where the entire pod shares child rearing duties."
+    ],
+    [
+     "Your kayak or paddleboard makes an ideal training dummy for a young calf."
+    ],
+    [
+     "They drop heavy rays near your vessel so the calf can retrieve them back."
+    ],
+    [
+     "Animated scaling meters demonstrate how a calf matches its speed to a swimmer."
+    ],
+    [
+     "If you watch closely, the mother always maintains a protective perimeter nearby."
+    ],
+    [
+     "She supervises every interaction to ensure the human stays safe and engaged."
+    ],
+    [
+     "This calculated risk shows an extraordinary level of trust in human tolerance."
+    ],
+    [
+     "They treat us like awkward toddlers who need help securing dinner."
+    ],
+    [
+     "Yet some interactions go far beyond simple practice sessions in the surf."
+    ],
+    [
+     "Because certain pods are trying to bridge an impossible communication gap."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "EMPATHY",
+   "name": "Cross-Species Empathy",
+   "payoff_hook": "MIRROR NEURONS",
+   "short_hook": "The brain power behind orca empathy",
+   "fact": "Orcas possess massive mirror neuron networks",
+   "fact_at": 3,
+   "beat": "brain_trick",
+   "lines": [
+    [
+     "Killer whale brains possess more spindle neurons than any other animal on Earth."
+    ],
+    [
+     "Try a quick focus test right now. Stare at your own hand and notice every subtle twitch."
+    ],
+    [
+     "Your brain uses mirror neurons to instantly simulate the movement you see."
+    ],
+    [
+     "Orcas amplify this exact neural machinery to mirror human emotional states underwater."
+    ],
+    [
+     "When a diver shows fear or excitement, the orca immediately mirrors that energy."
+    ],
+    [
+     "X-ray scans of their acoustic cortex reveal how they read human heartbeats through sonar."
+    ],
+    [
+     "They can literally hear your pulse changing when they swim up close."
+    ],
+    [
+     "By offering food, they might be trying to soothe a stressed creature they found."
+    ],
+    [
+     "Marine rescue logs show pods standing guard over injured seals and stranded dolphins."
+    ],
+    [
+     "Sharing a meal is their universal language for establishing peaceful coexistence."
+    ],
+    [
+     "Animated sound wave diagrams map the gentle frequencies they use around people."
+    ],
+    [
+     "They soften their clicks to avoid overwhelming human ears with echolocation blasts."
+    ],
+    [
+     "This deliberate restraint proves they understand our fragile physical limitations."
+    ],
+    [
+     "And that realization leads straight to a dark turning point in the wild."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "THE SHIFT",
+   "name": "When Play Turns Dangerous",
+   "payoff_hook": "BOAT STRIKES",
+   "short_hook": "When playful gifts turn into vessel attacks",
+   "fact": "Some gift pods also ram sailboats",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Killer whale populations in the Strait of Gibraltar are changing the rules entirely."
+    ],
+    [
+     "The same playful curiosity that brings food gifts is now targeting rudders."
+    ],
+    [
+     "Over five hundred documented vessel encounters show pods systematically disabling sailboats."
+    ],
+    [
+     "Animated X-ray diagrams reveal them targeting the exact weak point of fiberglass fins."
+    ],
+    [
+     "Is this aggressive predation or just another misguided cultural game gone wrong?"
+    ],
+    [
+     "Biologists note that the ringleader, a female named White Gladis, started it all."
+    ],
+    [
+     "Young males quickly copied her technique, turning rudder destruction into a game."
+    ],
+    [
+     "They strip pieces off hulls with the exact same precision they use on fish."
+    ],
+    [
+     "When food gifts and boat destruction happen in the same regions, confusion spikes."
+    ],
+    [
+     "Are they trying to feed us or are they trying to stop us from sailing?"
+    ],
+    [
+     "Data trackers show the behavior spreading westward along the European shipping lanes."
+    ],
+    [
+     "Coast guards are scrambling to design new shields to protect vulnerable boat rudders."
+    ],
+    [
+     "The boundary between wild marine intelligence and human infrastructure is breaking down."
+    ],
+    [
+     "Because what happens next inside these pods defies every biological model."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "THE DILEMMA",
+   "name": "Feeding Back",
+   "payoff_hook": "THE PROTOCOL",
+   "short_hook": "Why feeding wild orcas is illegal",
+   "fact": "Feeding marine mammals violates federal law",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Marine conservation laws strictly forbid accepting food gifts from wild killer whales."
+    ],
+    [
+     "Animated warning meters flash red whenever a boat gets too close to a pod."
+    ],
+    [
+     "Feeding wild marine mammals creates dangerous dependency and alters natural foraging."
+    ],
+    [
+     "If an orca learns to associate humans with easy handouts, conflict is inevitable."
+    ],
+    [
+     "Fishermen in Alaska have reported pods tracking their boats for miles waiting for scraps."
+    ],
+    [
+     "X-ray models of marine food webs show how easily a whole pod's diet can shift."
+    ],
+    [
+     "Yet turning down a three ton apex predator offering a fresh stingray is terrifying."
+    ],
+    [
+     "Divers describe the intense psychological pressure of swimming away from a live gift."
+    ],
+    [
+     "The orcas often follow you, confused as to why their generous offering was refused."
+    ],
+    [
+     "Their dark eyes track your every movement through the clear blue water."
+    ],
+    [
+     "It forces us to question our place in the marine food chain hierarchy."
+    ],
+    [
+     "We are no longer isolated observers; we are participants in their cultural web."
+    ],
+    [
+     "And the deeper researchers dig, the stranger the acoustic data becomes."
+    ],
+    [
+     "Because their vocalizations contain patterns we are only beginning to decode."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "THE CODE",
+   "name": "Decoding the Clicks",
+   "payoff_hook": "ACOUSTIC MAPS",
+   "short_hook": "Decoding the secret language of killer whales",
+   "fact": "Orca dialects vary by pod and region",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Killer whale acoustic dialects vary across every single pod on the planet."
+    ],
+    [
+     "Advanced hydrophones record pulsing whistle sequences that function like spoken words."
+    ],
+    [
+     "X-ray cutaways of their melon organ show how they focus sound like a laser beam."
+    ],
+    [
+     "When they offer food to humans, their acoustic signature shifts to a low frequency hum."
+    ],
+    [
+     "Computer algorithms are currently translating these underwater phrases in real time."
+    ],
+    [
+     "Animated spectrograms light up with complex geometric shapes matching their clicks."
+    ],
+    [
+     "Some researchers believe the gift drop is an acoustic greeting or peace offering."
+    ],
+    [
+     "Others argue it is a test to see if we can hunt alongside their pod."
+    ],
+    [
+     "Either way, the message is intentional, structured, and passed down across generations."
+    ],
+    [
+     "We are listening to an alien intelligence living right beneath the ocean waves."
+    ],
+    [
+     "Every interaction leaves behind more questions than definitive scientific answers."
+    ],
+    [
+     "The more we study their gift giving, the more human their culture appears."
+    ],
+    [
+     "Yet time is running out to understand them before ocean conditions shift forever."
+    ],
+    [
+     "And the final secret they are hiding is waiting in the deep abyss."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "THE FUTURE",
+   "name": "Future Coexistence",
+   "payoff_hook": "FINAL VERDICT",
+   "short_hook": "The ultimate truth about orca gifts",
+   "fact": "Orca populations span every major ocean",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Wild killer whale encounters are increasing as coastal tourism and boat traffic expand."
+    ],
+    [
+     "Animated global maps show hotspots where human and orca territories overlap daily."
+    ],
+    [
+     "X-ray models predict how rising ocean temperatures will force pods closer to shores."
+    ],
+    [
+     "We must learn to share the water without disrupting their ancient cultural traditions."
+    ],
+    [
+     "Thirty-four documented gift cases are just the beginning of a changing relationship."
+    ],
+    [
+     "They are watching us, testing us, and occasionally trying to feed us dinner."
+    ],
+    [
+     "Whether out of empathy, play, or hunting school, their intent is undeniable."
+    ],
+    [
+     "The ocean's most brilliant apex predator has decided we are worth noticing."
+    ],
+    [
+     "And as our boats sail deeper into their territory, the conversation continues."
+    ],
+    [
+     "Every splash, every click, and every dropped fish tells a story of connection."
+    ],
+    [
+     "We thought we were the masters of the sea watching from above."
+    ],
+    [
+     "Turns out, the ocean's smartest residents are trying to teach us how to survive."
+    ],
+    [
+     "And what lies beneath the waves goes far deeper than living creatures."
+    ],
+    [
+     "Because down in the eternal darkness, something else is waiting for us."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "Wild orcas are trying to feed us, but what happens when life in the ocean finally ends?"
+    ],
+    [
+     "Next, we crack open What Actually Happens to a Body at the Bottom of the Ocean? — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
