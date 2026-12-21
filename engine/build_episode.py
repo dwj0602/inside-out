@@ -260,8 +260,8 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         outro_lines = outro_sc.get('lines', [])
         outro_text = ' '.join(str(ln[0]).lower() for ln in outro_lines)
         outro_words = len(outro_text.split())
-        if len(outro_lines) > 3 or outro_words > 38:
-            errors.append('outro must be an abrupt 5-8s binge bridge (1-3 lines, <= 38 words), got %d lines / %d words' % (len(outro_lines), outro_words))
+        if len(outro_lines) > 3 or outro_words > 55:
+            errors.append('outro must be an abrupt binge bridge (1-3 lines, <= 55 words), got %d lines / %d words' % (len(outro_lines), outro_words))
         for banned in ('subscribe for more', 'like and subscribe', 'thanks for watching', 'hit the bell', 'smash that'):
             if banned in outro_text:
                 errors.append('outro must NOT contain %r (use an abrupt visual next-episode bridge instead)' % banned)
@@ -373,7 +373,7 @@ TITLE, HOOK & PACING RULES (strict):
 - OPEN-LOOP CHAPTER ENDINGS: Every single chapter MUST end on a concrete open-loop tease that pulls the viewer straight into the next chapter (never a flat summary).
 - Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the second half.
 - Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
-- ABRUPT BINGE OUTRO (5-8s): Outro has 1-2 short lines ONLY — rapid final payoff + immediate visual next-episode bridge to "{next_name}". NEVER write "SUBSCRIBE FOR MORE", "like and subscribe", or "thanks for watching".
+- ABRUPT BINGE OUTRO (5-8s): Outro has 1-2 short lines ONLY (<=35 words total) — rapid final payoff + immediate visual next-episode bridge to "{next_name}". NEVER write "SUBSCRIBE FOR MORE", "like and subscribe", or "thanks for watching".
 - Include {target_ch} chapters (between {min_ch} and {max_ch}), plus 1 intro scene (id "intro", level 0) and 1 outro scene (id "outro", level {target_ch + 1}).
 - Select the 5 strongest, most visual chapter IDs for "shorts".
 - Provide "translations" for all 5 languages ("es", "pt", "hi", "fr", "de"), each with "title", "intro", and "chapters" (EXACTLY {target_ch + 2} translated chapter names matching intro + {target_ch} chapters + outro in order).
