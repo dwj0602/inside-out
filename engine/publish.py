@@ -93,7 +93,7 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: spread evenly over the two days until this channel's next video, 8 AM-9 PM New York (engine/schedule.py)
+# Shorts: approved fixed slots over the two days until this channel's next video, New York time (engine/schedule.py)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
