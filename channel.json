@@ -28,5 +28,29 @@
   ],
   "voice": "Puck",
   "style": "energetic, curious, vivid science storyteller with crisp emphasis and natural pacing"
+ },
+ "instagram": {
+  "seo_name": "Inside Out | Science & Animal Mysteries",
+  "bio": "How the weirdest things in nature & science actually work\n2D animated biology, engineering & animal mysteries\nFull deep-dives on YouTube",
+  "hashtags": [
+   "#animalfacts",
+   "#howitworks",
+   "#scienceanimation",
+   "#naturemysteries",
+   "#biologyexplained"
+  ],
+  "account_type": "Creator",
+  "share_cta": "Send this to someone who loves wild science and animal facts.",
+  "discussion": "Which science or animal mystery should we animate next?",
+  "max_hashtags": 5,
+  "hook_max_chars": 125,
+  "settings": {
+   "upload_highest_quality": true,
+   "allow_remix_and_story_share": true,
+   "google_search_indexing": true,
+   "ai_label_for_tts": true
+  },
+  "monetization_angle": "Shoppable Reels (science books, STEM kits, microscopes) + EdTech sponsorships + YouTube long-form funnel",
+  "body": "A 2D animated science explainer that opens it up and shows how it actually works, piece by piece. Animated science, engineering and animal mysteries."
  }
 }
