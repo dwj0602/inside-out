@@ -254,8 +254,8 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     if scenes:
         intro_sc = scenes[0]
         intro_words = sum(len(str(ln[0]).split()) for ln in intro_sc.get('lines', []))
-        if len(intro_sc.get('lines', [])) > 3 or intro_words > 40:
-            errors.append('intro cold open must be 2-3 lines and <= 40 spoken words (<=10s), got %d lines / %d words' % (len(intro_sc.get('lines', [])), intro_words))
+        if len(intro_sc.get('lines', [])) > 3 or intro_words > 28:
+            errors.append('intro cold open must be 2-3 lines and <= 28 spoken words (<=10s), got %d lines / %d words' % (len(intro_sc.get('lines', [])), intro_words))
         outro_sc = scenes[-1]
         outro_lines = outro_sc.get('lines', [])
         outro_text = ' '.join(str(ln[0]).lower() for ln in outro_lines)
@@ -368,7 +368,7 @@ Next episode to tease in outro: "{next_name}"
 {engagement_rules_text()}
 TITLE, HOOK & PACING RULES (strict):
 - TITLE: NO trailing "?" on meta.title or title_tests! Use concrete stakes/numbers ("Inside X", "How X Actually...", 40-70 chars).
-- COLD OPEN (<=8-10s): Intro scene has 2-3 punchy lines (<=35 words total) opening IMMEDIATELY on a bizarre verified fact or action — NO slow intro, story/mystery starts by 0:10.
+- COLD OPEN (<=8-10s): Intro scene has 2 punchy lines (<=25 words total) opening IMMEDIATELY on a bizarre verified fact or action — NO slow intro, story/mystery starts by 0:10.
 - RUNTIME & PACING: Structure each chapter with 12-15 tight spoken lines (~60-80s per chapter, ZERO textbook filler or Wikipedia throat-clearing) so total video runtime lands in 9:00-13:30 (~1,450-1,950 words total, strictly >=1,250 words for >480s mid-rolls and <{MAX_DURATION_SEC}s).
 - OPEN-LOOP CHAPTER ENDINGS: Every single chapter MUST end on a concrete open-loop tease that pulls the viewer straight into the next chapter (never a flat summary).
 - Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the second half.

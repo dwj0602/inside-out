@@ -15,7 +15,7 @@ from common import CHANNEL, episode, timeline
 
 MIN_DURATION_SEC = int(os.environ.get('MIN_DURATION_SEC') or CHANNEL.get('min_duration_sec') or 480)
 MAX_DURATION_SEC = int(os.environ.get('MAX_DURATION_SEC') or CHANNEL.get('max_duration_sec') or 890)
-MAX_INTRO_SEC = 10.5
+MAX_INTRO_SEC = 15.0
 MAX_DARK_PIXEL_RATIO = 0.75
 MIN_FRAME_DIFF = 1.5
 
