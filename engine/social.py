@@ -170,13 +170,26 @@ def reel_metadata():
     }
 
 
-def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
-    e = {'episode': episode, 'k': k, 'file': file, 'post_at': sh['publish_at'],
+LINKTREE = 'https://linktr.ee/insideouthowitworks'
+
+
+def _with_linktree(cap):
+    cap = str(cap or '')
+    return cap if LINKTREE in cap else (cap.rstrip() + '\n\nMore Inside Out: ' + LINKTREE).strip()
+
+
+def entry(episode, k, file, sh, handle, hashtags, episode_title='', raw=''):
+    cover = file.replace('.mp4', '_cover.jpg')
+    e = {'episode': episode, 'k': k, 'file': file,
+         'mp4_url': (raw.rstrip('/') + '/' + file) if raw else file,
+         'post_at': sh['publish_at'],
          'title': sh['title'].replace(' #shorts', ''),
          'caption_instagram': instagram_caption(sh['title'], episode_title),
-         'caption_facebook': _caption(sh['title'], handle, hashtags, 'facebook'),
-         'caption_tiktok': _caption(sh['title'], handle, hashtags, 'tiktok'),
-         'cover': file.replace('.mp4', '_cover.jpg'),
+         'caption_facebook': _with_linktree(_caption(sh['title'], handle, hashtags, 'facebook')),
+         'caption_tiktok': _with_linktree(_caption(sh['title'], handle, hashtags, 'tiktok')),
+         'cover': cover,
+         'cover_url': (raw.rstrip('/') + '/' + cover) if raw else cover,
+         'linktree': LINKTREE,
          'key': 'ep%d-short%d' % (episode, k)}
     e.update(reel_metadata())
     return e
@@ -185,6 +198,10 @@ def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
 def _upgrade_carried(e):
     """Carried-over entries queued before this change still get the 2026 Instagram caption and AI flags."""
     e = dict(e)
+    e['linktree'] = LINKTREE
+    for k in ('caption_facebook', 'caption_tiktok'):
+        if e.get(k):
+            e[k] = _with_linktree(e[k])
     if e.get('title'):
         e['caption_instagram'] = instagram_caption(e['title'])
     for k, v in reel_metadata().items():
@@ -194,7 +211,7 @@ def _upgrade_carried(e):
 
 def build(info, shorts, raw, handle, hashtags, tmpdir):
     ep_title = info.get('title', '')
-    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title) for k, sh in enumerate(shorts, 1)]
+    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title, raw=raw) for k, sh in enumerate(shorts, 1)]
     try:
         prev = json.loads(urllib.request.urlopen(raw + '/social.json?nocache=%d' % time.time(), timeout=30).read())
     except Exception:  # noqa: BLE001  (first run, or no queue yet)
@@ -216,6 +233,8 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
             urllib.request.urlretrieve(raw + '/' + e['cover'], os.path.join(tmpdir, cover))
         except Exception:  # noqa: BLE001  (older queues have no cover; Make falls back to thumbnail.jpg)
             cover = ''
-        out.append(_upgrade_carried(dict(e, file=name, cover=cover)))
+        carried = dict(e, file=name, cover=cover, mp4_url=raw.rstrip('/') + '/' + name,
+                       cover_url=(raw.rstrip('/') + '/' + cover) if cover else '')
+        out.append(_upgrade_carried(carried))
     out.sort(key=lambda e: e['post_at'])
     return out

@@ -348,6 +348,9 @@ def translate_chapters(script, meta):
         print('Translation attempt %d returned the wrong number of chapters; retrying.' % attempt, flush=True)
     return out
 
+SCRIPT_ATTEMPTS = 6  # flash-lite often undershoots the 1,250-word floor or returns cut JSON; 3 tries lost whole builds
+
+
 def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     """Ask Gemini for script.json, meta.json, and translations.json; validate & retry up to 3 times."""
     min_ch = int(CHANNEL.get('min_chapters', 6))
@@ -413,9 +416,9 @@ Return JSON with top-level keys "script", "meta", "translations":
 }}"""
 
     feedback = []
-    for attempt in range(1, 4):
+    for attempt in range(1, SCRIPT_ATTEMPTS + 1):
         prompt = base_prompt + ('\n\nFIX THESE ERRORS FROM PREVIOUS ATTEMPT:\n- ' + '\n- '.join(feedback) if feedback else '')
-        print('Generating script.json, meta.json, translations.json with Gemini (attempt %d/3)...' % attempt, flush=True)
+        print('Generating script.json, meta.json, translations.json with Gemini (attempt %d/%d)...' % (attempt, SCRIPT_ATTEMPTS), flush=True)
         try:
             out = gemini_client.generate_json(prompt, system=system, temperature=0.7, max_output_tokens=32768, timeout=240)
         except gemini_client.GeminiError as e:
@@ -439,8 +442,10 @@ Return JSON with top-level keys "script", "meta", "translations":
             print('Script, meta & 5-language translations validated: "%s"' % meta['title'], flush=True)
             return script, meta, translations
         print('Validation errors on attempt %d: %s' % (attempt, errs), flush=True)
-        feedback = errs
-    raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
+        feedback = list(errs)
+        if any('total spoken words' in e and 'too short' in e for e in errs):
+            feedback.append('Your last script was too short: add 3-5 more substantive spoken lines (8-16 words each) to EVERY chapter, keeping 7-8 chapters, so the total is at least 1,450 spoken words.')
+    raise SystemExit('Failed to generate valid script/meta/translations after %d attempts: %s' % (SCRIPT_ATTEMPTS, feedback))
 
 
 BRIGHT_SCIENCEKIT_REFERENCE = '''# FILE: scenes.py

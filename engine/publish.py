@@ -87,6 +87,7 @@ if M.get('sources'):
     desc += '\n\nSOURCES\n' + '\n'.join(M['sources'])
 if M.get('hashtags'):
     desc += '\n\n' + ' '.join(M['hashtags'])
+desc += '\n\nMore Inside Out: https://linktr.ee/insideouthowitworks'
 desc += '\n\nNarrated with a computer-generated voice.'
 desc = desc.replace('<', '').replace('>', '')
 if len(desc) > 4900:
@@ -101,6 +102,8 @@ if os.path.exists(sj):
     for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW)):
         sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
+        if 'linktr.ee/insideouthowitworks' not in sh['description']:
+            sh['description'] = sh['description'].rstrip() + ' More Inside Out: https://linktr.ee/insideouthowitworks'
         sh['description'] = sh['description'].replace('<', '').replace('>', '')
         sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
         shorts.append(sh)

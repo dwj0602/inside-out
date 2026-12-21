@@ -147,6 +147,114 @@ def _vertical_crop_rect(src_w, src_h, t, bp=0.0):
     return (x0, y0, x0 + crop_w, y0 + crop_h)
 
 
+# The 9:16 crop only ever shows the middle of the 16:9 scene: with zoom 1.04-1.08 and a pan of up to 38 px the
+# source strip that is ALWAYS visible is about x 722..1198 (1920x1080). Scene widgets placed for the wide frame
+# (depth_meter at x=1680, scale_bar at x=1180 w=560, callouts at 0.25 W / 0.72-0.75 W) were sliced by the crop
+# edge, and visual QA rejected Shorts for "text on the right side is partially cut off by the frame edge".
+# While a cropped Short is rendered, those helpers are wrapped so the widget is moved (and a scale bar narrowed)
+# into that strip. The long-form render is untouched.
+CROP_SAFE_L = 724.0
+CROP_SAFE_R = 1196.0
+_CROP_WIDGETS = ('depth_meter', 'pressure_gauge', 'scale_bar', 'callout')
+
+
+def _shift_into_crop(x0, x1):
+    """Horizontal shift that moves span [x0, x1] inside the always-visible crop strip (0 if already inside)."""
+    span = CROP_SAFE_R - CROP_SAFE_L
+    if x1 - x0 >= span or x0 < CROP_SAFE_L:
+        return CROP_SAFE_L - x0
+    if x1 > CROP_SAFE_R:
+        return CROP_SAFE_R - x1
+    return 0.0
+
+
+def _install_crop_safe_widgets(scenes):
+    """Wrap the scene's gauge/callout helpers; returns a restore() callable."""
+    import functools
+    import inspect
+    saved = {}
+
+    def wrap_depth(fn):
+        sig = inspect.signature(fn)
+        @functools.wraps(fn)
+        def f(*a, **k):
+            try:
+                b = sig.bind(*a, **k); b.apply_defaults()
+                x = float(b.arguments['x'])
+                b.arguments['x'] = x + _shift_into_crop(x - 12, x + 34 + 150)
+            except Exception:
+                return fn(*a, **k)
+            return fn(*b.args, **b.kwargs)
+        return f
+
+    def wrap_pressure(fn):
+        sig = inspect.signature(fn)
+        @functools.wraps(fn)
+        def f(*a, **k):
+            try:
+                b = sig.bind(*a, **k); b.apply_defaults()
+                x = float(b.arguments['x']); r = float(b.arguments['r'])
+                b.arguments['x'] = x + _shift_into_crop(x - r - 14, x + r + 14)
+            except Exception:
+                return fn(*a, **k)
+            return fn(*b.args, **b.kwargs)
+        return f
+
+    def wrap_scale(fn):
+        sig = inspect.signature(fn)
+        @functools.wraps(fn)
+        def f(*a, **k):
+            try:
+                b = sig.bind(*a, **k); b.apply_defaults()
+                x = float(b.arguments['x']); w = float(b.arguments['w'])
+                w = min(w, CROP_SAFE_R - CROP_SAFE_L - 8)
+                b.arguments['w'] = w
+                b.arguments['x'] = x + _shift_into_crop(x, x + w)
+            except Exception:
+                return fn(*a, **k)
+            return fn(*b.args, **b.kwargs)
+        return f
+
+    def wrap_callout(fn):
+        sig = inspect.signature(fn)
+        if 'lx' not in sig.parameters or 'title' not in sig.parameters:
+            return fn  # older callout signature: leave as is
+        import engine as _E
+        @functools.wraps(fn)
+        def f(*a, **k):
+            try:
+                b = sig.bind(*a, **k); b.apply_defaults()
+                lx = float(b.arguments['lx'])
+                title = str(b.arguments.get('title') or '').upper()
+                value = b.arguments.get('value', '')
+                t_w = max(_E.tw(title, 24, 'black'), _E.tw(str(value), 36, 'anton') if value else 0) + 44
+                bw = max(160, min(420, t_w))
+            except Exception:
+                return fn(*a, **k)
+            half = bw / 2 + 6  # pop-in stays <= 1.0 scale
+            b.arguments['lx'] = lx + _shift_into_crop(lx - half, lx + half)
+            return fn(*b.args, **b.kwargs)
+        return f
+
+    wrappers = {'depth_meter': wrap_depth, 'pressure_gauge': wrap_pressure,
+                'scale_bar': wrap_scale, 'callout': wrap_callout}
+    for name in _CROP_WIDGETS:
+        fn = getattr(scenes, name, None)
+        if fn is None:
+            continue
+        try:
+            wrapped = wrappers[name](fn)
+            saved[name] = fn
+            setattr(scenes, name, wrapped)
+        except Exception:
+            pass
+
+    def restore():
+        for name, fn in saved.items():
+            setattr(scenes, name, fn)
+    return restore
+
+
 def _draw_hook_header(c, E, kicker, hook_text, t, accent):
     """Bold 4-7 word muted hook header inside Google's vertical safe box (x 48..888, y >= 288)."""
     pop = E.lerp(0.94, 1.0, E.eout(E.clamp(t / 0.18)))
@@ -268,7 +376,13 @@ def main(argv=None):
 
         short_builders = getattr(scenes, 'SHORT_BUILDERS', {})
         native_fn = short_builders.get(sid)(C) if sid in short_builders else None
-        scene_fn = None if native_fn else scenes.BUILDERS[sid](C)
+        # Cropped Shorts: keep gauges / scale bars / callouts inside the visible centre strip (see above).
+        restore_widgets = _install_crop_safe_widgets(scenes) if native_fn is None else (lambda: None)
+        try:
+            scene_fn = None if native_fn else scenes.BUILDERS[sid](C)
+        except BaseException:
+            restore_widgets()
+            raise
 
         src_surf = skia.Surface(E.W, E.H) if scene_fn else None
         src_c = src_surf.getCanvas() if src_surf else None
@@ -330,6 +444,7 @@ def main(argv=None):
 
             proc.stdin.write(out_arr.tobytes())
 
+        restore_widgets()   # frames are drawn; put the scene's original helpers back
         proc.stdin.close()
         rc = proc.wait()
         if rc != 0:
