@@ -221,8 +221,9 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         sc['id'] = sid
         seen_ids.add(sid)
         lines = sc.get('lines')
-        if not isinstance(lines, list) or len(lines) < 3:
-            errors.append('scene %s must have at least 3 lines' % sid)
+        min_lines = 1 if sid == 'outro' else (2 if sid == 'intro' else 3)
+        if not isinstance(lines, list) or len(lines) < min_lines:
+            errors.append('scene %s must have at least %d lines' % (sid, min_lines))
             continue
         norm_lines = []
         for ln in lines:
@@ -249,22 +250,26 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         thumb_words = ' '.join(str(topic_obj['topic']).upper().split()[:3])
         script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': thumb_words}
 
-    # Intro cold open <= 10s (max 3 lines, <= 32 spoken words)
+    # Intro cold open <= 10s (2-3 punchy lines, <= 40 spoken words)
     if scenes:
         intro_sc = scenes[0]
         intro_words = sum(len(str(ln[0]).split()) for ln in intro_sc.get('lines', []))
-        if len(intro_sc.get('lines', [])) > 3 or intro_words > 32:
-            errors.append('intro cold open must be <= 3 lines and <= 32 spoken words (<=10s), got %d lines / %d words' % (len(intro_sc.get('lines', [])), intro_words))
+        if len(intro_sc.get('lines', [])) > 3 or intro_words > 40:
+            errors.append('intro cold open must be 2-3 lines and <= 40 spoken words (<=10s), got %d lines / %d words' % (len(intro_sc.get('lines', [])), intro_words))
         outro_sc = scenes[-1]
-        outro_text = ' '.join(str(ln[0]).lower() for ln in outro_sc.get('lines', []))
-        if len(outro_sc.get('lines', [])) > 2:
-            errors.append('outro must be an abrupt 5-8s binge bridge (<= 2 lines), got %d lines' % len(outro_sc.get('lines', [])))
+        outro_lines = outro_sc.get('lines', [])
+        outro_text = ' '.join(str(ln[0]).lower() for ln in outro_lines)
+        outro_words = len(outro_text.split())
+        if len(outro_lines) > 3 or outro_words > 38:
+            errors.append('outro must be an abrupt 5-8s binge bridge (1-3 lines, <= 38 words), got %d lines / %d words' % (len(outro_lines), outro_words))
         for banned in ('subscribe for more', 'like and subscribe', 'thanks for watching', 'hit the bell', 'smash that'):
             if banned in outro_text:
                 errors.append('outro must NOT contain %r (use an abrupt visual next-episode bridge instead)' % banned)
         total_words = sum(len(str(ln[0]).split()) for sc in scenes for ln in sc.get('lines', []))
-        if total_words < 1100:
-            errors.append('total spoken words %d is too short for 9:00-13:30 mid-roll runtime (need >= 1100 words, target 1350-1950)' % total_words)
+        if total_words < 1250:
+            errors.append('total spoken words %d is too short for 9:00-13:30 mid-roll runtime (need >= 1250 words, target 1450-1950)' % total_words)
+        elif total_words > 2200:
+            errors.append('total spoken words %d is too long for <14:50 unverified cap (max 2200 words)' % total_words)
 
     title = str(meta.get('title', '')).strip()
     from validate import validate_title as _validate_title
@@ -363,8 +368,8 @@ Next episode to tease in outro: "{next_name}"
 {engagement_rules_text()}
 TITLE, HOOK & PACING RULES (strict):
 - TITLE: NO trailing "?" on meta.title or title_tests! Use concrete stakes/numbers ("Inside X", "How X Actually...", 40-70 chars).
-- COLD OPEN (<=8-10s): Intro scene has EXACTLY 2 punchy lines (<=25 words total) opening IMMEDIATELY on a bizarre verified fact or action — NO slow intro, story/mystery starts by 0:10.
-- RUNTIME & PACING: Structure each chapter with 10-12 tight spoken lines (~55-75s per chapter, ZERO textbook filler or Wikipedia throat-clearing) so total video runtime lands in 9:00-13:30 (~1,350-1,950 words total, strictly >480s and <{MAX_DURATION_SEC}s).
+- COLD OPEN (<=8-10s): Intro scene has 2-3 punchy lines (<=35 words total) opening IMMEDIATELY on a bizarre verified fact or action — NO slow intro, story/mystery starts by 0:10.
+- RUNTIME & PACING: Structure each chapter with 12-15 tight spoken lines (~60-80s per chapter, ZERO textbook filler or Wikipedia throat-clearing) so total video runtime lands in 9:00-13:30 (~1,450-1,950 words total, strictly >=1,250 words for >480s mid-rolls and <{MAX_DURATION_SEC}s).
 - OPEN-LOOP CHAPTER ENDINGS: Every single chapter MUST end on a concrete open-loop tease that pulls the viewer straight into the next chapter (never a flat summary).
 - Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the second half.
 - Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
