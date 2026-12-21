@@ -1007,7 +1007,13 @@ def main():
             out_p = os.path.join(build_dir, 'check', os.path.basename(sp).replace('.mp4', '.jpg'))
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '4', '-i', sp, '-frames:v', '1', '-vf', 'scale=540:-2', out_p], check=True)
             short_previews.append(out_p)
-    short_sheet = make_contact_sheet(short_previews, os.path.join(build_dir, 'check', 'qa_shorts_sheet.jpg'), cols=3, thumb_w=360)
+    # 5 Shorts in 3 columns leaves one empty, near-black cell on the last row, and Gemini Vision rejected a
+    # finished episode for it ("short6.jpg is completely black"). Use a column count that fills every row.
+    n_prev = len([p for p in short_previews if os.path.exists(p)])
+    sheet_cols = 3
+    if n_prev and n_prev % 3:
+        sheet_cols = n_prev if n_prev <= 5 else (2 if n_prev % 2 == 0 else 1)
+    short_sheet = make_contact_sheet(short_previews, os.path.join(build_dir, 'check', 'qa_shorts_sheet.jpg'), cols=sheet_cols, thumb_w=360)
     qa_results.append(run_vision_qa(
         'every_short_preview',
         f'Inspect every vertical YouTube Short preview for "{meta["title"]}". '
