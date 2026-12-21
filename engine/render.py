@@ -62,15 +62,15 @@ if missing:
 
 
 def _payoff_strength(global_t):
-    """Returns (strength 0..1, near_mark bool) for YouTube's 25%/50%/75% auto-thumbnail windows."""
+    """Returns (strength 0..1, near_mark bool) for YouTube's 25%/50%/75% auto-thumbnail windows (+/-1.0s hold)."""
     if not PAYOFF_MARKS:
         return 0.0, False
     dist = min(abs(global_t - m) for m in PAYOFF_MARKS)
-    near = dist <= 2.4
-    if dist <= 0.9:
+    near = dist <= 1.35
+    if dist <= 0.65:
         return 1.0, True
-    if dist <= 1.6:
-        return 1.0 - ss(0.9, 1.6, dist), True
+    if dist <= 1.0:
+        return 1.0 - ss(0.65, 1.0, dist), True
     return 0.0, near
 
 

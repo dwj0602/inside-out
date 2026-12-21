@@ -52,5 +52,6 @@
   },
   "monetization_angle": "Shoppable Reels (science books, STEM kits, microscopes) + EdTech sponsorships + YouTube long-form funnel",
   "body": "A 2D animated science explainer that opens it up and shows how it actually works, piece by piece. Animated science, engineering and animal mysteries."
- }
+ },
+ "min_duration_sec": 480
 }

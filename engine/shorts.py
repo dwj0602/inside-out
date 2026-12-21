@@ -1,13 +1,12 @@
 """Native 9:16 (1080x1920) Vertical Shorts Renderer -> build/short1.mp4 .. shortN.mp4
 
-2026 Overhaul (modeled on Biscuit Says):
-- Renders native full-bleed 9:16 vertical Skia frames directly from each chapter's 2D illustrated
-  scene builder (or optional SHORT_BUILDERS[sid]), eliminating letterboxed 16:9 crops and static red CTAs.
-- Target 18-35s standalone curiosity mystery per Short, cutting cleanly on sentence boundaries.
-- 0.00s visual hook (no slow 2.3s dark title card blocking the opening frame).
-- Bold 4-7 word muted hook header at top (clear of Shorts UI).
-- Big word-by-word highlight captions (active spoken word pops in gold with scale bounce).
-- Clean loop ending (fast 0.14s fade/loop, zero dead air).
+2026 View-Multiplier Upgrade:
+- Full-bleed vertical 9:16 subject crop (or native SHORT_BUILDERS[sid]) filling the entire phone screen
+  cleanly — eliminates small boxed 16:9 strips over blurred filler.
+- Natural phrase-grouped kinetic captions strictly inside Google's vertical safe box
+  (x: 48..888, y: 288..1248 on 1080x1920).
+- Zero progress bar clutter; channel handle kept strictly clear of bottom Shorts UI (y <= 1500).
+- Target 25-40s standalone curiosity mystery with a loopable visual/audio beat back to Frame 0.
 - Preserves 100% of the output contract: build/short1.mp4..shortN.mp4, build/shorts.json, build/check/shortK.jpg.
 
 Usage: python engine/shorts.py EP [--count N]
@@ -23,58 +22,28 @@ import numpy as np
 
 from common import CHANNEL, episode, run, short_title, timeline
 
-ap = argparse.ArgumentParser()
-ap.add_argument('ep')
-ap.add_argument('--count', type=int, default=0, help='Override number of Shorts to render')
-A = ap.parse_args()
-
-EP, BUILD, S = episode(A.ep)
-T = timeline(BUILD)
-
-import skia  # noqa: E402
-import engine as E  # noqa: E402
-import scenekit  # noqa: E402
-import beatsync  # noqa: E402
-
-scenekit.BEATS[:] = beatsync.load(BUILD)
-E.YEL = CHANNEL.get('accent', E.YEL)
-E.HIGHLIGHT.update(S.get('highlight', []))
-
-import scenes  # noqa: E402
-
-audio_src = os.path.join(BUILD, 'mix.m4a')
-if not os.path.exists(audio_src):
-    audio_src = os.path.join(BUILD, 'final.mp4')
-if not os.path.exists(audio_src):
-    audio_src = os.path.join(BUILD, 'mix.wav')
-if not os.path.exists(audio_src):
-    sys.exit('Missing build/mix.m4a or build/final.mp4. Run mix.py / assemble.py first.')
-
 VW, VH = 1080, 1920
 FPS = 30
-SHORT_MIN_S = 18.0
-SHORT_MAX_S = 35.0
+SHORT_MIN_S = 25.0
+SHORT_MAX_S = 40.0
 
-by_id = {s['id']: s for s in T['scenes']}
-chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-N = A.count if A.count > 0 else int(S.get('shorts_count') or 5)
-long_enough = [s for s in chap if s['end'] - s['start'] >= SHORT_MIN_S]
-if not long_enough:
-    long_enough = chap
-n = len(long_enough)
-order = [n - 1, n * 2 // 3 - 1, n // 3 - 1, n * 5 // 6 - 1, n // 2 - 1] + list(range(n))
-pick = []
-for i in order:
-    if 0 <= i < n and long_enough[i]['id'] not in pick:
-        pick.append(long_enough[i]['id'])
-pick = [sid for sid in (S.get('shorts') or pick) if sid in by_id]
-topic = S.get('topic', '')
-os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
-SAMP = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
+# Google/YouTube Shorts & Instagram Reels vertical mobile safe box (1080x1920)
+SAFE_X_MIN = 48
+SAFE_X_MAX = 888
+SAFE_Y_MIN = 288
+SAFE_Y_MAX = 1248
+SAFE_W = SAFE_X_MAX - SAFE_X_MIN  # 840px
+SAFE_CX = (SAFE_X_MIN + SAFE_X_MAX) / 2.0  # 468.0
+HOOK_Y = 390
+CAPTION_Y = 1140
+HANDLE_Y = 1236  # strictly inside SAFE_Y_MAX (1248) and well above bottom UI zone (1500+)
+LOOP_BLEND_S = 0.22
+
+_CLAUSE_BREAKS = {'and', 'but', 'so', 'because', 'when', 'while', 'which', 'that', 'yet', 'then'}
 
 
-def _hook_header_text(sc):
-    """Build a crisp 4-7 word muted hook header for the top of the 9:16 Short."""
+def _hook_header_text(sc, S=None, topic=''):
+    """Build a crisp 4-7 word muted hook header for the top of the 9:16 safe box."""
     custom = sc.get('short_hook') or sc.get('short_card')
     if custom:
         words = str(custom).strip().split()
@@ -82,32 +51,62 @@ def _hook_header_text(sc):
     name = (sc.get('name') or '').strip()
     if len(name.split()) >= 4:
         return ' '.join(name.split()[:7])
-    base = (S.get('short_kicker') or S.get('title') or topic).strip()
+    base = ((S or {}).get('short_kicker') or (S or {}).get('title') or topic).strip()
     words = base.split()
     return ' '.join(words[:7])
 
 
 def _choose_window(sc):
-    """Pick a tight 18-35s standalone curiosity arc from sc['lines'] ending on a clean sentence."""
+    """Pick a tight 25-40s standalone curiosity arc from sc['lines'] ending on a clean sentence."""
     start = float(sc['start'])
-    full_end = float(sc['end']) - 0.15
+    full_end = float(sc['end']) - 0.12
     if full_end - start <= SHORT_MAX_S:
         return start, max(start + 6.0, full_end)
     lines = sc.get('lines') or []
     best_end = start + SHORT_MAX_S
     candidates = []
     for ln in lines:
-        e = float(ln['start']) + float(ln['dur']) + 0.35
+        e = float(ln['start']) + float(ln['dur']) + 0.30
         d = e - start
         if SHORT_MIN_S <= d <= SHORT_MAX_S:
             candidates.append(e)
     if candidates:
         best_end = candidates[-1]
+    else:
+        # Pick the closest clean sentence boundary <= SHORT_MAX_S
+        under = [float(ln['start']) + float(ln['dur']) + 0.30 for ln in lines
+                 if (float(ln['start']) + float(ln['dur']) + 0.30 - start) <= SHORT_MAX_S]
+        if under:
+            best_end = under[-1]
     return start, min(full_end, best_end)
 
 
+def _group_natural_phrases(timed_words):
+    """Group timed words [(word, ws, we), ...] into natural readable phrases (3-6 words, never 1-word orphans)."""
+    groups = []
+    cur = []
+    n = len(timed_words)
+    for idx, item in enumerate(timed_words):
+        w = item[0]
+        cur.append(item)
+        txt = ' '.join(x[0] for x in cur)
+        nxt_w = timed_words[idx + 1][0].lower().strip('.,!?;:') if idx + 1 < n else ''
+        ends_punct = w.endswith(('.', '?', '!', ',', ';', ':', '—'))
+        at_clause = nxt_w in _CLAUSE_BREAKS and len(cur) >= 3
+        if (ends_punct and len(cur) >= 2) or at_clause or len(cur) >= 5 or len(txt) >= 26:
+            groups.append(cur)
+            cur = []
+    if cur:
+        # Avoid awkward 1-word orphan chunk by merging into previous phrase when reasonable
+        if groups and len(cur) == 1 and len(groups[-1]) <= 5 and len(' '.join(x[0] for x in groups[-1] + cur)) <= 32:
+            groups[-1].extend(cur)
+        else:
+            groups.append(cur)
+    return groups
+
+
 def _build_word_spans(sc, win_start, win_end):
-    """Build word-by-word highlight caption chunks [(chunk_start, chunk_end, [(word, w_start, w_end), ...])]."""
+    """Build natural phrase-grouped highlight caption chunks [(chunk_start, chunk_end, [(word, w_start, w_end), ...])]."""
     chunks = []
     for ln in sc.get('lines', []):
         ls = float(ln['start'])
@@ -117,7 +116,6 @@ def _build_word_spans(sc, win_start, win_end):
         words = str(ln.get('cap') or ln.get('text') or '').split()
         if not words:
             continue
-        # Distribute line duration across words proportional to character length (+2 for natural pause)
         weights = [max(2, len(w) + 1) for w in words]
         total_w = float(sum(weights))
         timed = []
@@ -127,215 +125,243 @@ def _build_word_spans(sc, win_start, win_end):
             we = ls + ((acc + wt) / total_w) * ld
             timed.append((w, ws - win_start, we - win_start))
             acc += wt
-        # Group into punchy 3-4 word vertical caption chunks
-        cur = []
-        for item in timed:
-            cur.append(item)
-            txt = ' '.join(x[0] for x in cur)
-            if len(cur) >= 4 or len(txt) >= 20 or (item[0].endswith(('.', '?', '!')) and len(cur) >= 2):
-                chunks.append((cur[0][1], cur[-1][2] + 0.14, cur))
-                cur = []
-        if cur:
-            chunks.append((cur[0][1], cur[-1][2] + 0.16, cur))
-    # Prevent overlaps
+        for grp in _group_natural_phrases(timed):
+            chunks.append((grp[0][1], grp[-1][2] + 0.14, grp))
     for i in range(len(chunks) - 1):
         if chunks[i][1] > chunks[i + 1][0]:
             chunks[i] = (chunks[i][0], chunks[i + 1][0], chunks[i][2])
     return chunks
 
 
-def _draw_hook_header(c, kicker, hook_text, t, accent):
-    """Bold 4-7 word muted hook header at top of 9:16 frame (safe below status bar & clear of Shorts UI)."""
+def _vertical_crop_rect(src_w, src_h, t, bp=0.0):
+    """Compute a full-bleed 9:16 subject crop rect (x0, y0, x1, y1) from a 16:9 frame."""
+    zoom = 1.04 + 0.025 * bp + 0.015 * math.sin(t * 0.85)
+    crop_h = float(src_h) / zoom
+    crop_w = crop_h * (float(VW) / float(VH))
+    max_pan = max(0.0, (src_w - crop_w) * 0.12)
+    pan_x = math.sin(t * 0.45) * min(38.0, max_pan)
+    cx = src_w * 0.5 + pan_x
+    cy = src_h * 0.5
+    x0 = max(0.0, min(src_w - crop_w, cx - crop_w / 2.0))
+    y0 = max(0.0, min(src_h - crop_h, cy - crop_h / 2.0))
+    return (x0, y0, x0 + crop_w, y0 + crop_h)
+
+
+def _draw_hook_header(c, E, kicker, hook_text, t, accent):
+    """Bold 4-7 word muted hook header inside Google's vertical safe box (x 48..888, y >= 288)."""
     pop = E.lerp(0.94, 1.0, E.eout(E.clamp(t / 0.18)))
     c.save()
-    c.translate(VW / 2, 180)
+    c.translate(SAFE_CX, HOOK_Y)
     c.scale(pop, pop)
-    # Subtle top gradient for crisp legibility
-    # Small muted pill kicker
-    kt = str(kicker or 'SCIENCE MYSTERY').upper()[:26]
-    kw = E.tw(kt, 28, 'black') + 40
-    E.rrect(c, -kw / 2, -96, kw / 2, -52, 22, E.P('#060C18', 0.78))
-    E.rrect(c, -kw / 2, -96, kw / 2, -52, 22, E.P(accent, 0.85, stroke=2.5))
-    E.text(c, kt, 0, -64, 28, 'black', accent)
-    # Bold 4-7 word hook (1 or 2 lines max)
+    kt = str(kicker or 'SCIENCE MYSTERY').upper()[:24]
+    kw = min(SAFE_W - 40, E.tw(kt, 26, 'black') + 38)
+    E.rrect(c, -kw / 2, -88, kw / 2, -46, 20, E.P('#060C18', 0.78))
+    E.rrect(c, -kw / 2, -88, kw / 2, -46, 20, E.P(accent, 0.85, stroke=2.5))
+    E.text(c, kt, 0, -58, 26, 'black', accent)
+
     ht = hook_text.upper()
-    lines = E.wrap(ht, 62, VW - 130, 'anton')
+    max_w = SAFE_W - 36
+    lines = E.wrap(ht, 56, max_w, 'anton')
     if len(lines) > 2:
-        lines = E.wrap(ht, 52, VW - 130, 'anton')[:2]
-        sz = 52
+        lines = E.wrap(ht, 46, max_w, 'anton')[:2]
+        sz = 46
     else:
-        sz = 62
+        sz = 56
     for idx, ln in enumerate(lines):
-        E.text(c, ln, 0, 12 + idx * (sz + 10), sz, 'anton', '#FFFFFF', stroke=11, stroke_col='#040812', shadow=0.5)
+        E.text(c, ln, 0, 8 + idx * (sz + 8), sz, 'anton', '#FFFFFF', stroke=10, stroke_col='#040812', shadow=0.5)
     c.restore()
 
 
-def _draw_word_captions(c, chunk_words, t, accent):
-    """Biscuit-Says-style big word-by-word highlight captions at y=1445 (safely above Shorts bottom UI)."""
-    size = 76
-    space = E.tw(' ', size, 'anton') + 10 + 10
-    # Auto-shrink slightly if chunk is wide
+def _draw_word_captions(c, E, chunk_words, t, accent):
+    """Natural phrase-grouped kinetic captions strictly inside Google's safe box (x 48..888, y 288..1248)."""
+    size = 68
+    max_w = SAFE_W - 56
+    space = E.tw(' ', size, 'anton') + 14
     while True:
         widths = [E.tw(w.upper(), size, 'anton') for (w, _, _) in chunk_words]
         total = sum(widths) + space * max(0, len(widths) - 1)
-        if total <= VW - 120 or size <= 48:
+        if total <= max_w or size <= 40:
             break
         size -= 4
-        space = E.tw(' ', size, 'anton')
+        space = E.tw(' ', size, 'anton') + 10
 
-    y = 1455
-    # Soft backing pill for rock-solid mobile legibility
-    pad_x, pad_y = 32, 24
-    E.rrect(c, VW / 2 - total / 2 - pad_x, y - size - pad_y + 10,
-            VW / 2 + total / 2 + pad_x, y + pad_y + 6, 26, E.P('#040812', 0.56))
+    y = CAPTION_Y
+    pad_x, pad_y = 26, 20
+    box_x0 = max(SAFE_X_MIN, SAFE_CX - total / 2 - pad_x)
+    box_x1 = min(SAFE_X_MAX, SAFE_CX + total / 2 + pad_x)
+    E.rrect(c, box_x0, y - size - pad_y + 10, box_x1, min(SAFE_Y_MAX - 24, y + pad_y + 4), 24, E.P('#040812', 0.58))
 
-    x = VW / 2 - total / 2
+    x = SAFE_CX - total / 2
     for (w, ws, we), wd in zip(chunk_words, widths):
         active = ws <= t <= we + 0.06
         is_key = any(ch.isdigit() for ch in w) or w.strip('.,!?:') in E.HIGHLIGHT
         col_w = '#FFD21F' if active else (accent if is_key else '#FFFFFF')
-        sc_w = 1.13 if active else 1.0
+        sc_w = 1.12 if active else 1.0
         c.save()
         c.translate(x + wd / 2, y)
         c.scale(sc_w, sc_w)
-        E.text(c, w.upper(), 0, 0, size, 'anton', col_w, stroke=14 if active else 11, stroke_col='#040812', shadow=0.45)
+        E.text(c, w.upper(), 0, 0, size, 'anton', col_w, stroke=13 if active else 10, stroke_col='#040812', shadow=0.45)
         c.restore()
         x += wd + space
 
 
-def render_short(k, sid):
-    sc = by_id[sid]
-    C = scenekit.Ctx(sc)
-    win_start, win_end = _choose_window(sc)
-    dur = round(win_end - win_start, 2)
-    n_frames = max(1, int(round(dur * FPS)))
-    word_spans = _build_word_spans(sc, win_start, win_end)
-    hook_txt = _hook_header_text(sc)
-    kicker = sc.get('tag') or 'INSIDE OUT'
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('ep')
+    ap.add_argument('--count', type=int, default=0, help='Override number of Shorts to render')
+    A = ap.parse_args(argv)
 
-    short_builders = getattr(scenes, 'SHORT_BUILDERS', {})
-    native_fn = short_builders.get(sid)(C) if sid in short_builders else None
-    scene_fn = None if native_fn else scenes.BUILDERS[sid](C)
+    EP, BUILD, S = episode(A.ep)
+    T = timeline(BUILD)
 
-    # Reusable offscreen 16:9 canvas (clean, no 16:9 HUD/captions) + native 9:16 output buffer
-    src_surf = skia.Surface(E.W, E.H) if scene_fn else None
-    src_c = src_surf.getCanvas() if src_surf else None
-    bg_small = skia.Surface(90, 160) if scene_fn else None
-    bg_small_c = bg_small.getCanvas() if bg_small else None
-    out_arr = np.zeros((VH, VW, 4), np.uint8)
-    out_surf = skia.Surface(out_arr, colorType=skia.kRGBA_8888_ColorType)
-    c = out_surf.getCanvas()
+    import skia
+    import engine as E
+    import scenekit
+    import beatsync
 
-    tmp_v = os.path.join(BUILD, 'short%d.video.mp4' % k)
-    out_mp4 = os.path.join(BUILD, 'short%d.mp4' % k)
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (VW, VH),
-           '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
-           '-pix_fmt', 'yuv420p', '-r', str(FPS), tmp_v]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    scenekit.BEATS[:] = beatsync.load(BUILD)
+    E.YEL = CHANNEL.get('accent', E.YEL)
+    E.HIGHLIGHT.update(S.get('highlight', []))
 
-    mid_frame_idx = min(n_frames - 1, int(round(min(dur * 0.45, 5.0) * FPS)))
-    preview_arr = None
+    import scenes
 
-    for f in range(n_frames):
-        t = f / FPS
-        scene_t = (win_start - sc['start']) + t
-        bp = C.beat_pulse(scene_t)
-        c.clear(skia.ColorBLACK)
+    audio_src = os.path.join(BUILD, 'mix.m4a')
+    if not os.path.exists(audio_src):
+        audio_src = os.path.join(BUILD, 'final.mp4')
+    if not os.path.exists(audio_src):
+        audio_src = os.path.join(BUILD, 'mix.wav')
+    if not os.path.exists(audio_src):
+        sys.exit('Missing build/mix.m4a or build/final.mp4. Run mix.py / assemble.py first.')
 
-        if native_fn:
-            native_fn(c, scene_t)
-        else:
-            src_c.clear(skia.ColorBLACK)
-            scene_fn(src_c, scene_t)
-            snap = src_surf.makeImageSnapshot()
+    by_id = {s['id']: s for s in T['scenes']}
+    chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
+    N = A.count if A.count > 0 else int(S.get('shorts_count') or 5)
+    long_enough = [s for s in chap if s['end'] - s['start'] >= SHORT_MIN_S]
+    if not long_enough:
+        long_enough = chap
+    n = len(long_enough)
+    order = [n - 1, n * 2 // 3 - 1, n // 3 - 1, n * 5 // 6 - 1, n // 2 - 1] + list(range(n))
+    pick = []
+    for i in order:
+        if 0 <= i < n and long_enough[i]['id'] not in pick:
+            pick.append(long_enough[i]['id'])
+    pick = [sid for sid in (S.get('shorts') or pick) if sid in by_id]
+    topic = S.get('topic', '')
+    os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
+    SAMP = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
 
-            # 1) Full-bleed vertical ambient background (fast 90x160 bilinear downscale/upscale bokeh — zero black bars!)
-            bg_src = skia.Rect(360, 0, 1560, 1080)
-            bg_small_c.drawImageRect(snap, bg_src, skia.Rect(0, 0, 90, 160), SAMP)
-            c.drawImageRect(bg_small.makeImageSnapshot(), skia.Rect(0, 0, 90, 160), skia.Rect(0, 0, VW, VH), SAMP)
-            c.drawRect(skia.Rect(0, 0, VW, VH), E.P('#040915', 0.34))
+    def render_short(k, sid):
+        sc = by_id[sid]
+        C = scenekit.Ctx(sc)
+        win_start, win_end = _choose_window(sc)
+        dur = round(win_end - win_start, 2)
+        n_frames = max(1, int(round(dur * FPS)))
+        word_spans = _build_word_spans(sc, win_start, win_end)
+        hook_txt = _hook_header_text(sc, S=S, topic=topic)
+        kicker = sc.get('tag') or 'INSIDE OUT'
 
-            # 2) Crisp native-framed hero 2D illustration in the vertical sweet spot (full subject + callouts unclipped!)
-            zoom = 1.02 + 0.025 * bp + 0.015 * math.sin(t * 0.9)
-            pan_x = math.sin(t * 0.5) * 18.0
-            crop_w = 1760.0 / zoom
-            crop_h = 1060.0 / zoom
-            cx = E.W * 0.5 + pan_x
-            cy = E.H * 0.5
-            hero_src = skia.Rect(
-                max(0, cx - crop_w / 2), max(0, cy - crop_h / 2),
-                min(E.W, cx + crop_w / 2), min(E.H, cy + crop_h / 2),
-            )
-            # Maintain clean natural proportions (1080 x 760) centered in the hero sweet spot
-            hero_dst = skia.Rect(0, 410, VW, 1170)
-            c.drawImageRect(snap, hero_src, hero_dst, SAMP)
+        short_builders = getattr(scenes, 'SHORT_BUILDERS', {})
+        native_fn = short_builders.get(sid)(C) if sid in short_builders else None
+        scene_fn = None if native_fn else scenes.BUILDERS[sid](C)
 
-            # Soft top/bottom feather blends so hero illustration melts seamlessly into the 9:16 canvas
-            c.drawRect(skia.Rect(0, 395, VW, 475), E.P(shader=E.lin(0, 395, 0, 475, [('#040915', 0.72), ('#040915', 0.0)])))
-            c.drawRect(skia.Rect(0, 1095, VW, 1185), E.P(shader=E.lin(0, 1095, 0, 1185, [('#040915', 0.0), ('#040915', 0.78)])))
+        src_surf = skia.Surface(E.W, E.H) if scene_fn else None
+        src_c = src_surf.getCanvas() if src_surf else None
+        out_arr = np.zeros((VH, VW, 4), np.uint8)
+        out_surf = skia.Surface(out_arr, colorType=skia.kRGBA_8888_ColorType)
+        c = out_surf.getCanvas()
 
-        # Top & bottom readability gradients
-        c.drawRect(skia.Rect(0, 0, VW, 300), E.P(shader=E.lin(0, 0, 0, 300, [('#040812', 0.80), ('#040812', 0.0)])))
-        c.drawRect(skia.Rect(0, 1340, VW, VH), E.P(shader=E.lin(0, 1340, 0, VH, [('#040812', 0.0), ('#040812', 0.82)])))
+        tmp_v = os.path.join(BUILD, 'short%d.video.mp4' % k)
+        out_mp4 = os.path.join(BUILD, 'short%d.mp4' % k)
+        cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (VW, VH),
+               '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+               '-pix_fmt', 'yuv420p', '-r', str(FPS), tmp_v]
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
-        # Bold 4-7 word muted hook header (0.00s immediate hook!)
-        _draw_hook_header(c, kicker, hook_txt, t, E.YEL)
+        mid_frame_idx = min(n_frames - 1, int(round(min(dur * 0.45, 5.0) * FPS)))
+        preview_arr = None
+        frame0_snap = None
 
-        # Big word-by-word highlight captions
-        for (cs, ce, cwords) in word_spans:
-            if cs <= t < ce:
-                _draw_word_captions(c, cwords, t, E.YEL)
-                break
+        for f in range(n_frames):
+            t = f / FPS
+            scene_t = (win_start - sc['start']) + t
+            bp = C.beat_pulse(scene_t)
+            c.clear(skia.ColorBLACK)
 
-        # Subtle channel handle watermark in safe bottom-center zone
-        E.text(c, CHANNEL['handle'], VW / 2, 1615, 32, 'bold', '#CBD5E1', a=0.72)
+            if native_fn:
+                native_fn(c, scene_t)
+            else:
+                src_c.clear(skia.ColorBLACK)
+                scene_fn(src_c, scene_t)
+                snap = src_surf.makeImageSnapshot()
+                x0, y0, x1, y1 = _vertical_crop_rect(E.W, E.H, t, bp=bp)
+                c.drawImageRect(snap, skia.Rect(x0, y0, x1, y1), skia.Rect(0, 0, VW, VH), SAMP)
 
-        # Ultra-clean loop micro-fade (0.14s) so Shorts loop seamlessly
-        fade_a = max(1.0 - E.clamp(t / 0.14), E.ss(dur - 0.14, dur, t))
-        if fade_a > 0.01:
-            E.fill(c, '#040812', fade_a * 0.6)
+            # Subtle top/bottom readability vignettes inside the full-bleed vertical frame
+            c.drawRect(skia.Rect(0, 0, VW, 520), E.P(shader=E.lin(0, 0, 0, 520, [('#040812', 0.68), ('#040812', 0.0)])))
+            c.drawRect(skia.Rect(0, 980, VW, 1340), E.P(shader=E.lin(0, 980, 0, 1340, [('#040812', 0.0), ('#040812', 0.55)])))
 
-        if f == mid_frame_idx:
-            preview_arr = out_arr[:, :, :3].copy()
+            # Bold 4-7 word muted hook header inside safe box (0.00s immediate hook!)
+            _draw_hook_header(c, E, kicker, hook_txt, t, E.YEL)
 
-        proc.stdin.write(out_arr.tobytes())
+            # Natural phrase-grouped kinetic captions strictly inside Google's safe box (x 48..888, y 288..1248)
+            for (cs, ce, cwords) in word_spans:
+                if cs <= t < ce:
+                    _draw_word_captions(c, E, cwords, t, E.YEL)
+                    break
 
-    proc.stdin.close()
-    rc = proc.wait()
-    if rc != 0:
-        raise RuntimeError('ffmpeg video encode failed for short%d (rc=%d)' % (k, rc))
+            # Subtle channel handle watermark strictly inside safe zone (y=1236 <= 1500, zero progress bar)
+            E.text(c, CHANNEL['handle'], SAFE_CX, HANDLE_Y, 26, 'bold', '#CBD5E1', a=0.72)
 
-    # Mux exact audio slice from mix.m4a / final.mp4
-    run(['ffmpeg', '-y', '-loglevel', 'error',
-         '-i', tmp_v,
-         '-ss', '%.3f' % win_start, '-t', '%.3f' % dur, '-i', audio_src,
-         '-map', '0:v:0', '-map', '1:a:0',
-         '-c:v', 'copy',
-         '-af', 'afade=t=in:st=0:d=0.12,afade=t=out:st=%.2f:d=0.15' % max(0.1, dur - 0.15),
-         '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
-         '-shortest', '-movflags', '+faststart', out_mp4])
-    if os.path.exists(tmp_v):
-        os.remove(tmp_v)
+            if f == 0:
+                frame0_snap = out_surf.makeImageSnapshot()
+            elif frame0_snap is not None and (dur - t) <= LOOP_BLEND_S:
+                # Loopable visual beat back to Frame 0 so replays feel seamless
+                blend = E.clamp(1.0 - (dur - t) / LOOP_BLEND_S)
+                c.drawImage(frame0_snap, 0, 0, E.P('#FFFFFF', blend * 0.85))
 
-    if preview_arr is not None:
-        import PIL.Image as I
-        im = I.fromarray(preview_arr)
-        im.save(os.path.join(BUILD, 'check', 'short%d.png' % k))
-        im.resize((540, 960)).save(os.path.join(BUILD, 'check', 'short%d.jpg' % k), quality=88)
+            if f == mid_frame_idx:
+                preview_arr = out_arr[:, :, :3].copy()
 
-    title = short_title(S.get('title', ''), sc.get('tag'), sc['name'])
-    print(out_mp4, '%.1fs (native 9:16)' % dur, flush=True)
-    return {
-        'file': 'short%d.mp4' % k,
-        'scene': sid,
-        'level': sc['level'],
-        'duration_s': dur,
-        'title': title[:100],
-        'description': '%s: %s. One part of "%s".' % ((sc.get('tag') or '').title(), sc['name'], S.get('title', '')),
-        'tags': ['shorts', 'science', 'animals', 'explained', topic.lower()[:40]],
-    }
+            proc.stdin.write(out_arr.tobytes())
+
+        proc.stdin.close()
+        rc = proc.wait()
+        if rc != 0:
+            raise RuntimeError('ffmpeg video encode failed for short%d (rc=%d)' % (k, rc))
+
+        run(['ffmpeg', '-y', '-loglevel', 'error',
+             '-i', tmp_v,
+             '-ss', '%.3f' % win_start, '-t', '%.3f' % dur, '-i', audio_src,
+             '-map', '0:v:0', '-map', '1:a:0',
+             '-c:v', 'copy',
+             '-af', 'afade=t=in:st=0:d=0.08,afade=t=out:st=%.2f:d=0.08' % max(0.08, dur - 0.08),
+             '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
+             '-shortest', '-movflags', '+faststart', out_mp4])
+        if os.path.exists(tmp_v):
+            os.remove(tmp_v)
+
+        if preview_arr is not None:
+            import PIL.Image as I
+            im = I.fromarray(preview_arr)
+            im.save(os.path.join(BUILD, 'check', 'short%d.png' % k))
+            im.resize((540, 960)).save(os.path.join(BUILD, 'check', 'short%d.jpg' % k), quality=88)
+
+        title = short_title(S.get('title', ''), sc.get('tag'), sc['name'])
+        print(out_mp4, '%.1fs (native 9:16)' % dur, flush=True)
+        return {
+            'file': 'short%d.mp4' % k,
+            'scene': sid,
+            'level': sc['level'],
+            'duration_s': dur,
+            'title': title[:100],
+            'description': '%s: %s. One part of "%s".' % ((sc.get('tag') or '').title(), sc['name'], S.get('title', '')),
+            'tags': ['shorts', 'science', 'animals', 'explained', topic.lower()[:40]],
+        }
+
+    shorts = [render_short(k, sid) for k, sid in enumerate(pick[:N], 1)]
+    json.dump(shorts, open(os.path.join(BUILD, 'shorts.json'), 'w'), indent=1, ensure_ascii=False)
+    print('Native 9:16 Shorts ready: build/check/short1.jpg .. short%d.jpg' % len(shorts))
 
 
-shorts = [render_short(k, sid) for k, sid in enumerate(pick[:N], 1)]
-json.dump(shorts, open(os.path.join(BUILD, 'shorts.json'), 'w'), indent=1, ensure_ascii=False)
-print('Native 9:16 Shorts ready: build/check/short1.jpg .. short%d.jpg' % len(shorts))
+if __name__ == '__main__':
+    main()

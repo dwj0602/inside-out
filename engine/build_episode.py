@@ -86,8 +86,10 @@ def channel_rules_text():
             'CHANNEL: Inside Out (2D Animated Science & Animal-Mystery Explainers — biology, ocean mysteries, physics, and extreme engineering).\n'
             'CONTENT RULES (100% YPP original-education safe):\n'
             '- Real, peer-reviewed or institution-verified science ONLY (list >= 3 authoritative sources/URLs in meta.sources: Nature, Science, NOAA, NASA, NIH, Smithsonian, universities). Never invent studies or stats.\n'
-            '- 0.00s COLD OPEN: Line 1 of the intro MUST drop a bizarre, verified scientific fact immediately (zero fluff, zero "hey guys", zero slow setup).\n'
-            '- Vibrant 2D illustrated cutaway style (never empty dark navy): rich ocean/sky/lab/earth backgrounds, stylized rigged 2D creatures & cutaway diagrams, animated depth/pressure/scale meters, and crisp non-overlapping callouts.\n'
+            '- <=10s ACTION COLD OPEN: Frame 0 opens on immediate animated visual action (NO slow title card >2s). Intro has 2 crisp lines (<=25 words total) so the story/mystery starts by 0:10.\n'
+            '- Vibrant 2D illustrated cutaway style (NEVER >75% dark/black/navy or static frames): rich ocean/sky/lab/earth backgrounds, stylized rigged 2D creatures & cutaway diagrams, animated depth/pressure/scale meters, visual change on every narration line (3-6s beats), and crisp non-overlapping callouts.\n'
+            '- PACKAGING: NO trailing "?" on titles. Use concrete stakes/numbers ("Inside X", "How X Actually...", 40-70 chars).\n'
+            '- ABRUPT BINGE ENDING: Outro is 5-8s (1-2 lines: payoff + immediate visual next-episode bridge). NEVER include "SUBSCRIBE FOR MORE", "like and subscribe", or "thanks for watching".\n'
             '- Line 1 of EVERY chapter names the creature/phenomenon in plain words so each standalone 9:16 Short hooks immediately.\n'
         )
     return (
@@ -244,11 +246,29 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     if not isinstance(shorts_ids, list) or not all(x in ch_ids for x in shorts_ids) or len(shorts_ids) < min(3, len(ch_ids)):
         script['shorts'] = ch_ids[:min(shorts_n, len(ch_ids))]
     if not isinstance(script.get('thumb'), dict) or script['thumb'].get('left', [''])[0] not in seen_ids or script['thumb'].get('right', [''])[0] not in seen_ids:
-        script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': topic_obj['topic'].upper()[:18]}
+        thumb_words = ' '.join(str(topic_obj['topic']).upper().split()[:3])
+        script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': thumb_words}
+
+    # Intro cold open <= 10s (max 3 lines, <= 32 spoken words)
+    if scenes:
+        intro_sc = scenes[0]
+        intro_words = sum(len(str(ln[0]).split()) for ln in intro_sc.get('lines', []))
+        if len(intro_sc.get('lines', [])) > 3 or intro_words > 32:
+            errors.append('intro cold open must be <= 3 lines and <= 32 spoken words (<=10s), got %d lines / %d words' % (len(intro_sc.get('lines', [])), intro_words))
+        outro_sc = scenes[-1]
+        outro_text = ' '.join(str(ln[0]).lower() for ln in outro_sc.get('lines', []))
+        if len(outro_sc.get('lines', [])) > 2:
+            errors.append('outro must be an abrupt 5-8s binge bridge (<= 2 lines), got %d lines' % len(outro_sc.get('lines', [])))
+        for banned in ('subscribe for more', 'like and subscribe', 'thanks for watching', 'hit the bell', 'smash that'):
+            if banned in outro_text:
+                errors.append('outro must NOT contain %r (use an abrupt visual next-episode bridge instead)' % banned)
+        total_words = sum(len(str(ln[0]).split()) for sc in scenes for ln in sc.get('lines', []))
+        if total_words < 1100:
+            errors.append('total spoken words %d is too short for 9:00-13:30 mid-roll runtime (need >= 1100 words, target 1350-1950)' % total_words)
 
     title = str(meta.get('title', '')).strip()
-    if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
-        errors.append('meta.title must be 10..100 chars with no < or >')
+    from validate import validate_title as _validate_title
+    errors.extend(_validate_title(title))
     desc = str(meta.get('description', '')).strip()
     if not (40 <= len(desc) <= 1500) or '<' in desc or '>' in desc:
         errors.append('meta.description must be 40..1500 chars with no < or >')
@@ -331,8 +351,8 @@ def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     next_name = next_topic_obj['topic'] if next_topic_obj else 'our next topic'
     system = (
         f'You are the lead scriptwriter for the YouTube channel "{CHANNEL["channel"]}". '
-        'Write crisp, vivid, deeply researched narration in short punchy lines (8-18 words per line) '
-        f'that works great both as an 11:00-14:30 long-form YouTube explainer (strictly under {MAX_DURATION_SEC}s) and as punchy 18-35s native 9:16 vertical Shorts. '
+        'Write crisp, vivid, deeply researched narration in short punchy lines (8-16 words per line, ZERO textbook filler) '
+        f'that lands in the 9:00-13:30 long-form YouTube sweet spot (>480s for mid-rolls, strictly under {MAX_DURATION_SEC}s unverified cap) and cuts cleanly into 25-40s native 9:16 vertical Shorts. '
         'Return strictly valid JSON.'
     )
     base_prompt = f"""Write Episode {episode_num} for topic "{topic_obj['topic']}" (slug: "{topic_obj['slug']}").
@@ -341,12 +361,14 @@ Next episode to tease in outro: "{next_name}"
 
 {channel_rules_text()}
 {engagement_rules_text()}
-HOOK & PACING RULES (strict):
-- First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
-- Pacing: structure each chapter with 11-14 crisp spoken lines (~65-85 seconds per chapter) so total video runtime lands in the 11:00-14:30 sweet spot (~1,650-2,100 words total, strictly under {MAX_DURATION_SEC} seconds).
-- Include a mid-video re-hook around chapter {target_ch // 2} teasing why the best part is still coming.
+TITLE, HOOK & PACING RULES (strict):
+- TITLE: NO trailing "?" on meta.title or title_tests! Use concrete stakes/numbers ("Inside X", "How X Actually...", 40-70 chars).
+- COLD OPEN (<=8-10s): Intro scene has EXACTLY 2 punchy lines (<=25 words total) opening IMMEDIATELY on a bizarre verified fact or action — NO slow intro, story/mystery starts by 0:10.
+- RUNTIME & PACING: Structure each chapter with 10-12 tight spoken lines (~55-75s per chapter, ZERO textbook filler or Wikipedia throat-clearing) so total video runtime lands in 9:00-13:30 (~1,350-1,950 words total, strictly >480s and <{MAX_DURATION_SEC}s).
+- OPEN-LOOP CHAPTER ENDINGS: Every single chapter MUST end on a concrete open-loop tease that pulls the viewer straight into the next chapter (never a flat summary).
+- Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the second half.
 - Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
-- End each chapter on a punchy payoff or a tease of what comes next, in the story's own words.
+- ABRUPT BINGE OUTRO (5-8s): Outro has 1-2 short lines ONLY — rapid final payoff + immediate visual next-episode bridge to "{next_name}". NEVER write "SUBSCRIBE FOR MORE", "like and subscribe", or "thanks for watching".
 - Include {target_ch} chapters (between {min_ch} and {max_ch}), plus 1 intro scene (id "intro", level 0) and 1 outro scene (id "outro", level {target_ch + 1}).
 - Select the 5 strongest, most visual chapter IDs for "shorts".
 - Provide "translations" for all 5 languages ("es", "pt", "hi", "fr", "de"), each with "title", "intro", and "chapters" (EXACTLY {target_ch + 2} translated chapter names matching intro + {target_ch} chapters + outro in order).
@@ -361,11 +383,11 @@ Return JSON with top-level keys "script", "meta", "translations":
     "short_kicker": "UPPERCASE SHORT KICKER",
     "next_topic": "{next_name}",
     "shorts": ["c1", "c2", "c3", "c4", "c5"],
-    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},
+    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "2-3 WORD HOOK"}},
     "scenes": [
-      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Spoken line 1."], ["Spoken line 2."], ["Spoken line 3."], ["Spoken line 4."]]}},
-      {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."]]}},
-      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "{CHANNEL.get('close_chapter', 'Next time')}", "lines": [["Payoff line."], ["{CHANNEL.get('comment_prompt', 'Tell me in the comments.')}"], ["Next time: {next_name}."]]}}
+      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Immediate bizarre fact or action."], ["Stakes tease leading straight into chapter 1."]]}},
+      {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "payoff_hook": "2-4 WORD HOOK", "short_hook": "4-7 word vertical Short hook", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."]]}},
+      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "{CHANNEL.get('close_chapter', 'Next time')}", "lines": [["Final mind-blowing payoff in one punchy line."], ["Next, we crack open {next_name} — and what is inside breaks the rules."]]}}
     ]
   }},
   "meta": {{
@@ -416,22 +438,94 @@ Return JSON with top-level keys "script", "meta", "translations":
     raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
 
 
-def sample_reference_scenes():
-    """A small, complete scenes.py and sfx.py from this repo for Gemini to copy the style and helpers from.
+BRIGHT_SCIENCEKIT_REFERENCE = '''# FILE: scenes.py
+import math
+import skia
+from engine import *
+from scenekit import *
 
-    Picks the smallest real scenes.py (standalone Shorts and references are complete files that fit in the prompt),
-    rather than a cut-off slice of a long episode, which left Gemini guessing the helper signatures."""
-    cands = []
-    for sp in glob.glob(os.path.join(REPO, 'reference', '*', 'scenes.py')) + glob.glob(os.path.join(REPO, 'episodes', '*', 'scenes.py')):
-        n = os.path.getsize(sp)
-        if n >= 4000:   # smallest complete file wins; Gemini has room for a 40 KB reference
-            cands.append((n, sp))
-    scenes_ref, sfx_ref = '', ''
-    if cands:
-        scenes_ref = open(sorted(cands)[0][1]).read()
+
+def scene_intro(C):
+    # Frame 0 opens IMMEDIATELY on bright animated action (zero slow dark title card!)
+    def draw(c, t):
+        bp = C.beat_pulse(t)
+        ocean_depth_bg(c, t, depth_m=120.0 + t * 45.0)
+        c.save()
+        cam(c, W * 0.5, H * 0.5, 1.0 + 0.04 * math.sin(t * 1.4))
+        draw_orca(c, W * 0.52 + math.sin(t * 1.8) * 35, H * 0.52, s=1.35, t=t, xray=ss(C.L(1), C.E(1), t), beat=bp)
+        c.restore()
+        depth_meter(c, 1680, 180, 620, 120.0 + t * 45.0, max_m=1000.0, label='DEPTH')
+        if t >= C.L(0):
+            callout(c, W * 0.55, H * 0.44, W * 0.72, 260, 'BITE FORCE', '19,000 PSI', color=YEL, t_rel=t - C.L(0))
+    return draw
+
+
+def scene_c1(C):
+    # Every narration line triggers a visible shot cut, camera move, meter climb, or X-ray reveal (3-6s beats)
+    def shot_surface(c, t, st):
+        bp = C.beat_pulse(t)
+        ocean_depth_bg(c, t, depth_m=30.0 + st * 20.0)
+        c.save()
+        cam(c, W * 0.5, H * 0.5, 1.0 + 0.06 * clamp(st / 6.0))
+        draw_whale_cutaway(c, W * 0.5, H * 0.52, s=1.35, t=t, xray=0.25 + 0.65 * clamp(st / 3.0), beat=bp)
+        c.restore()
+        scale_bar(c, 1180, 180, 560, clamp(st / 4.0), 'LUNG COLLAPSE', '92% EMPTY', color=YEL)
+        callout(c, W * 0.48, H * 0.46, W * 0.24, 300, 'RIB CAGE', 'FLEXIBLE HINGE', color='#38BDF8', t_rel=st)
+
+    def shot_lab(c, t, st):
+        bp = C.beat_pulse(t)
+        lab_cutaway_bg(c, t, theme='teal')
+        draw_submarine_cutaway(c, W * 0.48, H * 0.52, s=1.35, t=t, pressure_norm=clamp(st / 5.0), xray=0.9, beat=bp)
+        pressure_gauge(c, 1620, 420, 140, 120.0 + st * 95.0, max_atm=1100.0, label='PRESSURE')
+        callout(c, W * 0.48, H * 0.50, W * 0.72, 250, 'TITANIUM HULL', '1,086 ATM', color=YEL, t_rel=st)
+
+    def shot_payoff(c, t, st):
+        bp = C.beat_pulse(t)
+        ocean_depth_bg(c, t, depth_m=2200.0)
+        # During payoff window: bold centered hero >=45% frame height, max 3 clean elements
+        draw_octopus(c, W * 0.50, H * 0.50, s=1.45, t=t, punch=clamp(st / 1.5), xray=0.85, beat=bp)
+        callout(c, W * 0.52, H * 0.44, W * 0.75, 290, 'THREE HEARTS', 'COPPER BLOOD', color=YEL, t_rel=st)
+
+    shots = [
+        (0.0, shot_surface),
+        (C.cut(2), shot_lab),
+        (C.cut(5), shot_payoff),
+    ]
+    def draw(c, t):
+        run_shots(c, t, shots)
+    return draw
+
+
+def scene_outro(C):
+    # Abrupt 5-8s visual next-episode bridge (zero outro CTA cards!)
+    def draw(c, t):
+        bp = C.beat_pulse(t)
+        sky_atmo_bg(c, t, alt_km=12.0 + t * 2.0)
+        draw_plane_globe(c, W * 0.5, H * 0.50, s=1.35, t=t, beat=bp)
+        pill(c, 'NEXT MYSTERY ->', W * 0.5, 220, size=44, bg='#0B1324', fg='#FFFFFF', accent=YEL)
+    return draw
+
+
+BUILDERS = {'intro': scene_intro, 'c1': scene_c1, 'outro': scene_outro}
+'''
+
+
+def sample_reference_scenes():
+    """Return a clean, bright, animated reference scenes.py and sfx.py for Gemini to match.
+
+    For Inside Out, ALWAYS returns BRIGHT_SCIENCEKIT_REFERENCE (never an old dark/static episode)."""
+    sfx_ref = ''
     sfx = sorted((os.path.getsize(x), x) for x in glob.glob(os.path.join(REPO, 'episodes', 'ep*', 'sfx.py')))
     if sfx:
         sfx_ref = open(sfx[-1][1]).read()[:5000]
+    if IS_INSIDE_OUT:
+        return BRIGHT_SCIENCEKIT_REFERENCE, sfx_ref
+    cands = []
+    for sp in glob.glob(os.path.join(REPO, 'reference', '*', 'scenes.py')) + glob.glob(os.path.join(REPO, 'episodes', '*', 'scenes.py')):
+        n = os.path.getsize(sp)
+        if n >= 4000:
+            cands.append((n, sp))
+    scenes_ref = open(sorted(cands)[0][1]).read() if cands else ''
     return scenes_ref, sfx_ref
 
 
@@ -533,12 +627,16 @@ from scenekit import *
 - Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
   render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
   text straight into your code as string literals.
-- Every scene: 3-5 lively animated shots with continuous motion (NEVER leave an empty dark background or static pause > 3s).
-  Use sciencekit.py vibrant 2D illustrated backgrounds (ocean_depth_bg, lab_cutaway_bg, sky_atmo_bg, earth_strata_bg),
-  stylized rigged creatures/cutaways (draw_orca, draw_whale_cutaway, draw_octopus, draw_submarine_cutaway, draw_plane_globe),
-  animated meters (depth_meter, pressure_gauge, scale_bar), callout(), and C.beat_pulse(t).
-  When C.is_payoff_window(t) is True, hold a bold, full-frame, centered high-contrast 2D creature/cutaway visual payoff!
-  Keep the captions zone (bottom center, y > 900) and HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only.
+- FRAME 0 ACTION & CONTINUOUS MOTION (enforced by automated pixel-diff & brightness code gates):
+  * Frame 0 of "intro" opens IMMEDIATELY on bright animated visual action (NO slow dark title card >2s).
+  * Trigger a visible visual change (shot cut, zoom/pan, animated meter, X-ray sweep, or callout pop) on EVERY narration line (3-6s beats).
+  * NEVER leave a dark (>75% dark pixels) or static/frozen frame — our build script rejects any scene whose 6 stills are >75% dark or static!
+  * Use sciencekit.py vibrant 2D illustrated backgrounds (ocean_depth_bg, lab_cutaway_bg, sky_atmo_bg, earth_strata_bg),
+    stylized rigged creatures/cutaways (draw_orca, draw_whale_cutaway, draw_octopus, draw_submarine_cutaway, draw_plane_globe),
+    animated meters (depth_meter, pressure_gauge, scale_bar), callout(), and C.beat_pulse(t).
+  * When C.is_payoff_window(t) is True, draw a bold centered hero creature/cutaway at >=45% frame height (max 3 visual elements, keep bottom-right x>1600 y>930 clear for timestamp).
+  * Outro scene: 5-8s abrupt visual next-episode bridge ONLY — NEVER draw a "SUBSCRIBE FOR MORE" outro card.
+  * Keep the captions zone (bottom center, y > 900) and HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
   uncovers the hidden mechanism, drawn as a blueprint that keeps time with the music: blueprint_grid(c) for the paper,
@@ -614,8 +712,27 @@ the second with "# FILE: sfx.py"."""
         bad = ''
         if r.returncode != 0:
             bad = 'render.py --still (6 times in every scene) failed (rc=%d):\n%s\n%s' % (r.returncode, r.stdout[-600:], r.stderr[-1500:])
+        if not bad and 'subscribe for more' in scenes_code.lower():
+            bad = 'scenes.py must NOT draw a "SUBSCRIBE FOR MORE" outro card; use a 5-8s visual next-episode bridge.'
         if not bad:
-            print('scenes.py & sfx.py compiled and rendered 6 stills of every scene cleanly!', flush=True)
+            # Programmatic frame-diff motion + brightness gate across every scene's 6 rendered stills
+            from validate import check_frames_motion_and_brightness
+            stills_dir = os.path.join(ep_dir, 'build', 'stills')
+            vis_fails = []
+            for x in scene_summary:
+                sid = x['id']
+                sc_stills = sorted(glob.glob(os.path.join(stills_dir, '%s_*_clean.jpg' % sid)))
+                if len(sc_stills) >= 2:
+                    ok_vis, vis_issues, vis_stats = check_frames_motion_and_brightness(sc_stills)
+                    if not ok_vis:
+                        vis_fails.append('scene %s failed visual gate (%s; stats=%s)' % (sid, '; '.join(vis_issues), vis_stats))
+            if vis_fails:
+                bad = (
+                    'Rendered stills failed bright/animated motion gate (use bright sciencekit backgrounds and animate '
+                    'positions/scales/shots continuously with t):\n- ' + '\n- '.join(vis_fails)
+                )
+        if not bad:
+            print('scenes.py & sfx.py compiled, rendered 6 stills/scene, and passed brightness + motion gates!', flush=True)
             return
         err_feedback = bad
         print(err_feedback, flush=True)
@@ -664,8 +781,10 @@ QA_RULES = (
     '\nHow to judge: these are small preview copies, so tiny text can look soft; that alone is not a defect. '
     'Captions at the bottom and the HUD at the top left are drawn by the engine and are known good, so do not judge '
     'caption wording or spacing. Next-episode teasers in the outro are intended. '
-    'A BLOCKER is only: a black, blank or corrupt frame; drawn text that is garbled, misspelled, cut off by the frame '
-    'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
+    'A BLOCKER is: a black, blank, corrupt, or overly dark/dim (>75% black or navy) frame; static or frozen frames '
+    'that look identical across a scene\'s 3 contact-sheet stills; a slow title card (>2s) or "SUBSCRIBE FOR MORE" outro card; '
+    'drawn text that is garbled, misspelled, clipped mid-word, cut off by the frame edge, or covering the caption zone, HUD, '
+    'or bottom-right thumbnail timestamp corner; a broken or missing drawing where a scene should show one; anything '
     'graphic, a brand name, or a break of the channel content rules; imagery that clearly belongs to a different topic '
     '(for example an astronaut in a video about avalanches). Everything else is MINOR (style, taste, clutter).\n'
     'Return JSON: {"blockers": ["..."], "minor": ["..."], "summary": "one sentence"}'

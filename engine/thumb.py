@@ -1,95 +1,142 @@
-"""Thumbnail -> build/thumbnail.jpg (1280x720): high-contrast 2D science split or hero cutaway.
+"""Thumbnail -> build/thumbnail.jpg (1280x720): bright payoff-art hero thumbnail.
 
 Usage: python engine/thumb.py EP
-Uses script.json "thumb": {"left": ["scene_id", seconds], "right": ["scene_id", seconds], "word": "WHY?!"}
-Hardened against overlapping/garbled text: strict bounding boxes, max 2-word top badges, clean bottom hook.
+Builds from bright 25%/50%/75% payoff art (never dark stills), max 3 visual elements:
+  1. Bright, zoomed hero subject (>=40% frame height)
+  2. Compact top-left pill badge (whole words)
+  3. Bold 2-4 word uppercase headline anchored clear of the bottom-right timestamp corner
+Never clips words mid-text.
 """
 import os
 import subprocess
 import sys
 
-from common import ENGINE, episode, timeline
+import numpy as np
 
-EP, BUILD, S = episode(sys.argv[1])
-T = timeline(BUILD)
-import skia  # noqa: E402
-import engine as E  # noqa: E402
-
-levels = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-from common import CHANNEL  # noqa: E402
-E.YEL = CHANNEL.get('accent', E.YEL)
-spec = S.get('thumb', {})
-left = spec.get('left') or [levels[0]['id'], (levels[0]['end'] - levels[0]['start']) * 0.55]
-right = spec.get('right') or [levels[-1]['id'], (levels[-1]['end'] - levels[-1]['start']) * 0.55]
-raw_word = (spec.get('word') or S.get('topic', '')).upper().strip()
-# Keep bottom hook ultra-punchy (max 3 words) so it never wraps or overlaps at 168x94 mobile size
-word = ' '.join(raw_word.split()[:3])
-
-files = []
-for sid, t in (left, right):
-    out = subprocess.run([sys.executable, os.path.join(ENGINE, 'render.py'), EP, '--still', '%s:%s' % (sid, t), '--clean'],
-                         check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
-    files.append(out)
-
-TW, TH = 1280, 720
-surf = skia.Surface(TW, TH)
-c = surf.getCanvas()
-c.clear(skia.ColorBLACK)
-SAMP = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
+from common import CHANNEL, ENGINE, episode, timeline
 
 
-def half(img_path, side):
-    img = skia.Image.MakeFromEncoded(skia.Data.MakeFromFileName(img_path))
-    # Frame the centered 1080x1080 square of the 1920x1080 still cleanly into each half
-    src = skia.Rect(420, 0, 1500, 1080)
-    x0 = 0 if side == 'L' else TW / 2
-    c.save()
-    p = skia.Path()
-    if side == 'L':
-        p.addPoly([(0, 0), (TW / 2 + 34, 0), (TW / 2 - 34, TH), (0, TH)], True)
-    else:
-        p.addPoly([(TW / 2 + 34, 0), (TW, 0), (TW, TH), (TW / 2 - 34, TH)], True)
-    c.clipPath(p, doAntiAlias=True)
-    c.drawImageRect(img, src, skia.Rect(x0 - 34, 0, x0 + TW / 2 + 34, TH), SAMP)
-    c.restore()
+def _whole_words(text_val, max_words=4, max_chars=28):
+    words = [w for w in str(text_val or '').upper().strip().split() if w]
+    out = []
+    for w in words[:max_words]:
+        cand = ' '.join(out + [w])
+        if out and len(cand) > max_chars:
+            break
+        out.append(w)
+    return ' '.join(out)
 
 
-half(files[0], 'L')
-half(files[1], 'R')
-
-# Clean top and bottom contrast gradients
-c.drawRect(skia.Rect(0, 0, TW, 170), E.P(shader=E.lin(0, 0, 0, 170, [('#040812', 0.78), ('#040812', 0.0)])))
-c.drawRect(skia.Rect(0, TH - 245, TW, TH), E.P(shader=E.lin(0, TH - 245, 0, TH, [('#040812', 0.0), ('#040812', 0.90)])))
-
-# Crisp glowing divider
-bar = skia.Path()
-bar.addPoly([(TW / 2 + 27, 0), (TW / 2 + 41, 0), (TW / 2 - 27, TH), (TW / 2 - 41, TH)], True)
-c.drawPath(bar, E.P(E.YEL))
+def _mean_luma(img_path):
+    import PIL.Image as I
+    arr = np.asarray(I.open(img_path).convert('RGB'), dtype=np.float32)
+    luma = 0.299 * arr[:, :, 0] + 0.587 * arr[:, :, 1] + 0.114 * arr[:, :, 2]
+    return float(luma.mean())
 
 
-def label(s, x, y, fg, bg, max_w=480):
-    s = ' '.join(str(s or '').upper().split()[:2])
-    if not s:
-        return
-    size = 66
-    while E.tw(s, size, 'anton') > max_w - 44 and size > 36:
-        size -= 4
-    w = E.tw(s, size, 'anton')
-    E.rrect(c, x - w / 2 - 24, y - size * 0.94, x + w / 2 + 24, y + size * 0.22, 14, E.P(bg, 0.95))
-    E.text(c, s, x, y, size, 'anton', fg)
+def _lift_if_dim(img_path, target_luma=72.0):
+    """If a still is still slightly dim, apply a clean exposure/contrast lift so the thumbnail pops."""
+    import PIL.Image as I
+    import PIL.ImageEnhance as IE
+    im = I.open(img_path).convert('RGB')
+    arr = np.asarray(im, dtype=np.float32)
+    luma = float((0.299 * arr[:, :, 0] + 0.587 * arr[:, :, 1] + 0.114 * arr[:, :, 2]).mean())
+    if luma < target_luma and luma > 1.0:
+        boost = min(1.55, target_luma / luma)
+        im = IE.Brightness(im).enhance(boost)
+        im = IE.Contrast(im).enhance(1.12)
+        im = IE.Color(im).enhance(1.15)
+        lifted = img_path + '.bright.jpg'
+        im.save(lifted, quality=94)
+        return lifted
+    return img_path
 
 
-tags = {s['id']: (s.get('tag') or 'PART %d' % s['level']) for s in T['scenes']}
-label(spec.get('left_label') or tags[left[0]], TW * 0.24, 96, '#FFFFFF', '#0B1324')
-label(spec.get('right_label') or tags[right[0]], TW * 0.76, 96, '#05070D', E.YEL)
+def _pick_bright_payoff_still(ep, build, T, spec):
+    """Render clean payoff candidates (25%/50%/75% marks + script thumb spec) and pick the brightest hero still."""
+    total_dur = float(T.get('total') or (T['scenes'][-1]['end'] if T.get('scenes') else 0.0))
+    marks = []
+    for frac in (0.50, 0.25, 0.75):
+        gt = total_dur * frac
+        for sc in T['scenes']:
+            if sc['start'] <= gt < sc['end']:
+                marks.append((sc['id'], max(0.5, gt - sc['start'])))
+                break
+    for key in ('right', 'left'):
+        pair = spec.get(key)
+        if isinstance(pair, (list, tuple)) and len(pair) == 2:
+            marks.append((str(pair[0]), float(pair[1])))
 
-# Giant crisp bottom hook word
-size = 152
-while E.tw(word, size, 'anton') > TW - 110 and size > 64:
-    size -= 6
-E.text(c, word, TW / 2, TH - 46, size, 'anton', '#FFFFFF', stroke=15, stroke_col='#040812', shadow=0.6)
+    seen = set()
+    candidates = []
+    for sid, lt in marks:
+        k = (sid, round(lt, 1))
+        if k in seen:
+            continue
+        seen.add(k)
+        out = subprocess.run(
+            [sys.executable, os.path.join(ENGINE, 'render.py'), ep, '--still', '%s:%.2f' % (sid, lt), '--clean'],
+            check=True, capture_output=True, text=True,
+        ).stdout.strip().splitlines()[-1]
+        if os.path.exists(out):
+            candidates.append((_mean_luma(out), out, sid))
 
-img = surf.makeImageSnapshot()
-out = os.path.join(BUILD, 'thumbnail.jpg')
-img.save(out, skia.kJPEG, 92)
-print(out, '%.0f KB' % (os.path.getsize(out) / 1e3))
+    if not candidates:
+        raise RuntimeError('Failed to render any candidate thumbnail stills')
+    candidates.sort(key=lambda item: item[0], reverse=True)
+    _, best_path, best_sid = candidates[0]
+    return _lift_if_dim(best_path), best_sid
+
+
+def main(ep_arg):
+    EP, BUILD, S = episode(ep_arg)
+    T = timeline(BUILD)
+    import skia
+    import engine as E
+
+    E.YEL = CHANNEL.get('accent', E.YEL)
+    spec = S.get('thumb', {})
+    hero_path, best_sid = _pick_bright_payoff_still(EP, BUILD, T, spec)
+
+    raw_word = (spec.get('word') or S.get('topic', '')).upper().strip()
+    word = _whole_words(raw_word, max_words=4, max_chars=26) or 'INSIDE OUT'
+
+    tags = {s['id']: (s.get('tag') or 'INSIDE OUT') for s in T['scenes']}
+    badge_txt = _whole_words(spec.get('right_label') or tags.get(best_sid) or 'INSIDE OUT', max_words=2, max_chars=18) or 'INSIDE OUT'
+
+    TW, TH = 1280, 720
+    surf = skia.Surface(TW, TH)
+    c = surf.getCanvas()
+    c.clear(skia.ColorBLACK)
+    SAMP = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
+
+    # Element 1: Bright zoomed hero payoff art (subject >=40% frame height, subtle punch-in crop)
+    img = skia.Image.MakeFromEncoded(skia.Data.MakeFromFileName(hero_path))
+    src = skia.Rect(140, 50, 1780, 972)
+    c.drawImageRect(img, src, skia.Rect(0, 0, TW, TH), SAMP)
+
+    # Clean light-touch edge gradients so text pops without darkening the center subject
+    c.drawRect(skia.Rect(0, 0, TW, 135), E.P(shader=E.lin(0, 0, 0, 135, [('#040812', 0.62), ('#040812', 0.0)])))
+    c.drawRect(skia.Rect(0, TH - 210, TW, TH), E.P(shader=E.lin(0, TH - 210, 0, TH, [('#040812', 0.0), ('#040812', 0.84)])))
+
+    # Element 2: Compact top-left pill badge (whole words, zero overlap)
+    bsz = 40
+    bw = E.tw(badge_txt, bsz, 'anton') + 44
+    E.rrect(c, 42, 34, 42 + bw, 96, 14, E.P(E.YEL, 0.96))
+    E.text(c, badge_txt, 42 + bw / 2, 79, bsz, 'anton', '#05070D')
+
+    # Element 3: Bold 2-4 word uppercase headline clear of bottom-right timestamp corner (x: 1030..1280, y: 615..720)
+    max_w = TW - 310  # right edge <= 1016px
+    size = 136
+    while E.tw(word, size, 'anton') > max_w and size > 56:
+        size -= 6
+    E.text(c, word, 46, TH - 46, size, 'anton', '#FFFFFF', align='left', stroke=14, stroke_col='#040812', shadow=0.55)
+
+    snap = surf.makeImageSnapshot()
+    out = os.path.join(BUILD, 'thumbnail.jpg')
+    snap.save(out, skia.kJPEG, 92)
+    print(out, '%.0f KB' % (os.path.getsize(out) / 1e3))
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])

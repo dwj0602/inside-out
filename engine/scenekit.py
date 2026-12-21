@@ -55,7 +55,7 @@ class Ctx:
     def beat_pulse(self, t, decay=0.22):
         return _beatsync.pulse(t, self.beats, decay=decay)
 
-    def is_payoff_window(self, t, margin=2.5):
+    def is_payoff_window(self, t, margin=1.0):
         gt = self.start + t
         return any(abs(gt - m) <= margin for m in PAYOFF_MARKS)
 

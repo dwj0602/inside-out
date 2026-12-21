@@ -481,27 +481,43 @@ def callout(c, ax, ay, lx, ly, title, value='', color=GOLD, t_rel=1.0, w_canvas=
 
 # ---------------- Engineered 25%/50%/75% Auto-Thumbnail Payoff Boost ----------------
 
+def _whole_words(text_val, max_words=4, max_chars=28):
+    """Return whole uppercase words without ever clipping a word mid-text."""
+    words = [w for w in str(text_val or '').upper().strip().split() if w]
+    out = []
+    for w in words[:max_words]:
+        cand = ' '.join(out + [w])
+        if out and len(cand) > max_chars:
+            break
+        out.append(w)
+    return ' '.join(out)
+
+
 def payoff_hero_overlay(c, headline, badge='SCIENCE REVEAL', accent=GOLD, strength=1.0):
     """High-contrast, clickable visual payoff framing applied around the 25%, 50%, and 75% timeline marks
-    so YouTube's auto-thumbnail picker grabs an irresistible, full-frame, high-CTR thumbnail even while unverified."""
+    so YouTube's auto-thumbnail picker grabs an irresistible, full-frame, high-CTR thumbnail even while unverified.
+
+    Max 3 visual elements (center hero subject >=40% height + top-left badge + bottom-left headline),
+    strictly clear of the bottom-right YouTube timestamp corner (x: 1620..1920, y: 940..1080),
+    and never clips words mid-text."""
     if strength <= 0.01:
         return
     a = clamp(strength)
-    # Crisp contrast vignette at top and bottom (never darkens the center subject!)
-    c.drawRect(skia.Rect(0, 0, W, 175), P(shader=lin(0, 0, 0, 175, [('#040914', 0.72 * a), ('#040914', 0.0)])))
-    c.drawRect(skia.Rect(0, H - 250, W, H), P(shader=lin(0, H - 250, 0, H, [('#040914', 0.0), ('#040914', 0.86 * a)])))
-    # Top-left vibrant pill badge (short, clean, zero clutter)
-    btxt = str(badge or 'REVEAL').upper()[:24]
+    # Subtle top/bottom readability bands only (never darkens the center hero subject!)
+    c.drawRect(skia.Rect(0, 0, W, 155), P(shader=lin(0, 0, 0, 155, [('#040914', 0.62 * a), ('#040914', 0.0)])))
+    c.drawRect(skia.Rect(0, H - 230, W, H), P(shader=lin(0, H - 230, 0, H, [('#040914', 0.0), ('#040914', 0.80 * a)])))
+
+    # Element 2: compact top-left pill badge (whole words only)
+    btxt = _whole_words(badge or 'REVEAL', max_words=3, max_chars=22) or 'REVEAL'
     bw = tw(btxt, 38, 'anton') + 48
-    rrect(c, 58, 44, 58 + bw, 114, 16, P(accent, 0.96 * a))
-    text(c, btxt, 58 + bw / 2, 94, 38, 'anton', '#05070D', a)
-    # Bottom giant high-contrast 2-4 word hook (reads cleanly at 168x94 mobile thumbnail size!)
-    hl = str(headline or '').upper().strip()
+    rrect(c, 58, 42, 58 + bw, 112, 16, P(accent, 0.96 * a))
+    text(c, btxt, 58 + bw / 2, 92, 38, 'anton', '#05070D', a)
+
+    # Element 3: bold 2-4 word uppercase headline anchored bottom-left, clear of bottom-right timestamp corner
+    hl = _whole_words(headline, max_words=4, max_chars=32)
     if hl:
-        words = hl.split()
-        if len(words) > 4:
-            hl = ' '.join(words[:4])
-        sz = 136
-        while tw(hl, sz, 'anton') > W - 140 and sz > 68:
+        max_w = W - 430  # keeps right edge <= 1560 (well clear of 1620..1920 timestamp badge)
+        sz = 138
+        while tw(hl, sz, 'anton') > max_w and sz > 64:
             sz -= 6
-        text(c, hl, W / 2, H - 62, sz, 'anton', '#FFFFFF', a, stroke=16, stroke_col='#040812', shadow=0.55)
+        text(c, hl, 68, H - 64, sz, 'anton', '#FFFFFF', a, align='left', stroke=16, stroke_col='#040812', shadow=0.55)
