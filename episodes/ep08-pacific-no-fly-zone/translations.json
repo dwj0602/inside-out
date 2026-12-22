@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué los aviones nunca vuelan sobre el Punto Nemo",
+  "intro": "Los aviones comerciales desaparecen de los radares sobre este abismo acuático. Las matemáticas obligan a cada piloto a desviarse de inmediato.",
+  "chapters": [
+   "Por qué los aviones nunca vuelan sobre el Punto Nemo",
+   "Profundidades del Punto Nemo",
+   "Matemáticas de emergencia ETOPS",
+   "Corrientes en chorro del Pacífico",
+   "El cementerio de naves espaciales",
+   "Corredores de ceniza volcánica",
+   "Anomalías magnéticas",
+   "Pesadillas de emergencias médicas",
+   "La realidad de los desvíos",
+   "Siguiente misterio"
+  ]
+ },
+ "pt": {
+  "title": "Por que aviões comerciais nunca voam sobre o Ponto Nemo",
+  "intro": "Jatos comerciais somem dos radares sobre este abismo aquático. A matemática força cada piloto a desviar imediatamente.",
+  "chapters": [
+   "Por que aviões comerciais nunca voam sobre o Ponto Nemo",
+   "Profundezas do Ponto Nemo",
+   "Matemática de emergência ETOPS",
+   "Correntes de jato do Pacífico",
+   "O cemitério de espaçonaves",
+   "Corredores de cinzas vulcânicas",
+   "Anomalias magnéticas",
+   "Pesadelos de emergências médicas",
+   "A realidade dos desvios",
+   "Próximo mistério"
+  ]
+ },
+ "hi": {
+  "title": "पॉइंट नीमो के ऊपर विमान क्यों नहीं उड़ते",
+  "intro": "वाणिज्यिक विमान इस जल abyss पर रडार से गायब हो जाते हैं। गणित हर पायलट को तुरंत मुड़ने के लिए मजबूर करता है।",
+  "chapters": [
+   "पॉइंट नीमो के ऊपर विमान क्यों नहीं उड़ते",
+   "पॉइंट नीमो की गहराई",
+   "ETOPS आपातकालीन गणित",
+   "प्रशांत महासागर की जेट धाराएं",
+   "अंतरिक्ष मलबे का कब्रिस्तान",
+   "ज्वालामुखी राख गलियारे",
+   "चुंबकीय विसंगतियां",
+   "चिकित्सा आपातकालीन दुःस्वप्न",
+   "मार्ग बदलने की वास्तविकता",
+   "अगला रहस्य"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi les avions ne survolent jamais le Point Némo",
+  "intro": "Les avions de ligne disparaissent des radars au-dessus de cet abysse aquatique. Les mathématiques obligent chaque pilote à faire demi-tour.",
+  "chapters": [
+   "Pourquoi les avions ne survolent jamais le Point Némo",
+   "Profondeurs du Point Némo",
+   "Mathématiques d'urgence ETOPS",
+   "Courants-jets du Pacifique",
+   "Le cimetière des engins spatiaux",
+   "Couloirs de cendres volcaniques",
+   "Anomalies magnétiques",
+   "Cauchemars d'urgences médicales",
+   "La réalité des déviations",
+   "Mystère suivant"
+  ]
+ },
+ "de": {
+  "title": "Warum Passagiermaschinen niemals über den Point Nemo fliegen",
+  "intro": "Passagierjets verschwinden über diesem Wasserabgrund von den Radarschirmen. Die Mathematik zwingt jeden Piloten zum sofortigen Kurswechsel.",
+  "chapters": [
+   "Warum Passagiermaschinen niemals über den Point Nemo fliegen",
+   "Point Nemo Tiefen",
+   "ETOPS Notfall-Mathematik",
+   "Pazifische Jetstreams",
+   "Der Raumfahrzeugfriedhof",
+   "Vulkanaschekorridore",
+   "Magnetische Anomalien",
+   "Medizinische Notfall-Alpträume",
+   "Die Realität der Umleitungen",
+   "Nächstes Rätsel"
+  ]
+ }
+}
