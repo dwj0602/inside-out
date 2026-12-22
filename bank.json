@@ -28,5 +28,15 @@
   "asset_id": 921895487,
   "size_mb": 138.7,
   "created_at": "2026-12-22T13:51:59Z"
+ },
+ {
+  "episode": 9,
+  "slug": "why-octopuses-punch-fish",
+  "title": "Why Octopuses Hunt Fish In Spiteful Packs",
+  "ep_dir": "episodes/ep09-why-octopuses-punch-fish",
+  "asset": "ep09-why-octopuses-punch-fish.tar.gz",
+  "asset_id": 922018069,
+  "size_mb": 145.8,
+  "created_at": "2026-12-22T14:18:04Z"
  }
 ]
