@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué las ballenas nunca evolucionaron branquias en el océano",
+  "intro": "Una ballena azul necesita doscientas mil calorías al día mientras nada bajo el agua. Sin embargo, este titán respira aire igual que tú.",
+  "chapters": [
+   "El misterio de las branquias de las ballenas",
+   "La trampa del oxígeno",
+   "El motor de sangre caliente",
+   "La ballena que caminaba",
+   "La cámara de presión",
+   "El gigante hidrodinámico",
+   "El escudo de grasa",
+   "El plano esquelético",
+   "Amos de las profundidades",
+   "Siguiente misterio"
+  ]
+ },
+ "pt": {
+  "title": "Por que as baleias nunca evoluíram brânquias no oceano",
+  "intro": "Uma baleia azul precisa de duzentas mil calorias por dia nadando debaixo d'água. No entanto, este titã respira ar como você.",
+  "chapters": [
+   "As brânquias perdidas das baleias",
+   "A armadilha do oxigênio",
+   "O motor de sangue quente",
+   "A baleia caminhante",
+   "A câmara de pressão",
+   "O gigante hidrodinâmico",
+   "O escudo de gordura",
+   "O projeto esquelético",
+   "Mestres das profundezas",
+   "Próximo mistério"
+  ]
+ },
+ "hi": {
+  "title": "व्हालेज़ ने महासागर में कभी गिल्स क्यों नहीं विकसित किए",
+  "intro": "एक नीली व्हेल को पानी के नीचे तैरते हुए रोजाना दो लाख कैलोरी चाहिए। फिर भी यह विशाल जीव आपकी तरह हवा में सांस लेता है।",
+  "chapters": [
+   "व्हेल के गिल्स का रहस्य",
+   "ऑक्सीजन का जाल",
+   "गर्म खून वाला इंजन",
+   "चलने वाली व्हेल",
+   "दबाव कक्ष",
+   "सुव्यवस्थित विशालकाय",
+   "वसा की ढाल",
+   "कंकाल का ब्लूप्रिंट",
+   "गहराइयों के स्वामी",
+   "अगला रहस्य"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi les baleines n'ont jamais évolué de branchies dans l'océan",
+  "intro": "Une baleine bleue a besoin de deux cent mille calories par jour en nageant sous l'eau. Pourtant, ce titan respire l'air comme vous.",
+  "chapters": [
+   "Les branchies absentes des baleines",
+   "Le piège à oxygène",
+   "Le moteur à sang chaud",
+   "La baleine qui marchait",
+   "La chambre de pression",
+   "Le géant hydrodynamique",
+   "Le bouclier de graisse",
+   "Le plan squelettique",
+   "Maîtres des profondeurs",
+   "Prochain mystère"
+  ]
+ },
+ "de": {
+  "title": "Warum Wale im Ozean niemals Kiemen entwickelt haben",
+  "intro": "Ein Blauwal benötigt täglich zweihunderttausend Kalorien beim Schwimmen unter Wasser. Dennoch atmet dieser Titan Luft genau wie du.",
+  "chapters": [
+   "Das Kiemenrätsel der Wale",
+   "Die Sauerstofffalle",
+   "Der Warmblüter-Motor",
+   "Der wandelnde Wal",
+   "Die Druckkammer",
+   "Der stromlinienförmige Riese",
+   "Der Speckschild",
+   "Der Skelettbauplan",
+   "Meister der Tiefen",
+   "Nächstes Geheimnis"
+  ]
+ }
+}
