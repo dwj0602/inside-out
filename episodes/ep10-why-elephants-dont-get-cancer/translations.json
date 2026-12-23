@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué los elefantes nunca tienen cáncer",
+  "intro": "Un elefante tiene cien veces más células que tú. Por todas las reglas de la biología, el cáncer debería matarlos antes de la edad adulta.",
+  "chapters": [
+   "Por qué los elefantes nunca tienen cáncer",
+   "La paradoja matemática de Peto",
+   "Veinte copias del gen TP53",
+   "Genes zombis resucitados",
+   "Suicidio celular programado",
+   "Presiones evolutivas extremas",
+   "Aplicaciones médicas humanas",
+   "Más allá del genoma completo",
+   "Los maestros de la vida terrestre",
+   "Siguiente misterio"
+  ]
+ },
+ "pt": {
+  "title": "Por que os elefantes nunca têm cancro",
+  "intro": "Um elefante tem cem vezes mais células do que tu. Por todas as regras da biologia, o cancro deveria matá-los antes da idade adulta.",
+  "chapters": [
+   "Por que os elefantes nunca têm cancro",
+   "O paradoxo matemático de Peto",
+   "Vinte cópias do gene TP53",
+   "Genes zombies ressuscitados",
+   "Suicídio celular programado",
+   "Pressões evolutivas extremas",
+   "Aplicações médicas humanas",
+   "Além do genoma completo",
+   "Os mestres da vida terrestre",
+   "Próximo mistério"
+  ]
+ },
+ "hi": {
+  "title": "हाथियों को कभी कैंसर क्यों नहीं होता",
+  "intro": "एक हाथी में आपसे सौ गुना अधिक कोशिकाएं होती हैं। जीव विज्ञान के सभी नियमों के अनुसार, वयस्क होने से पहले कैंसर को उन्हें मार देना चाहिए।",
+  "chapters": [
+   "हाथियों को कभी कैंसर क्यों नहीं होता",
+   "पेटा का गणितीय विरोधाभास",
+   "टीपी53 जीन की बीस प्रतियां",
+   "पुनर्जीवित ज़ॉम्बीजीन",
+   "क्रमादेशित कोशिका आत्महत्या",
+   "चरम विकासवादी दबाव",
+   "मानव चिकित्सा अनुप्रयोग",
+   "पूर्ण जीनोम से परे",
+   "स्थलीय जीवन के स्वामी",
+   "अगला रहस्य"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi les elefants n ont jamais le cancer",
+  "intro": "Un éléphant possède cent fois plus de cellules que vous. Selon toutes les règles de la biologie, le cancer devrait les tuer avant l'âge adulte.",
+  "chapters": [
+   "Pourquoi les elefants n ont jamais le cancer",
+   "Le paradoxe mathématique de Peto",
+   "Vingt copies du gène TP53",
+   "Gènes zombies ressuscités",
+   "Suicide cellulaire programmé",
+   "Pressions évolutives extrêmes",
+   "Applications médicales humaines",
+   "Au-delà du génome complet",
+   "Les maîtres de la vie terrestre",
+   "Prochain mystère"
+  ]
+ },
+ "de": {
+  "title": "Warum Elefanten niemals Krebs bekommen",
+  "intro": "Ein Elefant hat hundertmal mehr Zellen als du. Nach allen Regeln der Biologie müsste Krebs sie vor dem Erwachsenenalter töten.",
+  "chapters": [
+   "Warum Elefanten niemals Krebs bekommen",
+   "Das mathematische Peto-Paradoxon",
+   "Zwanzig Kopien des TP53-Gens",
+   "Auferstandene Zombie-Gene",
+   "Programmierter Zelltod",
+   "Extreme Evolutionsdrucke",
+   "Menschliche medizinische Anwendungen",
+   "Jenseits des vollständigen Genoms",
+   "Die Meister des landgestützten Lebens",
+   "Nächstes Geheimnis"
+  ]
+ }
+}
