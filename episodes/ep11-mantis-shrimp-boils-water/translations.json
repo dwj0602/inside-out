@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Cómo un camarón de diez centímetros hierve agua de un solo golpe",
+  "intro": "Este diminuto cazador marino lanza golpes más rápido que una bala. Convierte el agua de mar en fuego hirviendo al instante.",
+  "chapters": [
+   "Gancho",
+   "La mantis pavo real",
+   "Burbujas de cavitación",
+   "Calor solar",
+   "Dieciséis receptores de color",
+   "El ciclo de muda",
+   "Guerras submarinas",
+   "Procesamiento neural",
+   "Acidificación oceánica",
+   "Cierre"
+  ]
+ },
+ "pt": {
+  "title": "Como um camarão de dez centímetros ferve água com um soco",
+  "intro": "Este pequeno caçador do oceano desferre socos mais rápido do que uma bala. Ele transforma a água do mar em fogo fervente instantaneamente.",
+  "chapters": [
+   "Gancho",
+   "O louva-a-deus pavão",
+   "Bolhas de cavitação",
+   "Calor solar",
+   "Dezesseis receptores de cor",
+   "O ciclo de muda",
+   "Gerras submarinas",
+   "Processamento neural",
+   "Acidificação dos oceanos",
+   "Encerramento"
+  ]
+ },
+ "hi": {
+  "title": "एक चार इंच का झींगा कैसे एक घूंसे से पानी उबाल देता है",
+  "intro": "यह नन्हा समुद्री शिकारी गोली से भी तेज़ घूंसे मारता है। यह समुद्री पानी को तुरंत उबलती आग में बदल देता है।",
+  "chapters": [
+   "हुक",
+   "पीकॉक मैंटिस",
+   "कैविटेशन बुलबुले",
+   "सौर ताप",
+   "सोलह रंग रिसेप्टर्स",
+   "पिघलने का चक्र",
+   "सतह के नीचे युद्ध",
+   "तंत्रिका प्रसंस्करण",
+   "महासागरीय अम्लीकरण",
+   "आउट्रो"
+  ]
+ },
+ "fr": {
+  "title": "Comment une crevette de dix centimètres fait bouillir l'eau d'un seul coup",
+  "intro": "Ce minuscule prédateur des mers décoche des coups plus rapides qu'une balle de pistolet. Il transforme instantanément l'eau de mer en feu bouillant.",
+  "chapters": [
+   "Crochet",
+   "La mante religieuse paon",
+   "Bulles de cavitation",
+   "Chaleur solaire",
+   "Seize récepteurs de couleur",
+   "Le cycle de mue",
+   "Guerres sous-marines",
+   "Traitement neural",
+   "Acidification des océans",
+   "Outro"
+  ]
+ },
+ "de": {
+  "title": "Wie eine zehn Zentimeter große Garnele mit einem Schlag Wasser zum Kochen bringt",
+  "intro": "Dieser winzige Meeresjäger schlägt schneller zu als eine Gewehrkugel. Er verwandelt Meerwasser blitzartig in kochendes Feuer.",
+  "chapters": [
+   "Haken",
+   "Der Pfauenfangschreckenkrebs",
+   "Kavitationsblasen",
+   "Sonnenwärme",
+   "Sechzehn Farbrezeptoren",
+   "Der Häutungszyklus",
+   "Unterwasserkriege",
+   "Neuronale Verarbeitung",
+   "Ozeanversauerung",
+   "Outro"
+  ]
+ }
+}

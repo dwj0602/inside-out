@@ -1,0 +1,494 @@
+{
+ "episode": 11,
+ "slug": "mantis-shrimp-boils-water",
+ "topic": "How a 4-Inch Shrimp Boils Water With a Single Punch",
+ "title": "How a Four-Inch Shrimp Boils Water With One Punch",
+ "short_kicker": "BOILING WATER FIST",
+ "next_topic": "Why Sharks Are Older Than Trees (And Saturn's Rings)",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "50 MPH FIST",
+  "left_label": "BIOLOGY",
+  "right_label": "FUTURE"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "This tiny ocean hunter throws punches faster than a speeding bullet."
+    ],
+    [
+     "It turns seawater into boiling fire instantly."
+    ],
+    [
+     "Let's see inside the physics of the mantis shrimp."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "BIOLOGY",
+   "name": "The Peacock Mantis",
+   "payoff_hook": "FIFTY MPH CLUB",
+   "short_hook": "Four inch shrimp shatters glass tanks",
+   "fact": "Strikes accelerate at 100,000 m/s^2",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The peacock mantis shrimp is a colorful reef dweller with a terrifying secret."
+    ],
+    [
+     "It wears a hard exoskeleton and sports two specialized raptorial appendages."
+    ],
+    [
+     "When hungry, these spring loaded clubs snap forward with terrifying kinetic force."
+    ],
+    [
+     "University of California Berkeley biomechanics labs filmed the strikes in ultra slow motion."
+    ],
+    [
+     "The arm accelerates at fifty miles per hour underwater."
+    ],
+    [
+     "That acceleration matches a twenty two caliber bullet fired from a gun."
+    ],
+    [
+     "Aquarium glass shatters instantly if these creatures strike the walls."
+    ],
+    [
+     "No muscle alone could contract fast enough to produce this insane velocity."
+    ],
+    [
+     "Nature solved this speed problem using a biological spring and latch mechanism."
+    ],
+    [
+     "Specialized saddle shaped structures store elastic energy before every strike."
+    ],
+    [
+     "A tiny biological latch holds the immense stored tension in place."
+    ],
+    [
+     "When released, all energy dumps into the water in less than three milliseconds."
+    ],
+    [
+     "But the visible strike is only half of the terrifying physics equation."
+    ],
+    [
+     "Something invisible and much hotter follows right behind the moving fist."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "PHYSICS",
+   "name": "Cavitation Bubbles",
+   "payoff_hook": "CAVITATION BUBBLE",
+   "short_hook": "Punch creates a second invisible strike",
+   "fact": "Pressure drops to absolute zero locally",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Cavitation physics occurs when an object moves so fast it tears the liquid water apart."
+    ],
+    [
+     "As the dactyl club rips through the ocean, water molecules cannot keep up."
+    ],
+    [
+     "A temporary vacuum pocket forms directly behind the moving fist."
+    ],
+    [
+     "This vapor cavity contains almost zero matter, creating a localized void."
+    ],
+    [
+     "Surrounding high pressure water rushes inward to crush the empty space."
+    ],
+    [
+     "Hydrodynamic pressure spikes violently as the bubble collapses on itself."
+    ],
+    [
+     "Fluid dynamics research published in the Journal of Experimental Biology mapped this out."
+    ],
+    [
+     "The shockwave from the collapsing bubble delivers a lethal second blow."
+    ],
+    [
+     "Even if the initial punch misses, the shockwave stuns nearby prey."
+    ],
+    [
+     "Crabs and snails find their shells ruptured by the shockwave alone."
+    ],
+    [
+     "The physics happening inside that collapsing bubble defies ordinary intuition."
+    ],
+    [
+     "It reaches temperatures hotter than the surface of our sun."
+    ],
+    [
+     "How can a tiny shrimp generate stellar heat in the ocean depths?"
+    ],
+    [
+     "The answer lies in the blinding flash of light trapped inside."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "ENERGY",
+   "name": "Solar Heat",
+   "payoff_hook": "FOUR THOUSAND DEGREES",
+   "short_hook": "Punch reaches heat of the sun",
+   "fact": "Cavitation temperatures reach 4,700 C",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Sonoluminescence is the bizarre phenomenon where sound and motion turn into pure light."
+    ],
+    [
+     "Inside the collapsing cavitation bubble, gas molecules compress violently."
+    ],
+    [
+     "Thermal energy concentrates into a microscopic point of extreme density."
+    ],
+    [
+     "Spectroscopy data confirms internal temperatures hit four thousand seven hundred Celsius."
+    ],
+    [
+     "That matches the surface temperature of our own solar system's star."
+    ],
+    [
+     "Water boils instantly into superheated plasma for a fraction of a millisecond."
+    ],
+    [
+     "A faint flash of light erupts from the bubble before it vanishes."
+    ],
+    [
+     "It is a miniature star blinking into existence inside a dark coral reef."
+    ],
+    [
+     "Materials science labs study this mechanism to design armor-piercing torpedoes."
+    ],
+    [
+     "Naval engineers mimic mantis shrimp clubs for high-durability synthetic materials."
+    ],
+    [
+     "Yet brute force is only one weapon in this animal's evolutionary arsenal."
+    ],
+    [
+     "Their eyes possess visual capabilities that completely surpass human vision."
+    ],
+    [
+     "What world does a mantis shrimp actually see through its compound lenses?"
+    ],
+    [
+     "Prepare for a mind-bending shift into alien optical processing."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "VISION",
+   "name": "Sixteen Color Receptors",
+   "payoff_hook": "SIXTEEN PIGMENTS",
+   "short_hook": "Eyes see colors humans cannot imagine",
+   "fact": "Humans have three color cones; mantis shrimp have 16",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Mantis shrimp eyes contain sixteen distinct photoreceptor types for color vision."
+    ],
+    [
+     "Human beings rely on just three color cones for our entire visual spectrum."
+    ],
+    [
+     "University of Queensland vision studies proved these shrimp perceive ultraviolet bands."
+    ],
+    [
+     "They process polarized light naturally without needing special sunglasses."
+    ],
+    [
+     "Each of the two compound eyes moves independently on stalked turrets."
+    ],
+    [
+     "They possess trinocular vision inside a single eye structure."
+    ],
+    [
+     "Depth perception works instantaneously even while scanning thirty degree angles."
+    ],
+    [
+     "Despite having sixteen color receptors, scientists discovered a surprising twist."
+    ],
+    [
+     "They do not mix colors to spectrums the way human brains do."
+    ],
+    [
+     "Instead, their brains use rapid color recognition for fast predator identification."
+    ],
+    [
+     "Circularly polarized light acts as a secret communication channel between mates."
+    ],
+    [
+     "Coral reefs glow with invisible signals flashing across the shallow water."
+    ],
+    [
+     "But vision and punching power require an insane amount of metabolic energy."
+    ],
+    [
+     "How does a soft-molting crustacean survive while rebuilding its delicate weapons?"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "SURVIVAL",
+   "name": "The Molting Cycle",
+   "payoff_hook": "DEFENSELESS MOLT",
+   "short_hook": "Shedding armor makes them extremely vulnerable",
+   "fact": "Mantis shrimp molt up to 20 times in a lifetime",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The molting process requires shedding the entire mineralized outer skeleton."
+    ],
+    [
+     "Every few months, the mantis shrimp crawls into a protective rock cavity."
+    ],
+    [
+     "It slips out of its old armored shell, leaving the heavy clubs behind."
+    ],
+    [
+     "For several days, its new body remains soft and completely defenseless."
+    ],
+    [
+     "A single small fish could easily consume the vulnerable crustacean now."
+    ],
+    [
+     "To survive, they seal their burrow entrances with crushed coral barricades."
+    ],
+    [
+     "Chemical cues in the water signal when the new armor hardens fully."
+    ],
+    [
+     "Minerals extracted from seawater deposit into the chitin matrix rapidly."
+    ],
+    [
+     "Impact resistant crystalline structures form inside the new dactyl clubs."
+    ],
+    [
+     "Engineers analyzed this herringbone mineral arrangement for impact-resistant helmets."
+    ],
+    [
+     "Nature built a shock-absorbing composite material better than carbon fiber."
+    ],
+    [
+     "Once hardened, the predator bursts out of its den looking for trouble."
+    ],
+    [
+     "Yet their hunting grounds hide competitors even more bizarre than themselves."
+    ],
+    [
+     "What happens when two elite strikers encounter each other in tight tunnels?"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "COMBAT",
+   "name": "Sub-Surface Wars",
+   "payoff_hook": "BURROW WARS",
+   "short_hook": "Territorial battles settle with brutal strikes",
+   "fact": "Fights are ritualized to avoid fatal damage",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Territorial combat between mantis shrimp is rarely a fight to the death."
+    ],
+    [
+     "When a rival intrudes on a burrow, defensive displays begin immediately."
+    ],
+    [
+     "They flare their brightly colored appendages to signal maximum body size."
+    ],
+    [
+     "If warnings fail, they use the blunt side of their clubs for ritualized shoving."
+    ],
+    [
+     "Full-power strikes are reserved for armored prey or desperate defense."
+    ],
+    [
+     "Marine biologists observed that mutual destruction benefits neither animal."
+    ],
+    [
+     "Fights end when the weaker combatant retreats backward into open water."
+    ],
+    [
+     "Winners maintain elaborate burrows tunneled deep into solid coral heads."
+    ],
+    [
+     "These underwater fortresses protect them from passing reef sharks and octopuses."
+    ],
+    [
+     "Inside the burrow, complex mating rituals take place during specific moon phases."
+    ],
+    [
+     "Monogamous pairs often stay together in the same den for twenty years."
+    ],
+    [
+     "They share hunting duties and defend their shared territory cooperatively."
+    ],
+    [
+     "This level of social coordination shocks researchers studying marine invertebrates."
+    ],
+    [
+     "Their hidden intelligence runs much deeper than simple reflex actions."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "BRAIN",
+   "name": "Neural Processing",
+   "payoff_hook": "PARALLEL EYES",
+   "short_hook": "Tiny brain processes alien visual data",
+   "fact": "Central brain coordinates independent eye movements",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Neural architecture in mantis shrimp defies standard arthropod brain models."
+    ],
+    [
+     "Their optic lobes are proportionally massive compared to the central brain."
+    ],
+    [
+     "Visual data preprocessing happens inside the eye stalks before reaching neurons."
+    ],
+    [
+     "This distributed computing prevents sensory overload from high-speed environments."
+    ],
+    [
+     "Try this right now. Close one eye and try to track a fast-moving object across the room."
+    ],
+    [
+     "Notice how your depth perception stutters and tracking feels somewhat sluggish."
+    ],
+    [
+     "Your brain struggles to calculate motion vectors with limited binocular input."
+    ],
+    [
+     "Now imagine doing that with two independent eyes scanning separate directions."
+    ],
+    [
+     "Mantis shrimp compute complex trajectories instantly without pausing movement."
+    ],
+    [
+     "Roboticists use this exact biological wiring to program autonomous drones."
+    ],
+    [
+     "Fast obstacle avoidance relies on decentralized optical processing algorithms."
+    ],
+    [
+     "Evolution packed supercomputer efficiency into a creature smaller than your palm."
+    ],
+    [
+     "Yet their reign over the reef faces a growing modern threat."
+    ],
+    [
+     "Human industrial activity alters ocean chemistry faster than armor can adapt."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "FUTURE",
+   "name": "Ocean Acidification",
+   "payoff_hook": "MELTING SHELLS",
+   "short_hook": "Acidic oceans threaten crustacean armor integrity",
+   "fact": "Lower pH reduces calcium carbonate precipitation",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Ocean acidification poses a silent danger to all calcifying marine life."
+    ],
+    [
+     "Carbon emissions lower seawater pH across tropical reef ecosystems."
+    ],
+    [
+     "Lower carbonate ion availability makes mineralizing new shells extremely difficult."
+    ],
+    [
+     "Without dense calcium carbonate, dactyl clubs lose their structural rigidity."
+    ],
+    [
+     "Laboratory stress tests show softened armor shatters during high-speed strikes."
+    ],
+    [
+     "A mantis shrimp without its punch becomes vulnerable to every reef predator."
+    ],
+    [
+     "Conservation biologists monitor these populations as early warning indicators."
+    ],
+    [
+     "Understanding their unique physics helps us protect fragile coastal habitats."
+    ],
+    [
+     "Nature engineered a masterclass in extreme mechanics and optical design."
+    ],
+    [
+     "From boiling water with a punch to seeing alien color spectrums."
+    ],
+    [
+     "This four-inch hunter proves evolution knows no bounds of imagination."
+    ],
+    [
+     "The ocean still holds ancient secrets that eclipse even modern engineering."
+    ],
+    [
+     "What other prehistoric mysteries are waiting beneath the crashing waves?"
+    ],
+    [
+     "The next discovery is far older than trees and orbits in plain sight."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "Physics and biology collide where the wildest ocean mysteries begin."
+    ],
+    [
+     "Next, we crack open Why Sharks Are Older Than Trees (And Saturn's Rings) — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
