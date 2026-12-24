@@ -58,5 +58,15 @@
   "asset_id": 934586868,
   "size_mb": 92.4,
   "created_at": "2026-12-24T13:08:22Z"
+ },
+ {
+  "episode": 13,
+  "slug": "submarine-mariana-trench",
+  "title": "Inside the Deepest Trench on Earth",
+  "ep_dir": "episodes/ep13-submarine-mariana-trench",
+  "asset": "ep13-submarine-mariana-trench.tar.gz",
+  "asset_id": 934737311,
+  "size_mb": 136.1,
+  "created_at": "2026-12-24T13:40:41Z"
  }
 ]

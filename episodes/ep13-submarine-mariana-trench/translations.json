@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Dentro de la fosa más profunda de la Tierra",
+  "intro": "Deja caer un cubo de acero en la Fosa de las Marianas y míralo aplastarse al instante.",
+  "chapters": [
+   "El peso del océano",
+   "La esfera de titanio",
+   "Flotabilidad de espuma sintáctica",
+   "El pez babosa gelatinoso",
+   "La física de una implosión",
+   "Ondas sonoras en la fosa",
+   "Subducción de agua hacia el manto",
+   "Exploración futura del abismo",
+   "Conclusión",
+   "¿Qué misterio abriremos después?"
+  ]
+ },
+ "pt": {
+  "title": "Por Dentro da Fossa Mais Profunda da Terra",
+  "intro": "Solte um cubo de aço na Fossa das Marianas e veja-o amassar instantaneamente.",
+  "chapters": [
+   "O peso do oceano",
+   "A esfera de titânio",
+   "Flutuabilidade de espuma sintática",
+   "O peixe-caracol gelatinoso",
+   "A física de uma implosão",
+   "Ondas sonoras na fossa",
+   "Subducção de água para o manto",
+   "Exploração futura do abismo",
+   "Conclusão",
+   "Qual mistério vamos desvendar a seguir?"
+  ]
+ },
+ "hi": {
+  "title": "धरती की सबसे गहरी खाई के अंदर",
+  "intro": "मेरियाना ट्रेंच में एक स्टील का ब्लॉक गिराकर देखें कि वह कैसे पिचक जाता है।",
+  "chapters": [
+   "महासागर का वजन",
+   "टाइटेनियम गोला",
+   "सिंक्टेक्टिक फोम उछाल",
+   "जिलेटिनस स्नेलफ़िश",
+   "विस्फोट की भौतिकी",
+   "खाई में ध्वनि तरंगें",
+   "मेंटल में पानी का समाहित होना",
+   "अगाध समुद्र की भविष्य की खोज",
+   "निष्कर्ष",
+   "अगला रहस्य कौन सा होगा?"
+  ]
+ },
+ "fr": {
+  "title": "À l'intérieur de la fosse la plus profonde de la Terre",
+  "intro": "Lâchez un cube en acier dans la fosse des Mariannes et observez-le s'aplatir instantanément.",
+  "chapters": [
+   "Le poids de l'océan",
+   "La sphère en titane",
+   "Flottabilité en mousse syntactique",
+   "Le limace de mer gélatineux",
+   "La physique d'une implosion",
+   "Ondes sonores dans la fosse",
+   "Subduction de l'eau dans le manteau",
+   "Exploration future des abysses",
+   "Conclusion",
+   "Quel mystère allons-nous explorer ensuite ?"
+  ]
+ },
+ "de": {
+  "title": "Im tiefsten Graben der Erde",
+  "intro": "Lass einen Stahlwürfel in den Marianengraben fallen und beobachte, wie er sich augenblicklich verformt.",
+  "chapters": [
+   "Das Gewicht des Ozeans",
+   "Die Titan-Kugel",
+   "Syntaktischer Schaumauftrieb",
+   "Der gelatinöse Scheibebauch",
+   "Die Physik einer Implosion",
+   "Schallwellen im Graben",
+   "Wassersubduktion in den Mantel",
+   "Zukünftige Erforschung der Tiefsee",
+   "Abschluss",
+   "Welches Geheimnis lüften wir als Nächstes?"
+  ]
+ }
+}

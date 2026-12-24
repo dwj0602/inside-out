@@ -1,0 +1,490 @@
+{
+ "episode": 13,
+ "slug": "submarine-mariana-trench",
+ "topic": "What Happens to a Submarine at the Bottom of the Mariana Trench?",
+ "title": "Inside the Deepest Trench on Earth",
+ "short_kicker": "1,086 ATM CRUSH",
+ "next_topic": "Why Crows Remember Your Face for 17 Years",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c7",
+   6.0
+  ],
+  "word": "1,086 ATM CRUSH",
+  "left_label": "PRESSURE",
+  "right_label": "MANTLE"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "Drop a solid steel cube into the Mariana Trench and watch it flatten like paper."
+    ],
+    [
+     "An ordinary submarine down here would implode in zero point three seconds."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "PRESSURE",
+   "name": "The Weight of the Ocean",
+   "payoff_hook": "1,086 ATM CRUSH",
+   "short_hook": "Why submarines implode instantly down here",
+   "fact": "Pressure at 11,000 meters equals 8 tons per square inch.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Atmospheric pressure at sea level feels like carrying a light winter jacket."
+    ],
+    [
+     "Descend eleven kilometers down into the abyss and that feeling changes violently."
+    ],
+    [
+     "Water stacks up behind you until it reaches one thousand and eighty-six atmospheres."
+    ],
+    [
+     "Every single square inch of your hull fights eight tons of crushing force."
+    ],
+    [
+     "That is equivalent to an elephant standing on your thumb, repeated endlessly."
+    ],
+    [
+     "Standard metals surrender instantly under this unimaginable weight of the Pacific Ocean."
+    ],
+    [
+     "Navies learned early that submarines are essentially floating tin cans waiting to fail."
+    ],
+    [
+     "To conquer this depth, engineers had to throw away standard naval architecture books."
+    ],
+    [
+     "They needed a geometry that distributes stress evenly across every single atomic bond."
+    ],
+    [
+     "Nature already solved this problem millions of years ago in the deep sea."
+    ],
+    [
+     "But human submersibles required an entirely different alloy forged in extreme laboratories."
+    ],
+    [
+     "The very first piece of the puzzle is a spherical titanium sanctuary."
+    ],
+    [
+     "Let us look inside the titanium crew sphere to see how physics is cheated."
+    ],
+    [
+     "But the metal alone would still sink like a stone without chemical wizardry."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "TITANIUM",
+   "name": "The Titanium Sphere",
+   "payoff_hook": "FORGED IN FIRE",
+   "short_hook": "How titanium spheres conquer the abyss",
+   "fact": "Titanium alloy Grade 5 retains strength at extreme underwater pressures.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "The titanium crew sphere acts as the ultimate shield against the crushing void."
+    ],
+    [
+     "Engineers forge two massive hemispheres and weld them together with absolute precision."
+    ],
+    [
+     "Titanium offers an incredible strength-to-weight ratio that steel simply cannot match."
+    ],
+    [
+     "Under severe load, the metal compresses uniformly without developing sudden fracture lines."
+    ],
+    [
+     "Inside this tiny capsule, human pilots sit shoulder-to-shoulder in complete darkness."
+    ],
+    [
+     "The walls are nearly nine inches thick to absorb the relentless inward push."
+    ],
+    [
+     "Port holes must be made from solid crystal quartz shaped like truncated cones."
+    ],
+    [
+     "As external pressure increases, it pushes the quartz tighter into its titanium seat."
+    ],
+    [
+     "It is a brilliant mechanical trap where the ocean seals its own window."
+    ],
+    [
+     "Without this clever design, the glass would pop inward like a champagne cork."
+    ],
+    [
+     "Yet even with thick titanium walls, gravity pulls the craft down too fast."
+    ],
+    [
+     "Controlling your descent requires material science that defies ordinary chemistry."
+    ],
+    [
+     "That brings us to syntactic foam, a substance lighter than water yet tough."
+    ],
+    [
+     "Wait until you see what happens when syntactic foam meets the trench floor."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "FOAM",
+   "name": "Syntactic Foam Buoyancy",
+   "payoff_hook": "MILLIONS OF SPHERES",
+   "short_hook": "The secret foam keeping submersibles afloat",
+   "fact": "Syntactic foam is 60% glass micro-balloons suspended in epoxy resin.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Syntactic foam lines the exterior of deep-diving submersibles to provide vital buoyancy."
+    ],
+    [
+     "Traditional ballast tanks filled with air would crush into microscopic dust particles."
+    ],
+    [
+     "Instead, manufacturers mix millions of microscopic glass spheres into tough epoxy resin."
+    ],
+    [
+     "Each tiny bubble contains a partial vacuum locked inside rigid structural walls."
+    ],
+    [
+     "The foam is so light that large blocks easily float on top of swimming pools."
+    ],
+    [
+     "Yet it withstands thousands of pounds of pressure without losing its shape."
+    ],
+    [
+     "Air inside would compress, but the rigid vacuum chambers refuse to collapse."
+    ],
+    [
+     "This ingenious composite material makes up over half the volume of the vehicle."
+    ],
+    [
+     "Without it, ascending back to the surface would require an impossible amount of fuel."
+    ],
+    [
+     "Every block is painstakingly tested in hyperbaric chambers before ever touching seawater."
+    ],
+    [
+     "It is a silent guardian working on the outer hull of every modern explorer."
+    ],
+    [
+     "But surviving the physical crush is only half of the extreme deep-sea battle."
+    ],
+    [
+     "Down in the pitch black silt, bizarre living creatures ignore the pressure entirely."
+    ],
+    [
+     "Let us inspect the gelatinous snailfish that calls this freezing wasteland home."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "SNAILFISH",
+   "name": "The Gelatinous Snailfish",
+   "payoff_hook": "BONELESS SURVIVORS",
+   "short_hook": "How gelatinous fish survive eight thousand meters down",
+   "fact": "Mariana snailfish have soft bones and cellular TMAO to prevent protein collapse.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The Mariana snailfish drifts effortlessly along the ocean floor at eight thousand meters."
+    ],
+    [
+     "It possesses no hard scales, no heavy skeleton, and almost no aggressive muscles."
+    ],
+    [
+     "Instead, its body is composed of loose, translucent, jelly-like biological tissue."
+    ],
+    [
+     "Water pressure passes straight through its gelatinous cells without crushing internal organs."
+    ],
+    [
+     "Its bones are soft and flexible, more like cartilage than rigid mammal bone."
+    ],
+    [
+     "Chemicals inside its cells called TMAO lock water molecules onto protein chains."
+    ],
+    [
+     "Without TMAO, intense pressure would twist proteins into useless folded knots."
+    ],
+    [
+     "This natural antifreeze allows the snailfish to hunt small amphipods in freezing dark."
+    ],
+    [
+     "It swims with a lazy tadpole wiggle that expends very little precious energy."
+    ],
+    [
+     "Evolution shaped this creature into a masterclass of deep-sea biological design."
+    ],
+    [
+     "We are now entering the second half of our descent into the abyss."
+    ],
+    [
+     "The stakes rise as we investigate what happens when mechanical systems malfunction."
+    ],
+    [
+     "Because down here, a single hydraulic leak spells absolute disaster for the crew."
+    ],
+    [
+     "Watch closely as we test the absolute limits of safety protocols in the trench."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "IMPLOSION",
+   "name": "The Physics of an Implosion",
+   "payoff_hook": "ZERO POINT THREE",
+   "short_hook": "What really happens during a deep-sea implosion",
+   "fact": "A structural breach at full depth triggers a shockwave in milliseconds.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "An underwater implosion happens with terrifying speed when a hull breaches."
+    ],
+    [
+     "External water rushes inward at speeds exceeding two thousand miles per hour."
+    ],
+    [
+     "Air inside the capsule compresses so violently that it instantly generates white-hot heat."
+    ],
+    [
+     "Temperatures inside the vessel spike to match the surface of the sun briefly."
+    ],
+    [
+     "The entire catastrophe concludes in less than one third of a millisecond."
+    ],
+    [
+     "Human nerves transmit signals too slowly to even register the sudden pain."
+    ],
+    [
+     "It is a stark reminder of the unforgiving environment resting beneath the waves."
+    ],
+    [
+     "Every bolt, weld, and sensor must operate with absolute flawless precision."
+    ],
+    [
+     "Engineers over-engineer every safety margin by a factor of three or four."
+    ],
+    [
+     "That is why only a handful of manned submersibles have ever touched the bottom."
+    ],
+    [
+     "The technological hurdles are monumental and require decades of specialized research."
+    ],
+    [
+     "Yet human curiosity always pushes past the boundaries of what seems possible."
+    ],
+    [
+     "Next, we examine the strange acoustic landscape found at the deepest point."
+    ],
+    [
+     "Because sound travels in mysterious ways through heavy compressed water columns."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "SOUND",
+   "name": "Sound Waves in the Trench",
+   "payoff_hook": "FOUR TIMES FASTER",
+   "short_hook": "How sound travels differently at extreme depths",
+   "fact": "Sound travels at nearly 1,500 meters per second in cold ocean water.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Deep-sea acoustic waves echo across the trench like whispers in a canyon."
+    ],
+    [
+     "Cold, dense water increases the speed of sound compared to surface conditions."
+    ],
+    [
+     "Submarines rely entirely on sonar because optical light vanishes within meters."
+    ],
+    [
+     "Specialized transducers bounce sound waves off the muddy bottom topography."
+    ],
+    [
+     "These echoes create detailed three-dimensional maps of underwater mountain ranges."
+    ],
+    [
+     "Whales and seismic shifts generate low-frequency rumbles that travel thousands of miles."
+    ],
+    [
+     "The entire trench acts as a natural acoustic lens focusing distant noises."
+    ],
+    [
+     "Engineers must insulate equipment so hull vibrations do not deafen the crew."
+    ],
+    [
+     "Acoustic signatures also reveal geological faults hidden beneath thick layers of silt."
+    ],
+    [
+     "It is a blind world where sound serves as your eyes and ears."
+    ],
+    [
+     "Listening closely to the trench reveals secrets about our planet's tectonic plates."
+    ],
+    [
+     "Plates grind together relentlessly, dragging surface water deep into the Earth's mantle."
+    ],
+    [
+     "That monumental hydrological cycle drives volcanic activity across our entire globe."
+    ],
+    [
+     "Let us uncover where all that swallowed ocean water ultimately ends up."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "MANTLE",
+   "name": "Water Subduction into the Mantle",
+   "payoff_hook": "BILLIONS OF TONS",
+   "short_hook": "Where all the trench water actually goes",
+   "fact": "Subducting plates drag three billion teragrams of water into the mantle.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Tectonic subduction forces ocean water deep into the rocky mantle below."
+    ],
+    [
+     "As the Pacific plate dives under the Mariana plate, it traps water in minerals."
+    ],
+    [
+     "Billions of tons of water hitch a ride downward into extreme subterranean heat."
+    ],
+    [
+     "This trapped moisture alters melting points and fuels volcanic island arcs."
+    ],
+    [
+     "Eventually, volcanic eruptions vent that water back into our atmosphere as steam."
+    ],
+    [
+     "It is a colossal planetary recycling system operating on a multi-million-year scale."
+    ],
+    [
+     "The trench is not just a deep ditch; it is a major tectonic drain."
+    ],
+    [
+     "Geologists measure these hidden water cycles using sensitive seismic sensors."
+    ],
+    [
+     "Every quake tells a story of stone grinding against stone under high pressure."
+    ],
+    [
+     "Understanding this mechanism helps us predict tectonic hazards across the globe."
+    ],
+    [
+     "The sheer scale of Earth's internal plumbing leaves researchers in quiet awe."
+    ],
+    [
+     "We have journeyed from titanium spheres to mantle-deep water cycles."
+    ],
+    [
+     "Yet our planet holds even stranger biological mysteries just waiting to be cracked."
+    ],
+    [
+     "Prepare yourself for a completely different kind of memory masterclass."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "FUTURE",
+   "name": "Future Exploration of the Abyss",
+   "payoff_hook": "FINAL FRONTIER",
+   "short_hook": "The future of crewed deep sea exploration",
+   "fact": "Less than 5% of the deep ocean floor has been mapped with sonar.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Autonomous robotic landers now explore areas where human submersibles cannot go."
+    ],
+    [
+     "Fiber-optic cables stream high-definition video feeds back to research ships."
+    ],
+    [
+     "New ceramic composites promise even lighter hulls for future deep-sea craft."
+    ],
+    [
+     "Researchers discover new bacterial species thriving around hydrothermal vent fields."
+    ],
+    [
+     "Each expedition uncovers molecules that could revolutionize modern pharmacology."
+    ],
+    [
+     "We know less about the deep ocean floor than the surface of Mars."
+    ],
+    [
+     "The abyss remains our planet's final true wilderness waiting for discovery."
+    ],
+    [
+     "Engineering breakthroughs continue to push our descent limits deeper every decade."
+    ],
+    [
+     "As materials improve, our window into the underworld widens significantly."
+    ],
+    [
+     "We stand on the threshold of entirely new oceanographic revelations."
+    ],
+    [
+     "The pressure, the foam, and the snailfish have taught us how life adapts."
+    ],
+    [
+     "Now it is time to turn our attention away from the ocean depths."
+    ],
+    [
+     "Look up at the intelligent eyes watching you from suburban utility wires."
+    ],
+    [
+     "That brings us straight to the brilliant minds of common urban birds."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "The deep sea breaks every rule of physics we thought we knew."
+    ],
+    [
+     "Next, we crack open Why Crows Remember Your Face for 17 Years — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
