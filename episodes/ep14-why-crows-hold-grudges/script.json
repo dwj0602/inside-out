@@ -1,0 +1,468 @@
+{
+ "episode": 14,
+ "slug": "why-crows-hold-grudges",
+ "topic": "Why Crows Remember Your Face for 17 Years",
+ "title": "Why Crows Remember Your Face for 17 Years",
+ "short_kicker": "THE 17 YEAR GRUDGE",
+ "next_topic": "How a Microscopic Bear Survives the Vacuum of Outer Space",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "AVIAN GRUDGES",
+  "left_label": "MASK",
+  "right_label": "FINAL LESSON"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "American crows recognize human faces."
+    ],
+    [
+     "Wear a caveman mask once, and they will hunt you for decades."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "THE MASK EXPERIMENT",
+   "name": "The University of Washington Mask Test",
+   "beat": "xray_reveal",
+   "payoff_hook": "CAVEMAN MASK",
+   "short_hook": "Crows remember your face for decades",
+   "fact": "University of Washington tracked crow grudges for 17 years.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Wild American crows targeted researchers wearing a specific silicone caveman mask across campus."
+    ],
+    [
+     "The scientists walked designated paths wearing terrifying rubber visages to test avian recognition."
+    ],
+    [
+     "Passing birds immediately dive-bombed, screaming hostile mobbing calls at the disguised intruders."
+    ],
+    [
+     "Control masks wearing gentle presidential faces were completely ignored by the exact same flocks."
+    ],
+    [
+     "This meant individual birds encoded specific facial features into their long-term memory banks."
+    ],
+    [
+     "Researchers tracked this hostility across generations of unbanded chicks hatched years later."
+    ],
+    [
+     "Parents actively taught their naive offspring who the enemy was without direct contact."
+    ],
+    [
+     "Young birds learned the dangerous face purely through generational vocal transmission."
+    ],
+    [
+     "By year seventeen, the original mask wearers were still assaulted by adult crows."
+    ],
+    [
+     "Most of the attacking birds had not even been alive during the initial tagging experiment."
+    ],
+    [
+     "How do simple bird brains pass complex facial profiles down through time?"
+    ],
+    [
+     "The answer lies deep inside an astonishing structure called the avian nidopallium."
+    ],
+    [
+     "But the real secret required mapping their neural architecture under extreme magnification."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "AVIAN BRAIN MAPPING",
+   "name": "The Primate Prefrontal Cortex Match",
+   "payoff_hook": "BIRD BRAIN MYTH",
+   "short_hook": "Birds have primate-like thinking power",
+   "fact": "Avian nidopallium matches primate prefrontal cortex function.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Avian brains were long dismissed as primitive reflex centers lacking complex thought capacity."
+    ],
+    [
+     "Neurological scans shattered this assumption by revealing astonishing density inside the forebrain."
+    ],
+    [
+     "The nidopallium caudolaterale functions almost identically to our own human prefrontal cortex."
+    ],
+    [
+     "Neurons pack tightly together in numbers rivaling small primate brains in sheer density."
+    ],
+    [
+     "Electrical impulses fire across these synapses at blistering speeds during facial recognition."
+    ],
+    [
+     "This lets crows process complex social hierarchies, tools, and abstract visual memories."
+    ],
+    [
+     "When you walk past a corvid, your facial geometry maps instantly onto their neural grid."
+    ],
+    [
+     "They analyze eye spacing, jaw structure, and gait with ruthless scientific precision."
+    ],
+    [
+     "Your unique signature is cataloged and stored for potential future retaliation."
+    ],
+    [
+     "Evolution built a supercomputer inside a skull weighing less than a single grape."
+    ],
+    [
+     "Yet storing a grudge for seventeen years demands more than just a powerful memory."
+    ],
+    [
+     "It requires an intricate social network to broadcast your identity to the entire flock."
+    ],
+    [
+     "And the transmission mechanism is far more sophisticated than simple bird calls."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "TEACHING THE FLOCK",
+   "name": "Generational Grudge Transmission",
+   "payoff_hook": "MOBBING CHATTER",
+   "short_hook": "Crows teach their babies your face",
+   "fact": "Juvenile crows learn dangerous faces via acoustic mobbing calls.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Generational grudges spread through acoustic communication networks in urban parks."
+    ],
+    [
+     "When an enemy approaches, adult crows unleash a harsh, stuttering alarm chatter."
+    ],
+    [
+     "Juvenile birds freeze instantly, locking their eyes onto the designated target's face."
+    ],
+    [
+     "A specific frequency modulation embeds the target's visual profile into young minds."
+    ],
+    [
+     "Brain activity spikes in the juvenile nidopallium as the threat image solidifies."
+    ],
+    [
+     "Even months later, seeing the same silhouette triggers an immediate defensive swarm."
+    ],
+    [
+     "Entire neighborhoods become hostile territory for anyone wearing the forbidden mask."
+    ],
+    [
+     "Crows pass these cultural traditions down across decades of continuous urban living."
+    ],
+    [
+     "Older mentors die off, but the institutional memory remains completely intact."
+    ],
+    [
+     "New chicks inherit the blacklist before they even learn how to hunt for food."
+    ],
+    [
+     "This cultural transmission mirrors human oral history passed down through centuries."
+    ],
+    [
+     "It begs a fascinating question about how much detail animals retain in the wild."
+    ],
+    [
+     "Can you test your own facial recognition against a crow's memory right now?"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "MEMORY EXPERIMENT",
+   "name": "The Human Facial Blindness Contrast",
+   "beat": "brain_trick",
+   "payoff_hook": "TRY IT NOW",
+   "short_hook": "Test your facial memory right now",
+   "fact": "Humans struggle to recognize inverted faces upside down.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Try it right now with a simple psychological test of your own memory."
+    ],
+    [
+     "Look at an upside-down photograph of a familiar face for three seconds."
+    ],
+    [
+     "Notice how difficult it is to spot distorted eyes or altered mouths."
+    ],
+    [
+     "Your brain relies heavily on holistic processing that completely fails when inverted."
+    ],
+    [
+     "Crows suffer from no such neurological limitation when scanning human targets."
+    ],
+    [
+     "They process individual facial features independently without needing upright orientation."
+    ],
+    [
+     "Wear a disguise, change your jacket, or wear a hat, and they still know."
+    ],
+    [
+     "Their eyes perceive ultraviolet light spectrums invisible to normal human sight."
+    ],
+    [
+     "This lets them pick up subtle pigment variations in human skin and hair."
+    ],
+    [
+     "You cannot hide behind sunglasses or fake beards from a seasoned crow."
+    ],
+    [
+     "The stakes for human trespassers escalate rapidly once a mobbing event starts."
+    ],
+    [
+     "Because once marked, you become a permanent target across multiple city blocks."
+    ],
+    [
+     "And the territorial boundaries they establish will shock any urban commuter."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "URBAN TERRITORIES",
+   "name": "Mapping the Enemy Perimeter",
+   "payoff_hook": "MARKED TERRITORY",
+   "short_hook": "Crows map your daily walking route",
+   "fact": "Urban crow territories span multiple city blocks with precision.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Urban crow territories span exact geographic boundaries mapped out across city streets."
+    ],
+    [
+     "Flocks divide urban parks and university quads into strict, patrolled sectors."
+    ],
+    [
+     "Step across an invisible line, and sentinel birds sound the immediate alert."
+    ],
+    [
+     "Within seconds, reinforcements converge from nearby rooftops and power lines."
+    ],
+    [
+     "They trail your footsteps for blocks, screaming warnings to every bird in sight."
+    ],
+    [
+     "Pedestrians walking the same route daily experience coordinated harassment campaigns."
+    ],
+    [
+     "Some unlucky professors reported being dive-bombed for years along identical commutes."
+    ],
+    [
+     "Attempts to apologize or offer food offerings are met with extreme suspicion."
+    ],
+    [
+     "Crows remember kindness too, but their negative bias runs extraordinarily deep."
+    ],
+    [
+     "Survival in human-dominated landscapes requires absolute vigilance against potential threats."
+    ],
+    [
+     "Trust is easily broken, but hostility becomes an enduring generational legacy."
+    ],
+    [
+     "This hyper-awareness hints at a much darker evolutionary adaptation in corvids."
+    ],
+    [
+     "Because avian intelligence is evolving far faster than scientists previously imagined."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "EVOLUTIONARY SUPREMACY",
+   "name": "Why Corvids Outsmart Primates",
+   "payoff_hook": "AVIAN DOMINANCE",
+   "short_hook": "Why crows outsmart most primates",
+   "fact": "Corvid brain-to-body ratios match chimpanzee intelligence levels.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Corvid brain-to-body mass ratios rival those found in chimpanzees and dolphins."
+    ],
+    [
+     "Their neurons pack together with extreme density using microscopic synaptic wiring."
+    ],
+    [
+     "This compact architecture maximizes processing power without weighing down flight mechanics."
+    ],
+    [
+     "While primates needed massive skulls, birds engineered a high-speed neural network."
+    ],
+    [
+     "Problem-solving tests show crows using multi-step tools with absolute ease."
+    ],
+    [
+     "They bend wire into hooks to retrieve floating food from deep vertical tubes."
+    ],
+    [
+     "They drop hard nuts into busy intersections so cars crack open the shells."
+    ],
+    [
+     "Then they wait patiently for traffic lights to stop before collecting the meat."
+    ],
+    [
+     "Their grasp of displacement physics matches human children of seven years."
+    ],
+    [
+     "Combining this raw intelligence with facial memory creates an apex urban survivor."
+    ],
+    [
+     "They outwit pest control officers, cats, and hawks with casual indifference."
+    ],
+    [
+     "Yet their obsession with human faces remains their most unsettling adaptation."
+    ],
+    [
+     "What happens when thousands of urban crows share a single human profile?"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "GLOBAL NETWORKS",
+   "name": "The Worldwide Crow Database",
+   "payoff_hook": "GLOBAL NETWORK",
+   "short_hook": "Crows share enemy faces across cities",
+   "fact": "Flocks share enemy face data across migrating regional populations.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Worldwide crow networks exchange threat data across migrating regional populations."
+    ],
+    [
+     "Flocks gather at massive communal roosts numbering in the tens of thousands."
+    ],
+    [
+     "As dusk falls over city skylines, information flows freely between separate families."
+    ],
+    [
+     "Vocalizations transmit descriptions of dangerous humans across vast distances."
+    ],
+    [
+     "A researcher marked in Seattle might trigger hostility in Portland months later."
+    ],
+    [
+     "The facial database updates continuously as birds travel along seasonal flyways."
+    ],
+    [
+     "No human offender escapes the collective memory of the global corvid network."
+    ],
+    [
+     "Anonymity ceases to exist the moment you cross paths with a sentinel."
+    ],
+    [
+     "Scientists studying these patterns realized they were tracking an avian internet."
+    ],
+    [
+     "Information travels faster between roosts than modern digital communication grids."
+    ],
+    [
+     "This shared consciousness explains why local apologies never solve the problem."
+    ],
+    [
+     "The flock operates as a singular organism with millions of watchful eyes."
+    ],
+    [
+     "And the implications for human-animal interactions rewrite our place in nature."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "THE FINAL LESSON",
+   "name": "Living With the Watchers",
+   "payoff_hook": "THEY ARE WATCHING",
+   "short_hook": "Remember this before crossing a crow",
+   "fact": "Crows continue watching human behavior from urban rooftops daily.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Living alongside crows means accepting that you are constantly being evaluated."
+    ],
+    [
+     "Every glance, gesture, and footprint registers in their hyper-dense brains."
+    ],
+    [
+     "The mask experiment proved our actions leave permanent scars in avian memory."
+    ],
+    [
+     "Seventeen years of hostility stems from a single moment of perceived threat."
+    ],
+    [
+     "Generations rise and fall, but the grudge persists across the urban landscape."
+    ],
+    [
+     "Next time you cross paths with a corvid perched on a streetlamp..."
+    ],
+    [
+     "Remember that it might be cataloging your facial structure for future generations."
+    ],
+    [
+     "They do not forget, they do not forgive, and they definitely talk to their kids."
+    ],
+    [
+     "Human civilization built concrete jungles, but crows mapped every face inside them."
+    ],
+    [
+     "We share our cities with feathered historians holding unbreakable grudges."
+    ],
+    [
+     "Treat them with respect, or prepare to be hunted for the rest of your days."
+    ],
+    [
+     "Because down in the microscopic realm, survival takes an even stranger turn."
+    ],
+    [
+     "Where an indestructible creature laughs at the vacuum of outer space."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "Crows never forget a face, but some animals survive the vacuum of space."
+    ],
+    [
+     "Next, we crack open How a Microscopic Bear Survives the Vacuum of Outer Space — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
