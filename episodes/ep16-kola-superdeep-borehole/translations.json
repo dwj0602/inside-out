@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué los humanos dejaron de excavar a 12,2 km de profundidad",
+  "intro": "Perforamos más allá de la corteza. Luego la roca comenzó a fluir como plástico caliente.",
+  "chapters": [
+   "Gancho",
+   "El agujero más profundo",
+   "El flujo a 180 °C",
+   "Agua subcortical imposible",
+   "El límite mecánico",
+   "Las 3.950 millas restantes",
+   "El límite de doscientos grados",
+   "Microbios en el vacío",
+   "La puerta sellada",
+   "¿Qué misterio resolvemos ahora?"
+  ]
+ },
+ "pt": {
+  "title": "Por que os humanos pararam de cavar a 12,2 km de profundidade",
+  "intro": "Perfuramos além da crosta. Então a rocha começou a fluir como plástico quente.",
+  "chapters": [
+   "Gancho",
+   "O buraco mais fundo",
+   "O fluxo a 180°C",
+   "Água subcrostal impossível",
+   "O limite mecânico",
+   "As 3.950 milhas restantes",
+   "O limite de duzentos graus",
+   "Micróbios no vazio",
+   "O portão selado",
+   "Qual mistério desvendamos a seguir?"
+  ]
+ },
+ "hi": {
+  "title": "मनुष्यों ने 7.6 मील की गहराई पर खुदाई क्यों बंद कर दी",
+  "intro": "हमने भूपर्पटी से आगे छेद किया। फिर चट्टान गर्म प्लास्टिक की तरह बहने लगी।",
+  "chapters": [
+   "हुक",
+   "सबसे गहरा छेद",
+   "180°C प्रवाह",
+   "असंभव उप-पर्पटीय पानी",
+   "यांत्रिक सीमा",
+   "बाकी 3,950 मील",
+   "दो सौ डिग्री की सीमा",
+   "शून्यता में रोगाणु",
+   "सील किया हुआ द्वार",
+   "अगला रहस्य क्या खोलें?"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi les humains ont arrêté de creuser à 12,2 km de profondeur",
+  "intro": "Nous avons traversé la croûte. Puis la roche s'est mise à couler comme du plastique chaud.",
+  "chapters": [
+   "Accroche",
+   "Le trou le plus profond",
+   "Le flux à 180°C",
+   "Eau sous-crustale impossible",
+   "La limite mécanique",
+   "Les 3 950 miles restants",
+   "La limite des deux cents degrés",
+   "Microbes dans le vide",
+   "La porte scellée",
+   "Quel mystère ouvrir ensuite ?"
+  ]
+ },
+ "de": {
+  "title": "Warum Menschen in 12,2 km Tiefe aufhörten zu graben",
+  "intro": "Wir bohrten durch die Kruste. Dann begann das Gestein wie heißes Plastik zu fließen.",
+  "chapters": [
+   "Einstieg",
+   "Das tiefste Loch",
+   "Der 180°C-Fluss",
+   "Unmögliches Krustenwasser",
+   "Die mechanische Grenze",
+   "Die verbleibenden 3.950 Meilen",
+   "Das Zweihundert-Grad-Limit",
+   "Mikroben in der Leere",
+   "Das versiegelte Tor",
+   "Welches Geheimnis als nächstes?"
+  ]
+ }
+}

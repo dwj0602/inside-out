@@ -1,0 +1,517 @@
+{
+ "episode": 16,
+ "slug": "kola-superdeep-borehole",
+ "topic": "Why Humans Stopped Digging at 7.6 Miles Down",
+ "title": "Why Humans Stopped Digging at 7.6 Miles Down",
+ "short_kicker": "7.6 MILES DEEP",
+ "next_topic": "The Tiny Ocean Creature Louder Than a Jet Engine",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "7.6 MILES DOWN",
+  "left_label": "KOLA",
+  "right_label": "FINAL"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "We drilled past the crust."
+    ],
+    [
+     "Then the rock started flowing like hot plastic."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "KOLA BOREHOLE",
+   "name": "The Deepest Hole",
+   "payoff_hook": "DEEPEST HOLE ON EARTH",
+   "short_hook": "Why humans stopped digging underground",
+   "fact": "Kola reached 12,262 meters depth.",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The Kola Superdeep Borehole is our deepest plunge into the planet."
+    ],
+    [
+     "In nineteen-seventy, Soviet engineers started drilling on the Kola Peninsula."
+    ],
+    [
+     "They wanted to punch straight through the continental crust."
+    ],
+    [
+     "Bright animated depth meters spin upward as the drill bit descends."
+    ],
+    [
+     "A 2D rigged derrick towers over a desolate frozen landscape."
+    ],
+    [
+     "For decades, the massive drill bit chewed through ancient granite."
+    ],
+    [
+     "Kilometer by kilometer, the core samples revealed unexpected secrets."
+    ],
+    [
+     "Geologists expected granite to stay brittle all the way down."
+    ],
+    [
+     "Instead, the deep earth behaved with terrifying alien physics."
+    ],
+    [
+     "Temperatures climbed far higher than any computer model predicted."
+    ],
+    [
+     "At twelve kilometers, the rock was baking at one hundred eighty degrees Celsius."
+    ],
+    [
+     "Solid stone lost its structural rigidity and refused to stay open."
+    ],
+    [
+     "Drill strings twisted off and snapped like dry twigs in a vise."
+    ],
+    [
+     "The deepest hole on Earth was fighting back with plastic rock."
+    ],
+    [
+     "But subterranean heat was only half of the nightmare waiting below."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "PLASTIC ROCK",
+   "name": "The 180C Flow",
+   "payoff_hook": "180C PLASTIC ROCK",
+   "short_hook": "When solid stone flows like paste",
+   "fact": "Rock behaves like plastic under extreme heat.",
+   "fact_at": 4,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The 180-degree thermal barrier turned solid granite into toothpaste."
+    ],
+    [
+     "An animated X-ray cross-section shows crystal lattices sliding apart."
+    ],
+    [
+     "Under immense lithostatic pressure, high heat changes everything."
+    ],
+    [
+     "Granite stopped fracturing and started creeping inward like warm plastic."
+    ],
+    [
+     "Whenever engineers pulled the drill out, the hole squeezed shut."
+    ],
+    [
+     "It was like trying to drill a hole through a giant tube of caulk."
+    ],
+    [
+     "Metal drill bits melted and warped in the punishing thermal crucible."
+    ],
+    [
+     "Cooling systems failed under thousands of atmospheres of pressure."
+    ],
+    [
+     "Physics textbooks had completely misjudged deep crustal mechanics."
+    ],
+    [
+     "The earth's lower crust is a churning zone of semi-fluid stress."
+    ],
+    [
+     "No machine humanity built could withstand those crushing thermal loads."
+    ],
+    [
+     "Every rotation of the bit generated friction that added fatal heat."
+    ],
+    [
+     "The project hit a wall made of its own impossible environment."
+    ],
+    [
+     "Yet the weirdest discovery was not the heat or the flowing rock."
+    ],
+    [
+     "Deep underground, the dry desert stone was absolutely soaked with water."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DEEP WATER",
+   "name": "Impossible Subcrustal Water",
+   "payoff_hook": "IMPOSSIBLE DEEP WATER",
+   "short_hook": "How did water get miles deep",
+   "fact": "Water was found trapped inside crystalline rock.",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "Unexpected deep-crust water shocked every geochemist on the team."
+    ],
+    [
+     "A 2D cutaway diagram illustrates hydrogen atoms locked inside minerals."
+    ],
+    [
+     "At seven miles down, geologists found water boiling out of the core."
+    ],
+    [
+     "This was not an underground lake or a flowing subterranean river."
+    ],
+    [
+     "It was chemically bound moisture squeezed right out of the crystals."
+    ],
+    [
+     "Extreme pressure had forced water molecules deep into the mineral lattice."
+    ],
+    [
+     "When the drill released the pressure, the water rushed outward."
+    ],
+    [
+     "It carried dissolved gases like helium, nitrogen, and carbon dioxide."
+    ],
+    [
+     "The samples fizzed and bubbled like warm soda straight from the earth."
+    ],
+    [
+     "Standard hydrological models said water could not exist this deep."
+    ],
+    [
+     "The crushing weight of the crust should have sealed every pore shut."
+    ],
+    [
+     "Instead, superheated fluids circulated through microscopic fractures."
+    ],
+    [
+     "This hidden subterranean plumbing reshaped how we view our planet."
+    ],
+    [
+     "It proved the deep earth is far more dynamic than we imagined."
+    ],
+    [
+     "And then, the drills hit something even stranger in the silence."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DRILL PHYSICS",
+   "name": "The Mechanical Limit",
+   "payoff_hook": "THE DRILL BIT LIMIT",
+   "short_hook": "Why steel drills snap in half",
+   "fact": "Drill strings stretch over seven miles long.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Drill-bit physics imposed a brutal ceiling on human ambition."
+    ],
+    [
+     "An animated 2D tension meter flashes red at the surface rig."
+    ],
+    [
+     "A seven-mile steel pipe does not spin like a rigid rod."
+    ],
+    [
+     "The top rotates clockwise while the bottom twists counter-clockwise."
+    ],
+    [
+     "Torsional stress builds up until the steel suddenly shears in half."
+    ],
+    [
+     "Retrieving a broken drill bit miles underground took weeks of labor."
+    ],
+    [
+     "Special mud was pumped down to cool the bit and clear debris."
+    ],
+    [
+     "At extreme depths, the mud boiled away before reaching the bottom."
+    ],
+    [
+     "Lubrication failed completely as lubricants burned into carbon ash."
+    ],
+    [
+     "Every extra meter drilled exponentially increased the risk of failure."
+    ],
+    [
+     "The cost per meter skyrocketed beyond government funding limits."
+    ],
+    [
+     "Soviet budgets dried up just as the engineering hurdles peaked."
+    ],
+    [
+     "The project was abandoned, leaving a rusted cap over the hole."
+    ],
+    [
+     "Today, a tiny metal lid marks the deepest artificial scar on Earth."
+    ],
+    [
+     "But the most staggering reality lies in what we left untouched."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": " UNTOUCHED EARTH",
+   "name": "The 3,950 Miles Left",
+   "payoff_hook": "3,950 MILES UNTOUCHED",
+   "short_hook": "We only scratched the planetary surface",
+   "fact": "Earth's radius is nearly 4,000 miles.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The 3,950 miles still untouched represent our ultimate blind spot."
+    ],
+    [
+     "An animated globe scales down from the crust to the molten core."
+    ],
+    [
+     "Kola feels deep, but it is barely a microscopic needle scratch."
+    ],
+    [
+     "Imagine an apple scaled to the size of planet Earth."
+    ],
+    [
+     "Kola didn't even pierce through the thin, fragile skin."
+    ],
+    [
+     "Beneath the crust sits the massive, churning mantle of the Earth."
+    ],
+    [
+     "Below that lies the swirling liquid iron core generating our magnetic field."
+    ],
+    [
+     "We know more about the surfaces of distant exoplanets than this zone."
+    ],
+    [
+     "Extreme heat, radioactive decay, and crushing pressure bar the way."
+    ],
+    [
+     "No known material can survive the journey to the center of Earth."
+    ],
+    [
+     "We are surface dwellers trapped on a thin rocky raft."
+    ],
+    [
+     "Every volcano and earthquake is a reminder of what simmers below."
+    ],
+    [
+     "The Kola borehole remains a monument to our engineering limits."
+    ],
+    [
+     "It stands as a silent gateway to a world we may never reach."
+    ],
+    [
+     "Because right at the edge of our deepest planetary descent..."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "THERMAL WALL",
+   "name": "The Two Hundred Degree Limit",
+   "payoff_hook": "THE 200C WALL",
+   "short_hook": "The invisible thermal wall stopping us",
+   "fact": "Temperatures at Kola hit 180 degrees Celsius.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The two-hundred-degree thermal wall broke every electronics system."
+    ],
+    [
+     "An animated circuit board fries with glowing red spark effects."
+    ],
+    [
+     "Standard computer chips malfunction above one hundred twenty degrees."
+    ],
+    [
+     "Special titanium sensors lasted only hours in the borehole heat."
+    ],
+    [
+     "Telemetry data stopped transmitting as wires melted inside their insulation."
+    ],
+    [
+     "Blind drilling forced engineers to guess rock conditions ahead."
+    ],
+    [
+     "A single miscalculation risked destroying years of subterranean progress."
+    ],
+    [
+     "Cooling rigs pumped millions of liters of chilled fluid underground."
+    ],
+    [
+     "The heat absorbed from the rock instantly boiled the coolant away."
+    ],
+    [
+     "It was an energy war between surface refrigeration and planetary magma."
+    ],
+    [
+     "The planet's internal furnace easily overpowered our best heat exchangers."
+    ],
+    [
+     "This thermal barrier protects the deep interior from our probing tools."
+    ],
+    [
+     "Until new materials emerge, the deep crust remains entirely off-limits."
+    ],
+    [
+     "The silence of the borehole hides secrets older than human history."
+    ],
+    [
+     "And the deeper we looked, the more ancient mysteries we unlocked."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DEEP MICROBES",
+   "name": "Microbes in the Void",
+   "payoff_hook": "LIFE IN THE VOID",
+   "short_hook": "Microbes surviving miles beneath the ground",
+   "fact": "Fossilized plankton was found 4 miles deep.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Microbes in the void proved life adapts to the most hostile hells."
+    ],
+    [
+     "A stylized 2D microscope zooms into microscopic single-celled organisms."
+    ],
+    [
+     "Deep in the core samples, researchers found twenty-four ancient species."
+    ],
+    [
+     "These single-celled life forms survived four miles beneath the surface."
+    ],
+    [
+     "They had no sunlight, no fresh oxygen, and crushing pressures."
+    ],
+    [
+     "Instead, they fed on chemical reactions in the surrounding mineral rock."
+    ],
+    [
+     "Fossilized plankton discovered there pushed the timeline of life backward."
+    ],
+    [
+     "Life on Earth is far more resilient and stubborn than we thought."
+    ],
+    [
+     "It clings to existence in places physics says should be sterile."
+    ],
+    [
+     "These subterranean ecosystems operate on timescales of geological sluggishness."
+    ],
+    [
+     "They don't need the sun; the radioactive decay of rock feeds them."
+    ],
+    [
+     "Finding biology down there changed our search for alien life elsewhere."
+    ],
+    [
+     "If microbes can thrive in Kola, they can survive inside dead planets."
+    ],
+    [
+     "The abyss is not empty; it is teeming with silent, slow evolution."
+    ],
+    [
+     "Yet our greatest subterranean journey was halted by a wall of heat."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "FINAL DESCENT",
+   "name": "The Sealed Gate",
+   "payoff_hook": "THE SEALED GATE",
+   "short_hook": "What is left inside the deep hole",
+   "fact": "The Kola borehole was permanently welded shut.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The sealed gate at the surface keeps the underworld locked away."
+    ],
+    [
+     "A heavy steel cap is welded over the gaping hole with bright sparks."
+    ],
+    [
+     "The derrick was dismantled, leaving only a rusted concrete plinth."
+    ],
+    [
+     "Wind howls across the Kola Peninsula over the silent monument."
+    ],
+    [
+     "Inside that seven-mile tube, the plastic rock continues to creep."
+    ],
+    [
+     "The immense pressure slowly erases the path humanity carved downward."
+    ],
+    [
+     "Someday, every trace of our deepest descent will be squeezed flat."
+    ],
+    [
+     "The planet heals its wounds by resetting the crustal stone."
+    ],
+    [
+     "We touched the threshold of the deep earth and were pushed back."
+    ],
+    [
+     "The core remains a forbidden zone wrapped in thousand-mile stone."
+    ],
+    [
+     "Our instruments fell silent, but the planetary engine keeps turning."
+    ],
+    [
+     "We learned that our planet guards its interior with absolute fury."
+    ],
+    [
+     "The most profound mysteries of Earth lie just out of our reach."
+    ],
+    [
+     "Waiting quietly beneath the plastic rock and the boiling water."
+    ],
+    [
+     "Until we unlock the next secret hidden in the deep blue abyss."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "We only scratched the surface of a living, breathing planet."
+    ],
+    [
+     "Next, we crack open The Tiny Ocean Creature Louder Than a Jet Engine — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}

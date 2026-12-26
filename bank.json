@@ -78,5 +78,15 @@
   "asset_id": 940758730,
   "size_mb": 94.6,
   "created_at": "2026-12-25T13:25:58Z"
+ },
+ {
+  "episode": 16,
+  "slug": "kola-superdeep-borehole",
+  "title": "Why Humans Stopped Digging at 7.6 Miles Down",
+  "ep_dir": "episodes/ep16-kola-superdeep-borehole",
+  "asset": "ep16-kola-superdeep-borehole.tar.gz",
+  "asset_id": 946300646,
+  "size_mb": 98.4,
+  "created_at": "2026-12-26T12:19:47Z"
  }
 ]
