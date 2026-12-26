@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Dentro del animal de cinco centímetros que dispara ondas de choque",
+  "intro": "Un camarón diminuto acaba de ensordecer a un operador de sonar militar.",
+  "chapters": [
+   "El disparo de 218 decibelios",
+   "La máquina de pinza asimétrica",
+   "La cacofonía submarina del sonar",
+   "Aturdiendo presas con sonido puro",
+   "Castillos de esponja y monógamia",
+   "Los orígenes evolutivos del chasquido",
+   "Copiando a la naturaleza para la industria",
+   "La sinfonía acústica del océano",
+   "El impacto final del arrecife",
+   "¿Qué misterio deberíamos abrir a continuación?"
+  ]
+ },
+ "pt": {
+  "title": "Por dentro do animal de cinco centímetros que dispara ondas de choque",
+  "intro": "Um pequeno camarão acabou de ensurdecer um operador de sonar militar.",
+  "chapters": [
+   "O tiro de 218 decibéis",
+   "A máquina de garra assimétrica",
+   "A cacofonia subaquática do sonar",
+   "Atordoando presas com som puro",
+   "Castelos de esponja e monogamia",
+   "As origens evolutivas do estalo",
+   "Copiando a natureza para a indústria",
+   "A sinfonia acústica do oceano",
+   "O impacto final do recife",
+   "Qual mistério devemos desvendar a seguir?"
+  ]
+ },
+ "hi": {
+  "title": "उस दो-इंच के जीव के अंदर जो जेट इंजन से भी तेज़ आवाज़ करता है",
+  "intro": "एक छोटे से झींगा ने अभी-अभी एक सैन्य सोनार ऑपरेटर को बहरा कर दिया है।",
+  "chapters": [
+   "218 डेसिबल का धमाकेदार स्नैप",
+   "असममित पंजे की हाइड्रोलिक्स",
+   "सोनार को अंधा करने वाला कोलाहल",
+   "ध्वनि से शिकार को बेहोश करना",
+   "स्पंज के किले और वफादारी",
+   "स्नैप का विकासवादी इतिहास",
+   "उद्योग के लिए प्रकृति की नकल",
+   "महासागर की गूंजती हुई सिम्फनी",
+   "समुद्री रीफ का अंतिम प्रभाव",
+   "इसके बाद हमें किस रहस्य को खोलना चाहिए?"
+  ]
+ },
+ "fr": {
+  "title": "À l'intérieur de la minuscule créature plus bruyante qu'un réacteur",
+  "intro": "Une toute petite crevette vient de rendre sourd un opérateur sonar militaire.",
+  "chapters": [
+   "Le tir à 218 décibels",
+   "La pince hydraulique asymétrique",
+   "La cacophonie sous-marine du sonar",
+   "Assommer une proie par le son",
+   "Châteaux d'éponges et monogamie",
+   "Les origines évolutives du claquement",
+   "Copier la nature pour l'industrie",
+   "La symphonie acoustique de l'océan",
+   "L'impact final sur les récifs",
+   "Quel mystère devrions-nous ouvrir ensuite ?"
+  ]
+ },
+ "de": {
+  "title": "Das winzige Tier, das lauter knallt als ein Jet-Triebwerk",
+  "intro": "Eine winzige Garnele hat gerade einen Militär-Sonaroperator taub gemacht.",
+  "chapters": [
+   "Der 218-Dezibel-Knall",
+   "Die asymmetrische Scheren-Hydraulik",
+   "Das betäubende Sonar-Chaos",
+   "Beute mit Schallwellen lähmen",
+   "Schwamm-Burgen und Monogamie",
+   "Die evolutionären Ursprünge des Knalls",
+   "Natur als Vorbild für die Industrie",
+   "Die akustische Symphonie des Ozeans",
+   "Der Einfluss auf das Riff-Ökosystem",
+   "Welches Geheimnis sollen wir als nächstes lüften?"
+  ]
+ }
+}

@@ -1,0 +1,511 @@
+{
+ "episode": 17,
+ "slug": "pistol-shrimp-louder-than-jet",
+ "topic": "The Tiny Ocean Creature Louder Than a Jet Engine",
+ "title": "Inside the Two-Inch Animal That Fires Laser-Hot Shockwaves",
+ "short_kicker": "218 DECIBEL SNAP",
+ "next_topic": "The Impossible Physics of How Cats Always Land on Their Feet",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c7",
+   6.0
+  ],
+  "word": "218 DB SNAP",
+  "left_label": "SNAP",
+  "right_label": "BIOMIMETICS"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "A tiny two-inch shrimp just deafened a military sonar operator."
+    ],
+    [
+     "Inside its claw hides an acoustic force deadlier than a gunshot."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "THE SNAP",
+   "name": "The 218-Decibel Gunshot",
+   "payoff_hook": "LOUDER THAN JET",
+   "short_hook": "Shrimp claw reaches jet engine volume",
+   "fact": "Snapping shrimp produce 218 decibels underwater",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The snapping shrimp packs a sound blast louder than a jet engine takeoff."
+    ],
+    [
+     "Clocking in at two hundred eighteen decibels, this pop shatters glass test tubes."
+    ],
+    [
+     "Sound underwater behaves differently than in air, multiplying destructive pressure."
+    ],
+    [
+     "According to researchers at the University of Twente, the secret lies inside a specialized socket."
+    ],
+    [
+     "When the claw triggers, it shuts faster than a human eye blink."
+    ],
+    [
+     "Water jets out at sixty miles per hour from a microscopic nozzle."
+    ],
+    [
+     "That high-speed stream rips the surrounding ocean water completely apart."
+    ],
+    [
+     "A vapor bubble forms instantly in the sudden vacuum behind the jet."
+    ],
+    [
+     "As ambient pressure returns, that bubble collapses with staggering violence."
+    ],
+    [
+     "But the destruction goes far beyond a simple acoustic shockwave."
+    ],
+    [
+     "A ghostly flash of light erupts inside the water for a microsecond."
+    ],
+    [
+     "Sonoluminescence turns the ocean into a microscopic star."
+    ],
+    [
+     "Temperatures inside that collapsing bubble touch the surface of the sun."
+    ],
+    [
+     "Yet the creature itself walks away unscathed from the thermal blast."
+    ],
+    [
+     "How does soft biological tissue survive an internal solar explosion."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HYDRAULICS",
+   "name": "The Asymmetric Claw Machine",
+   "payoff_hook": "SPRING LOADED BONE",
+   "short_hook": "Biological spring stores pure kinetic force",
+   "fact": "Claw snaps shut in less than one millisecond",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The snapping shrimp weapon requires mechanical engineering that defies simple muscle power."
+    ],
+    [
+     "Standard muscle fibers can never contract fast enough to generate a supersonic bubble."
+    ],
+    [
+     "Nature solved this limitation by inventing an organic latch-and-spring mechanism."
+    ],
+    [
+     "Biologists studying high-speed video discovered a unique saddle-shaped joint."
+    ],
+    [
+     "As the shrimp cocks its massive claw back, elastic energy builds up inside."
+    ],
+    [
+     "Specialized muscles lock the claw open while tension reaches a breaking point."
+    ],
+    [
+     "When the trigger drops, the spring discharges in less than one millisecond."
+    ],
+    [
+     "It accelerates faster than a bullet fired from a handgun."
+    ],
+    [
+     "The claw rotates on a specialized hinge lined with shock-absorbing chitin."
+    ],
+    [
+     "Without this biological armor, the recoil would rip the shrimp apart."
+    ],
+    [
+     "Energy transfers effortlessly from the spring into the fluid channel."
+    ],
+    [
+     "It is the fastest known movement in the entire crustacean kingdom."
+    ],
+    [
+     "Engineers are now copying this exact latch design for micro-robotics."
+    ],
+    [
+     "Yet weaponizing this claw creates an unexpected navigational nightmare."
+    ],
+    [
+     "What happens when millions of these creatures start firing at once."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "SONAR CHAOS",
+   "name": "The Underwater Cacophony",
+   "payoff_hook": "BLINDING NAVY SONAR",
+   "short_hook": "Shrimp noise blinded Cold War submarines",
+   "fact": "Shrimp chorus creates background noise up to 200 kHz",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The snapping shrimp creates an acoustic fog that blinded Cold War submarine commanders."
+    ],
+    [
+     "During World War Two, the United States Navy noticed a strange crackling hiss on sonar."
+    ],
+    [
+     "Operators thought it was enemy acoustic mines or mechanical equipment failure."
+    ],
+    [
+     "Marine biologists at the Smithsonian eventually identified the true culprit."
+    ],
+    [
+     "Vast colonies of snapping shrimp living on shallow coral reefs chorus together."
+    ],
+    [
+     "Millions of individual snaps merge into a constant, roaring underwater static."
+    ],
+    [
+     "This noise floor completely masks the signature ping of approaching submarines."
+    ],
+    [
+     "Navies had to map every shrimp bed across the globe for tactical navigation."
+    ],
+    [
+     "Submariners learned to hide inside these noisy reefs to evade detection."
+    ],
+    [
+     "A single colony sounds like a roaring bonfire heard through a microphone."
+    ],
+    [
+     "Acoustic camouflage provided by crustaceans changed naval warfare tactics."
+    ],
+    [
+     "The ocean floor is far louder and more violent than science once imagined."
+    ],
+    [
+     "Beyond hiding subs, these snaps serve a much darker hunting purpose."
+    ],
+    [
+     "How a shockwave instantly paralyzes unsuspecting marine prey."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "HUNTING",
+   "name": "Stunning Prey with Sound",
+   "payoff_hook": "SHOCKWAVE PARALYSIS",
+   "short_hook": "Acoustic blast knocks fish unconscious instantly",
+   "fact": "Cavitation bubble kills small fish via pressure drop",
+   "fact_at": 3,
+   "beat": "xray_reveal",
+   "lines": [
+    [
+     "The snapping shrimp hunts by turning pure acoustic energy into a lethal weapon."
+    ],
+    [
+     "When a curious fish swims too close to the burrow, the claw fires."
+    ],
+    [
+     "The shockwave hits the target before the victim even sees the movement."
+    ],
+    [
+     "According to NOAA fisheries studies, the pressure drop induces instant neural trauma."
+    ],
+    [
+     "Small fish are knocked unconscious or killed outright by the concussion."
+    ],
+    [
+     "The shrimp does not even need to touch its meal to secure dinner."
+    ],
+    [
+     "It simply drags the immobilized body back into its dark subterranean lair."
+    ],
+    [
+     "This hunting strategy conserves precious energy in nutrient-poor waters."
+    ],
+    [
+     "Armor-plated crabs and worms fall victim to the exact same cavitation blast."
+    ],
+    [
+     "The bubble implosion punches microscopic holes through rigid exoskeletons."
+    ],
+    [
+     "It is an invisible sniper rifle operating in a liquid medium."
+    ],
+    [
+     "Physics usually prevents shockwaves from packing such punch in water."
+    ],
+    [
+     "Yet shallow coastal environments amplify every single mechanical pulse."
+    ],
+    [
+     "Living in these dense colonies requires complex social structures."
+    ],
+    [
+     "What happens when these acoustic terrors decide to build a home."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "SOCIETY",
+   "name": "Sponge Castles and Monogamy",
+   "payoff_hook": "EUSOCIAL COLONIES",
+   "short_hook": "Shrimp form complex subterranean monarchies",
+   "fact": "Some pistol shrimp live in eusocial colonies like ants",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The snapping shrimp builds elaborate underground societies inside marine sponges."
+    ],
+    [
+     "Certain tropical species exhibit eusocial behavior similar to ants or bees."
+    ],
+    [
+     "A single breeding queen rules over hundreds of non-breeding worker shrimp."
+    ],
+    [
+     "Workers maintain the sponge tunnels and defend the entrance with their claws."
+    ],
+    [
+     "Intruders from rival colonies face an immediate barrage of sonic blasts."
+    ],
+    [
+     "Biologists mapping these sponge chambers found structured garbage disposal routes."
+    ],
+    [
+     "Monogamous pairs mate for life inside these protective living fortresses."
+    ],
+    [
+     "Larger species share burrows with goby fish in a brilliant mutual partnership."
+    ],
+    [
+     "The blind shrimp keeps a sensory antenna touching the fish for danger signals."
+    ],
+    [
+     "In exchange, the fish acts as a seeing-eye guide for the crustacean."
+    ],
+    [
+     "When danger approaches, both animals retreat backward into the dark burrow."
+    ],
+    [
+     "Cooperative defense keeps predators from digging out the vulnerable entrance."
+    ],
+    [
+     "Evolution pushed these animals to master both acoustics and architecture."
+    ],
+    [
+     "Yet their most extreme secret lies hidden inside their genetic history."
+    ],
+    [
+     "How millions of years of pressure shaped this impossible weapon."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "EVOLUTION",
+   "name": "The Origins of the Snap",
+   "payoff_hook": "ANCIENT ARMOR",
+   "short_hook": "Evolution perfected the claw over millions of years",
+   "fact": "Alpheidae family dates back over 50 million years",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The snapping shrimp lineage dates back over fifty million years into prehistory."
+    ],
+    [
+     "Fossil records show ancestral claws developing specialized locking mechanisms early on."
+    ],
+    [
+     "Shallow Tethys Sea environments favored rapid crustacean shell adaptations."
+    ],
+    [
+     "Paleontologists at the Smithsonian tracked the gradual enlargement of the propodus."
+    ],
+    [
+     "As competition for coral crevices intensified, brute strength became obsolete."
+    ],
+    [
+     "Mechanical advantage replaced heavy muscle mass with elastic recoil storage."
+    ],
+    [
+     "This evolutionary shortcut allowed tiny animals to punch above their weight."
+    ],
+    [
+     "Genomic mapping reveals the claw development genes activate during larval molting."
+    ],
+    [
+     "If a shrimp loses its snapper claw, the remaining minor claw transforms."
+    ],
+    [
+     "The small claw enlarges into a weapon while the missing limb regenerates small."
+    ],
+    [
+     "This symmetrical switch ensures the colony never loses its acoustic defense."
+    ],
+    [
+     "Nature engineered a redundant backup system into the crustacean nervous system."
+    ],
+    [
+     "Understanding this biological marvel is now inspiring modern industrial tools."
+    ],
+    [
+     "What happens when engineers scale up this microscopic physics."
+    ],
+    [
+     "The future of cavitation technology is rewriting naval engineering."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "BIOMIMETICS",
+   "name": "Copying Nature for Industry",
+   "payoff_hook": "LASER CLEANING",
+   "short_hook": "Engineers mimic shrimp bubbles to clean hulls",
+   "fact": "Cavitation jets clean ship hulls without toxic paints",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Engineers are mimicking snapping shrimp bubbles to clean toxic ship hulls."
+    ],
+    [
+     "Traditional marine cleaning uses harsh chemicals that poison fragile coral ecosystems."
+    ],
+    [
+     "By replicating the shrimp nozzle, labs generate controlled micro-jets of water."
+    ],
+    [
+     "Controlled cavitation strips barnacles and algae without scratching steel plating."
+    ],
+    [
+     "Materials scientists at MIT are testing synthetic chitin springs for robotics."
+    ],
+    [
+     "These artificial muscles store mechanical energy without consuming electric battery power."
+    ],
+    [
+     "Underwater drones use shrimp-inspired acoustic pulses to map deep trenches."
+    ],
+    [
+     "By harnessing cavitation, probes can shatter stubborn rock formations cleanly."
+    ],
+    [
+     "The military is exploring acoustic stun devices based on crustacean shockwaves."
+    ],
+    [
+     "A tiny handheld projector could disable threats using localized sound pressure."
+    ],
+    [
+     "It turns out nature solved fluid dynamics problems we are only now grasping."
+    ],
+    [
+     "Every coral reef hides countless mechanical wonders waiting to be unlocked."
+    ],
+    [
+     "The ocean remains our greatest laboratory for extreme physics experiments."
+    ],
+    [
+     "Yet one mystery of animal movement still leaves physicists completely baffled."
+    ],
+    [
+     "How another common household animal defies gravity in mid-air."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "IMPACT",
+   "name": "The Ocean Acoustic Symphony",
+   "payoff_hook": "THE SILENT SEA",
+   "short_hook": "Without shrimp noise the ocean ecosystem breaks",
+   "fact": "Reef acoustic health indicates overall marine biodiversity",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The snapping shrimp orchestra serves as the ultimate health monitor for coral reefs."
+    ],
+    [
+     "Marine acousticians record reef soundscapes to measure biodiversity loss."
+    ],
+    [
+     "A healthy reef crackles with thousands of pistol snaps every single minute."
+    ],
+    [
+     "When pollution or warming destroys a coral habitat, the snaps vanish."
+    ],
+    [
+     "A silent reef indicates a dead ecosystem devoid of crustacean life."
+    ],
+    [
+     "Conservationists now use underwater microphones to track ecological recovery."
+    ],
+    [
+     "Playing recorded shrimp noise attracts lost fish back to damaged coral."
+    ],
+    [
+     "Acoustic restoration helps jumpstart degraded marine sanctuaries globally."
+    ],
+    [
+     "This tiny animal holds the acoustic keys to entire ocean ecosystems."
+    ],
+    [
+     "From military sonar disruption to microscopic star-hot light flashes."
+    ],
+    [
+     "The pistol shrimp proves the universe packs its greatest power in small packages."
+    ],
+    [
+     "Never underestimate what a two-inch crustacean can achieve in the dark."
+    ],
+    [
+     "The line between biology and high explosives has officially vanished."
+    ],
+    [
+     "And the next mystery waiting for us defies gravity itself."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Which mystery should we crack open next?",
+   "lines": [
+    [
+     "The ocean hides infinite violence behind its calm blue surface."
+    ],
+    [
+     "Next, we crack open The Impossible Physics of How Cats Always Land on Their Feet — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
