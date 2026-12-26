@@ -52,5 +52,14 @@
   "publish_at_local": "Fri Dec 25 2026 03:00 PM ET",
   "duration_s": 565.0,
   "created_at": "2026-12-24T01:26:21Z"
+ },
+ {
+  "episode": 7,
+  "slug": "why-whales-no-gills",
+  "title": "Why Haven't Whales Evolved Gills Inside the Ocean Realm",
+  "publish_at": "2026-12-27T20:00:00Z",
+  "publish_at_local": "Sun Dec 27 2026 03:00 PM ET",
+  "duration_s": 529.4,
+  "created_at": "2026-12-26T01:09:13Z"
  }
 ]
