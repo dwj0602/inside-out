@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Cómo los gatos desafían la física cada vez que caen",
+  "intro": "Un gato que cae rompe todas las reglas básicas de la física rotacional.",
+  "chapters": [
+   "El misterio de la caída",
+   "El giroscopio biológico",
+   "La columna vertebral flexible",
+   "La paradoja de los edificios altos",
+   "Ingeniería del reflejo",
+   "La ilusión del equilibrio",
+   "Los amortiguadores esqueléticos",
+   "El sobreviviente definitivo",
+   "Puente final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "Como os gatos desafiam a física toda vez que caem",
+  "intro": "Um gato em queda livre quebra todas as leis fundamentais da física.",
+  "chapters": [
+   "O mistério da queda",
+   "O giroscópio biológico",
+   "A coluna vertebral flexível",
+   "O paradoxo dos edifícios altos",
+   "Engenharia do reflexo",
+   "A ilusão do equilíbrio",
+   "Os amortecedores esqueléticos",
+   "O sobrevivente definitivo",
+   "Ponte final",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "बिल्लियां हर बार गिरते समय भौतिकी को कैसे चुनौती देती हैं",
+  "intro": "गिरती हुई बिल्ली घूर्णन भौतिकी के हर बुनियादी नियम को तोड़ देती है।",
+  "chapters": [
+   "गिरने का रहस्य",
+   "जैविक gyroscope",
+   "लचीली रीढ़ की हड्डी",
+   "हाई-राइज विरोधाभास",
+   "रिफ्लेक्स की इंजीनियरिंग",
+   "संतुलन का भ्रम",
+   "कंकाल शॉक एब्जॉर्बर",
+   "अंतिम उत्तरजीवी",
+   "अंतिम सेतु",
+   "अगला"
+  ]
+ },
+ "fr": {
+  "title": "Comment les chats défient la physique à chaque chute",
+  "intro": "Un chat qui tombe brise toutes les règles fondamentales de la physique rotationnelle.",
+  "chapters": [
+   "Le mystère de la chute",
+   "Le gyroscope biologique",
+   "La colonne vertébrale flexible",
+   "Le paradoxe des grands immeubles",
+   "Ingénierie du réflexe",
+   "L'illusion de l'équilibre",
+   "Les amortisseurs squelettiques",
+   "Le survivant ultime",
+   "Pont final",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Wie Katzen bei jedem Sturz die Physik überlisten",
+  "intro": "Eine fallende Katze bricht jede grundlegende Regel der Rotationsphysik.",
+  "chapters": [
+   "Das Absturz-Mysterium",
+   "Das biologische Gyroskop",
+   "Die flexible Wirbelsäule",
+   "Das Hochhaus-Paradoxon",
+   "Ingenieurkunst des Reflexes",
+   "Die Gleichgewichts-Illusion",
+   "Die skelettalen Stoßdämpfer",
+   "Der ultimative Überlebende",
+   "Finale Brücke",
+   "Nächstes"
+  ]
+ }
+}

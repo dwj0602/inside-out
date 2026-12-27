@@ -126,7 +126,8 @@
   "slug": "why-cats-land-on-feet",
   "topic": "The Impossible Physics of How Cats Always Land on Their Feet",
   "angle": "zero-angular-momentum righting reflex, flexible spine counter-rotation, inner-ear gyroscope, and terminal velocity survival",
-  "status": "todo"
+  "status": "banked",
+  "episode": 18
  },
  {
   "slug": "how-mri-reads-your-atoms",
