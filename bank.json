@@ -98,5 +98,15 @@
   "asset_id": 978305761,
   "size_mb": 89.3,
   "created_at": "2026-12-31T13:49:04Z"
+ },
+ {
+  "episode": 20,
+  "slug": "why-honey-never-spoils",
+  "title": "Why 3,000-Year-Old Egyptian Honey Is Still Perfectly Edible",
+  "ep_dir": "episodes/ep20-why-honey-never-spoils",
+  "asset": "ep20-why-honey-never-spoils.tar.gz",
+  "asset_id": 978380554,
+  "size_mb": 86.8,
+  "created_at": "2026-12-31T14:05:02Z"
  }
 ]
