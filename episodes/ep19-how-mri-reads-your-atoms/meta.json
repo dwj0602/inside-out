@@ -1,0 +1,31 @@
+{
+ "title": "How MRI Machines Actually Read the Atoms Inside Your Living Brain",
+ "title_tests": [
+  "How MRI Machines Actually Read the Atoms Inside Your Living Brain",
+  "Inside the 3-Tesla Quantum Scanner Mapping Your Thoughts",
+  "What Happens to Your Brain Atoms Inside an MRI Machine"
+ ],
+ "description": "Discover how a 3-tesla superconducting magnet cooled with liquid helium at -269 C forces hydrogen protons in your brain to resonate, turning radio echoes into 3D medical slices.",
+ "tags": [
+  "MRI machine",
+  "physics",
+  "neuroscience",
+  "brain atoms",
+  "superconducting magnet",
+  "liquid helium",
+  "quantum resonance",
+  "medical imaging"
+ ],
+ "hashtags": [
+  "#MRI",
+  "#Physics",
+  "#Brain",
+  "#Science",
+  "#Quantum"
+ ],
+ "sources": [
+  "NIH Magnetic Resonance Imaging Overview: https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+  "National High Magnetic Field Laboratory - MRI Science: https://nationalmaglab.org/magnet-academy/mri/",
+  "Nature Physics - Nuclear Magnetic Resonance Principles: https://www.nature.com/subjects/nuclear-magnetic-resonance"
+ ]
+}

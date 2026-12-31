@@ -1,0 +1,77 @@
+{
+ "es": {
+  "title": "Cómo las máquinas de resonancia magnética leen los átomos de tu cerebro vivo",
+  "intro": "Un cilindro magnético de tres teslas está atravesando moléculas de agua dentro de tu cráneo. Veamos el interior de la máquina que mapea tus pensamientos usando pura física cuántica.",
+  "chapters": [
+   "Gancho",
+   "La bestia superconductora de 3 Tesla",
+   "Helio líquido al cero absoluto",
+   "Resonancia de giro de protones de hidrógeno",
+   "Cortando el espacio con gradientes magnéticos",
+   "Convirtiendo ecos de radio en cortes 3D",
+   "Viendo el flujo sanguíneo con fMRI",
+   "Los peligros ocultos de la sala de exploración",
+   "¿Qué misterio deberíamos resolver ahora?"
+  ]
+ },
+ "pt": {
+  "title": "Como as máquinas de ressonância magnética leem os átomos do seu cérebro vivo",
+  "intro": "Um cilindro magnético de três teslas está atualmente rasgando moléculas de água dentro do seu crânio. Vamos olhar dentro da máquina que mapeia seus pensamentos usando física quântica pura.",
+  "chapters": [
+   "Gancho",
+   "A besta supercondutora de 3 Tesla",
+   "Hélio líquido no zero absoluto",
+   "Ressonância de spin de prótons de hidrogênio",
+   "Fatiando o espaço com gradientes magnéticos",
+   "Transformando ecos de rádio em fatias 3D",
+   "Observando o fluxo sanguíneo com fMRI",
+   "Os perigos ocultos da sala de exames",
+   "Qual mistério devemos desvendar a seguir?"
+  ]
+ },
+ "hi": {
+  "title": "MRI मशीनें असल में आपके जीवित मस्तिष्क के भीतर के परमाणुओं को कैसे पढ़ती हैं",
+  "intro": "तीन-टेस्ला का एक चुंबकीय सिलेंडर वर्तमान में आपकी खोपड़ी के भीतर पानी के अणुओं को चीर रहा है। आइए उस मशीन के अंदर देखें जो शुद्ध क्वांटम भौतिकी का उपयोग करके आपके विचारों का नक्शा बनाती है।",
+  "chapters": [
+   "हुक",
+   "3-टेस्ला सुपरकंडक्टिंग बीस्ट",
+   "परम शून्य पर तरल हीलियम",
+   "हाइड्रोजन प्रोटॉन स्पिन-फ्लिप रेजोनेंस",
+   "चुंबकीय ग्रेडिएंट्स के साथ अंतरिक्ष को काटना",
+   "रेडियो गूँज को 3D स्लाइस में बदलना",
+   "fMRI से रक्त प्रवाह देखना",
+   "स्कैन रूम के छिपे हुए खतरे",
+   "आगे हमें कौन सा रहस्य खोलना चाहिए?"
+  ]
+ },
+ "fr": {
+  "title": "Comment les machines IRM lisent réellement les atomes de votre cerveau vivant",
+  "intro": "Un cylindre magnétique de trois teslas traverse actuellement les molécules d'eau à l'intérieur de votre crâne. Regardons à l'intérieur de la machine qui cartographie vos pensées grâce à la physique quantique pure.",
+  "chapters": [
+   "Accroche",
+   "La bête supraconductrice à 3 Tesla",
+   "Hélium liquide au zéro absolu",
+   "Résonance de spin des protons d'hydrogène",
+   "Découpage de l'espace par gradients magnétiques",
+   "Transformer des échos radio en coupes 3D",
+   "Observer le flux sanguin avec l'IRMf",
+   "Les dangers cachés de la salle d'examen",
+   "Quel mystère devrions-nous résoudre ensuite ?"
+  ]
+ },
+ "de": {
+  "title": "Wie MRT-Geräte wirklich die Atome in Ihrem lebenden Gehirn lesen",
+  "intro": "Ein drei Tesla starker Magnetzylinder zerreißt derzeit Wassermoleküle in Ihrem Schädel. Werfen wir einen Blick in das Innere der Maschine, die Ihre Gedanken mithilfe reiner Quantenphysik kartiert.",
+  "chapters": [
+   "Einstieg",
+   "Das supraleitende 3-Tesla-Biest",
+   "Flüssiges Helium am absoluten Nullpunkt",
+   "Wasserstoff-Protonen-Spin-Flip-Resonanz",
+   "Raumtrennung mit magnetischen Gradienten",
+   "Radioechos in 3D-Schichten umwandeln",
+   "Blutfluss mit fMRT beobachten",
+   "Die verborgenen Gefahren des Scanraums",
+   "Welches Geheimnis sollten wir als Nächstes lüften?"
+  ]
+ }
+}

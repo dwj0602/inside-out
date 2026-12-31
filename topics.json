@@ -133,7 +133,8 @@
   "slug": "how-mri-reads-your-atoms",
   "topic": "What an MRI Machine Actually Does to the Atoms in Your Brain",
   "angle": "3-Tesla superconducting magnet, liquid helium at -269 C, hydrogen proton spin-flip resonance, and turning radio echoes into 3D slices",
-  "status": "todo"
+  "status": "banked",
+  "episode": 19
  },
  {
   "slug": "why-honey-never-spoils",

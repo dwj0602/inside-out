@@ -88,5 +88,15 @@
   "asset_id": 952200977,
   "size_mb": 91.1,
   "created_at": "2026-12-27T12:43:17Z"
+ },
+ {
+  "episode": 19,
+  "slug": "how-mri-reads-your-atoms",
+  "title": "How MRI Machines Actually Read the Atoms Inside Your Living Brain",
+  "ep_dir": "episodes/ep19-how-mri-reads-your-atoms",
+  "asset": "ep19-how-mri-reads-your-atoms.tar.gz",
+  "asset_id": 978305761,
+  "size_mb": 89.3,
+  "created_at": "2026-12-31T13:49:04Z"
  }
 ]
