@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Cómo los delfines duermen con medio cerebro despierto",
+  "intro": "Los delfines nunca pierden la consciencia por completo. Desconectan un hemisferio cerebral a la vez. ¿Cómo evitan ahogarse en mar abierto?",
+  "chapters": [
+   "El Sueño Unihemisférico",
+   "La Guardia Perpetua",
+   "La Respiración Voluntaria",
+   "La Vigilia de Cinco Días",
+   "La Corteza Dividida",
+   "El Cambio Anfibio",
+   "El Ciclo de Limpieza",
+   "La Adaptabilidad Definitiva",
+   "Conclusión",
+   "Por qué los aviones comerciales se niegan a volar sobre Tíbet"
+  ]
+ },
+ "pt": {
+  "title": "Como os golfinhos dormem com metade do cérebro acordada",
+  "intro": "Os golfinhos nunca perdem a consciência por completo. Eles desligam um hemisfério cerebral de cada vez. Como evitam se afogar no mar?",
+  "chapters": [
+   "O Sono Unihemisférico",
+   "A Vigília Perpétua",
+   "A Respiração Voluntária",
+   "A Vigília de Cinco Dias",
+   "O Córtex Dividido",
+   "A Mudança Anfíbia",
+   "O Ciclo de Limpeza",
+   "A Adaptabilidade Definitiva",
+   "Conclusão",
+   "Por que aviões comerciais recusam voar sobre o Tibete"
+  ]
+ },
+ "hi": {
+  "title": "डॉलफिन अपने आधे दिमाग के साथ कैसे सोती हैं",
+  "intro": "डॉलफिन कभी पूरी तरह से होश नहीं खोतीं। वे एक समय में मस्तिष्क के एक हिस्से को बंद करती हैं। वे खुले समुद्र में डूबने से कैसे बचती हैं?",
+  "chapters": [
+   "यूनिहेमिस्फेरिक नींद",
+   "निरंतर पहरा",
+   "स्वैच्छिक सांस",
+   "पांच दिन की जागृति",
+   "विभाजित कॉर्टेक्स",
+   "उभयचर परिवर्तन",
+   "सफाई चक्र",
+   "परम अनुकूलता",
+   "निष्कर्ष",
+   "तिब्बत के ऊपर क्यों नहीं उड़ते विमान"
+  ]
+ },
+ "fr": {
+  "title": "Comment les dauphins dorment avec la moitié du cerveau éveillée",
+  "intro": "Les dauphins ne perdent jamais totalement conscience. Ils éteignent un hémisphère cérébral à la fois. Comment évitent-ils de se noyer en mer ?",
+  "chapters": [
+   "Le Sommeil Uni-hémisphérique",
+   "La Veille Perpétuelle",
+   "La Respiration Volontaire",
+   "La Vigile de Cinq Jours",
+   "Le Cortex Divisé",
+   "La Transition Amphibie",
+   "Le Cycle de Nettoyage",
+   "L'Adaptabilité Suprême",
+   "Conclusion",
+   "Pourquoi les avions refusent de survoler le Tibet"
+  ]
+ },
+ "de": {
+  "title": "Wie Delfine mit einer wachen Gehirnhälfte schlafen",
+  "intro": "Delfine verlieren nie vollständig das Bewusstsein. Sie schalten jeweils eine Gehirnhälfte ab. Wie verhindern sie das Ertrinken im Ozean?",
+  "chapters": [
+   "Der unihemisphärische Schlaf",
+   "Die ewige Wache",
+   "Die bewusste Atmung",
+   "Die Fünf-Tage-Vigilanz",
+   "Der geteilte Kortex",
+   "Der amphibische Wechsel",
+   "Der Reinigungszyklus",
+   "Die ultimative Anpassung",
+   "Ausleitung",
+   "Warum Passagiermaschinen Tibet nicht überfliegen"
+  ]
+ }
+}

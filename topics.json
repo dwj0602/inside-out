@@ -147,7 +147,8 @@
   "slug": "how-dolphins-sleep-half-brain",
   "topic": "How Dolphins Sleep With Half Their Brain Turned Off",
   "angle": "unihemispheric slow-wave sleep, conscious breathing, one-eye predator watch, and 5-day nonstop alertness after birth",
-  "status": "todo"
+  "status": "banked",
+  "episode": 21
  },
  {
   "slug": "why-planes-avoid-tibet",
@@ -165,6 +166,66 @@
   "slug": "how-trees-talk-underground",
   "topic": "The Secret Underground Network Connecting Every Tree in a Forest",
   "angle": "mycorrhizal fungal hyphae, carbon and phosphorus trading, chemical beetle-warning signals, and why mother trees feed shaded saplings",
+  "status": "todo"
+ },
+ {
+  "slug": "why-deep-sea-squid-glow-in-the-dark",
+  "topic": "Why Deep Sea Squid Glow in the Dark",
+  "angle": "How vampire squid use bioluminescent mucus cloaks to blind predators in the pitch-black midnight zone.",
+  "status": "todo"
+ },
+ {
+  "slug": "how-bird-flocks-fly-without-crashing",
+  "topic": "How Bird Flocks Fly Without Crashing",
+  "angle": "The mathematical rules starlings use to shift shapes instantly without a single leader.",
+  "status": "todo"
+ },
+ {
+  "slug": "why-naked-mole-rats-cant-feel-pain",
+  "topic": "Why Naked Mole Rats Cant Feel Pain",
+  "angle": "The genetic mutation in naked mole rats that blocks acid burns and hypoxia in underground colonies.",
+  "status": "todo"
+ },
+ {
+  "slug": "what-happens-inside-a-lightning-strike",
+  "topic": "What Happens Inside a Lightning Strike",
+  "angle": "The microsecond physics of stepped leaders connecting earth to sky at five times the temperature of the sun.",
+  "status": "todo"
+ },
+ {
+  "slug": "why-deep-ocean-fish-implode-at-surface",
+  "topic": "Why Deep Ocean Fish Implode at Surface",
+  "angle": "How extreme hydrostatic pressure shapes deep-sea cellular biology and destroys fish brought to the surface.",
+  "status": "todo"
+ },
+ {
+  "slug": "how-archerfish-shoot-down-insects",
+  "topic": "How Archerfish Shoot Down Insects",
+  "angle": "The hydrodynamic physics archerfish use to shape water jets into high-velocity bullets from underwater.",
+  "status": "todo"
+ },
+ {
+  "slug": "why-humpback-whales-protect-other-species",
+  "topic": "Why Humpback Whales Protect Other Species",
+  "angle": "The neurological and behavioral reasons humpbacks routinely interrupt killer whale hunts to save seals.",
+  "status": "todo"
+ },
+ {
+  "slug": "how-tardigrades-survive-absolute-zero",
+  "topic": "How Tardigrades Survive Absolute Zero",
+  "angle": "The sugar-glass cryptobiosis process that replaces water inside tardigrade cells during deep freeze.",
+  "status": "todo"
+ },
+ {
+  "slug": "why-albatrosses-never-flap-their-wings",
+  "topic": "Why Albatrosses Never Flap Their Wings",
+  "angle": "The aerodynamic trick of dynamic soaring that lets albatrosses circle the globe without burning calories.",
+  "status": "todo"
+ },
+ {
+  "slug": "what-happens-when-black-holes-collide",
+  "topic": "What Happens When Black Holes Collide",
+  "angle": "The spacetime ripples and gravitational wave energy released when two stellar-mass black holes merge.",
   "status": "todo"
  }
 ]
