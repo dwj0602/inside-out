@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Por qué los aviones comerciales se niegan a volar sobre la meseta tibetana",
+  "intro": "Los aviones vuelan sobre los picos más altos de la Tierra. Excepto sobre este techo de piedra de cuatro millones de kilómetros cuadrados.",
+  "chapters": [
+   "Apertura",
+   "La altitud imposible",
+   "La regla de los 15 minutos",
+   "La trampa del suelo",
+   "Olas de montaña invisibles",
+   "El desierto de divergencia",
+   "Las matemáticas bimotores",
+   "Mapeando el vacío",
+   "Rodeando el techo",
+   "Cierre"
+  ]
+ },
+ "pt": {
+  "title": "Por que os aviões comerciais se recusam a voar sobre o Planalto Tibetano",
+  "intro": "Os jatos voam sobre os picos mais altos da Terra. Exceto sobre este teto de pedra de quatro milhões de quilômetros quadrados.",
+  "chapters": [
+   "Introdução",
+   "A altitude impossível",
+   "A regra dos 15 minutos",
+   "A armadilha do solo",
+   "Ondas de montanha invisíveis",
+   "O deserto de divergência",
+   "A matemática bimotor",
+   "Mapeando o vazio",
+   "Contornando o teto",
+   "Encerramento"
+  ]
+ },
+ "hi": {
+  "title": "व्यापारिक विमान तिब्बती पठार के ऊपर क्यों नहीं उड़ते?",
+  "intro": "जेट पृथ्वी की सबसे ऊँची चोटियों के ऊपर उड़ते हैं। सिवाय इस चार मिलियन वर्ग किलोमीटर के पत्थर की छत के।",
+  "chapters": [
+   "कोल्ड ओपन",
+   "असंभव ऊँचाई",
+   "15 मिनट का नियम",
+   "ग्राउंड ट्रैप",
+   "अदृश्य पर्वत तरंगें",
+   "विचलन रेगिस्तान",
+   "जुड़वां इंजन का गणित",
+   "शून्यता का मानचित्रण",
+   "छत के आसपास मार्ग",
+   "आउट्रो"
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi les avions de ligne refusent de survoler le plateau tibétain",
+  "intro": "Les avions survolent les plus hauts sommets de la Terre. Sauf ce toit de pierre de quatre millions de kilomètres carrés.",
+  "chapters": [
+   "Introduction",
+   "L'altitude impossible",
+   "La règle des 15 minutes",
+   "Le piège au sol",
+   "Ondes de montagne invisibles",
+   "Le désert de divergence",
+   "Le calcul bimoteur",
+   "Cartographier le vide",
+   "Contourner le toit",
+   "Outro"
+  ]
+ },
+ "de": {
+  "title": "Warum Passagiermaschinen es ablehnen, über das tibetische Hochland zu fliegen",
+  "intro": "Jets überfliegen die höchsten Gipfel der Erde. Außer dieses vier Millionen Quadratkilometer große Dach aus Stein.",
+  "chapters": [
+   "Kaltstart",
+   "Die unmögliche Höhe",
+   "Die 15-Minuten-Regel",
+   "Die Bodenfalle",
+   "Unsichtbare Bergwellen",
+   "Die Divergenzwüste",
+   "Die Zwei-Triebwerks-Mathematik",
+   "Kartierung der Leere",
+   "Umleitung um das Dach",
+   "Outro"
+  ]
+ }
+}

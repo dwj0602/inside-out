@@ -1,0 +1,517 @@
+{
+ "episode": 22,
+ "slug": "why-planes-avoid-tibet",
+ "topic": "Why Commercial Planes Refuse to Fly Over Tibet",
+ "title": "Why Commercial Airliners Refuse To Fly Over The Tibetan Plateau",
+ "short_kicker": "THE DEADLY AIR GAP",
+ "next_topic": "Why Venomous Snakes Don't Die When They Bite Themselves",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "14,000 FT DROP",
+  "left_label": "SHORTS START",
+  "right_label": "FUTURE"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Jets fly over the highest peaks on Earth."
+    ],
+    [
+     "Except this four-million-square-kilometer roof of stone."
+    ],
+    [
+     "Commercial airliners completely avoid Tibet."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "SHORTS_START",
+   "name": "The Impossible Altitude",
+   "payoff_hook": "14,000 FEET UP",
+   "short_hook": "Why jets refuse this airspace",
+   "fact": "Tibetan Plateau average elevation exceeds 14,000 feet.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "The Tibetan Plateau forms a frozen stone fortress in Asia."
+    ],
+    [
+     "Its jagged ground towers fourteen thousand feet into the sky."
+    ],
+    [
+     "Jet engines require dense oxygen to generate maximum thrust."
+    ],
+    [
+     "Thin high-altitude air robs those turbines of critical power."
+    ],
+    [
+     "Climbing out of a downdraft here pushes engines past their absolute limits."
+    ],
+    [
+     "Performance charts flash extreme red warnings for this exact region."
+    ],
+    [
+     "Pilots stare at flight computers flashing forbidden clearance altitudes daily."
+    ],
+    [
+     "Ground proximity alarms would sound continuously along the mountain ridges."
+    ],
+    [
+     "Airlines write strict corporate bans into their operational flight manuals."
+    ],
+    [
+     "No commercial flight plan charts a straight line across these peaks."
+    ],
+    [
+     "Yet thin air is only a fraction of the actual mechanical danger."
+    ],
+    [
+     "A sudden structural failure unlocks a much deadlier race against time."
+    ],
+    [
+     "Cabin pressure vanishes in seconds at cruising altitude."
+    ],
+    [
+     "And the ground below offers zero safe places to drop."
+    ],
+    [
+     "What happens when the cabin seal suddenly ruptures up here?"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DECOMPRESSION",
+   "name": "The 15 Minute Rule",
+   "payoff_hook": "FIFTEEN MINUTES",
+   "short_hook": "The brutal passenger oxygen clock",
+   "fact": "Chemical oxygen generators provide roughly 15 minutes of breathable air.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Rapid decompression strips the cabin of breathable air instantly."
+    ],
+    [
+     "Yellow oxygen masks drop from overhead compartments in a chaotic rush."
+    ],
+    [
+     "Those rubber cups rely on chemical generators burning sodium chlorate."
+    ],
+    [
+     "Each canister supplies precisely fifteen minutes of emergency oxygen."
+    ],
+    [
+     "That clock starts ticking the exact second a passenger pulls the mask."
+    ],
+    [
+     "FAA safety mandates demand the aircraft descend below ten thousand feet."
+    ],
+    [
+     "Ten thousand feet is the magic threshold for unassisted human breathing."
+    ],
+    [
+     "Pilots must plunge the jet downward before those chemical generators exhaust."
+    ],
+    [
+     "Over flat terrain, executing this emergency dive is entirely routine."
+    ],
+    [
+     "You point the nose down and drop through the sky rapidly."
+    ],
+    [
+     "Gravity aids your desperate sprint toward thick, breathable air layers."
+    ],
+    [
+     "Flight instruments register a smooth descent profile on autopilot screens."
+    ],
+    [
+     "Cabin crew brace passengers for a steep, controlled roller-coaster ride."
+    ],
+    [
+     "But dropping fifteen thousand feet takes time when ground blocks the way."
+    ],
+    [
+     "Because beneath the wings, the ground refuses to drop."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "TERRAIN",
+   "name": "The Ground Trap",
+   "payoff_hook": "TOO HIGH TO FALL",
+   "short_hook": "When descending means hitting a mountain",
+   "fact": "Terrain elevation across Tibet frequently matches safe cabin pressure altitudes.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Tibetan terrain averages fourteen thousand feet across a massive expanse."
+    ],
+    [
+     "Many Himalayan summits pierce past twenty-five thousand feet easily."
+    ],
+    [
+     "If a depressurization event strikes over this high plateau, math turns lethal."
+    ],
+    [
+     "To breathe without masks, a pilot must descend below ten thousand feet."
+    ],
+    [
+     "Doing that over Tibet means flying thousands of feet below ground level."
+    ],
+    [
+     "Controlled flight into terrain becomes an immediate and terrifying hazard."
+    ],
+    [
+     "Radar screens light up with jagged red impact warnings in every direction."
+    ],
+    [
+     "Autopilots disconnect as collision avoidance systems scream pull up."
+    ],
+    [
+     "Dropping fast enough to save oxygen means smashing into solid granite walls."
+    ],
+    [
+     "Remaining at high altitude means passengers suffocate within fifteen minutes."
+    ],
+    [
+     "Aviation engineers call this an impossible performance box."
+    ],
+    [
+     "No safety buffer exists for wide-body jets cruising across this plateau."
+    ],
+    [
+     "Dispatchers reroute every flight hundreds of miles around the perimeter."
+    ],
+    [
+     "Fuel burn increases significantly to clear these towering geographical obstacles."
+    ],
+    [
+     "Yet mountain geography introduces an even more violent atmospheric trap."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "TURBULENCE",
+   "name": "Invisible Mountain Waves",
+   "payoff_hook": "MOUNTAIN WAVES",
+   "short_hook": "Invisible winds that break airplanes",
+   "fact": "Mountain wave turbulence can generate vertical drafts exceeding 5,000 feet per minute.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Mountain wave turbulence generates invisible monsters in the upper troposphere."
+    ],
+    [
+     "Jet streams slam directly into the towering barrier of the Himalayas."
+    ],
+    [
+     "Air piles up against the peaks like rushing water over boulders."
+    ],
+    [
+     "Massive atmospheric standing waves ripple thousands of feet straight up."
+    ],
+    [
+     "Downdrafts within these waves can exceed five thousand feet per minute."
+    ],
+    [
+     "No commercial airliner possesses the power to fight that sinking force."
+    ],
+    [
+     "Wings flex violently as shear stress tears through composite carbon structures."
+    ],
+    [
+     "Cargo breaks free from floor restraints during sudden vertical drops."
+    ],
+    [
+     "Unbelted passengers slam violently into cabin overhead luggage bins."
+    ],
+    [
+     "Weather radar cannot paint clear pictures of dry, invisible wave rotors."
+    ],
+    [
+     "The sky looks completely clear right before structural failure occurs."
+    ],
+    [
+     "Airlines protect passengers by keeping routes far away from the turbulence zone."
+    ],
+    [
+     "Dispatch software automatically flags these sectors as permanent red zones."
+    ],
+    [
+     "Global flight tracks curve neatly around the edges of the plateau."
+    ],
+    [
+     "The engineering challenges don't stop once the plane clears the ridge."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DIVERGENCE",
+   "name": "The Divergence Desert",
+   "payoff_hook": "ZERO AIRPORTS",
+   "short_hook": "Flying across a runway desert",
+   "fact": "Tibet spans over one million square miles with zero standard divert airports.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Divergence airports provide emergency safe harbors during critical system failures."
+    ],
+    [
+     "Crossing oceans requires strict ETOPS ratings for twin-engine reliability."
+    ],
+    [
+     "Tibet presents an equivalent emergency desert on dry land."
+    ],
+    [
+     "Runways capable of handling wide-body jets are virtually nonexistent here."
+    ],
+    [
+     "Lhasa Gonggar Airport sits at nearly twelve thousand feet elevation."
+    ],
+    [
+     "Landing a heavy, damaged twin-engine jet there challenges master test pilots."
+    ],
+    [
+     "Thin air demands extreme ground speeds during final approach rollouts."
+    ],
+    [
+     "Brakes heat to critical failure thresholds trying to stop a heavy frame."
+    ],
+    [
+     "Crosswinds roar across the tarmac with zero natural shielding available."
+    ],
+    [
+     "Emergency medical infrastructure for hundreds of passengers remains severely limited."
+    ],
+    [
+     "A minor mechanical glitch becomes a high-stakes survival crisis."
+    ],
+    [
+     "Airlines refuse to accept that statistical risk on standard passenger routes."
+    ],
+    [
+     "Dispatchers calculate every alternate path to keep divert times minimal."
+    ],
+    [
+     "Every mile flown around the plateau preserves a vital safety margin."
+    ],
+    [
+     "Modern aviation physics governs every single flight path across our globe."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "ETOPS",
+   "name": "The Twin Engine Math",
+   "payoff_hook": "SINGLE ENGINE",
+   "short_hook": "Flying on half your engines",
+   "fact": "ETOPS rules dictate exact time limits to reach safe diversion airports.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Twin-engine jets rely on complex ETOPS rules for route clearance."
+    ],
+    [
+     "If one engine explodes, the remaining fan must carry the load."
+    ],
+    [
+     "Single-engine service ceilings drop dramatically in thin, cold air."
+    ],
+    [
+     "A heavily loaded Boeing or Airbus cannot maintain altitude on one."
+    ],
+    [
+     "Attempting single-engine drift-down over Tibet guarantees an impact."
+    ],
+    [
+     "Regulatory bodies strictly forbid flight paths lacking adequate single-engine clearance."
+    ],
+    [
+     "Pilots practice engine-out scenarios constantly in hyper-realistic flight simulators."
+    ],
+    [
+     "Computer readouts confirm that mountain crossings push margins past zero."
+    ],
+    [
+     "The atmosphere simply lacks the density required for safe recovery."
+    ],
+    [
+     "Airlines defer to cold, hard physics over fuel-saving shortcuts."
+    ],
+    [
+     "Safety records prove that avoiding this airspace saves countless lives."
+    ],
+    [
+     "The price of avoidance is measured in extra jet fuel burned daily."
+    ],
+    [
+     "Yet passengers sleep peacefully while flying miles around the deadly roof."
+    ],
+    [
+     "Engineers designed these boundaries using decades of crash data analysis."
+    ],
+    [
+     "Understanding the sky reveals why certain invisible walls exist everywhere."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "RADAR",
+   "name": "Mapping The Void",
+   "payoff_hook": "RADAR BLINDNESS",
+   "short_hook": "How ground radar fails in mountains",
+   "fact": "Mountainous radar shadows leave large tracking gaps for air traffic controllers.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Radar coverage thins out drastically across remote Asian mountain ranges."
+    ],
+    [
+     "Rugged peaks block line-of-sight radio signals from ground stations."
+    ],
+    [
+     "Air traffic controllers experience frustrating tracking gaps on radar screens."
+    ],
+    [
+     "Satellite tracking helps bridge the void using modern ADS-B telemetry."
+    ],
+    [
+     "Yet communication delays still complicate rapid emergency response coordination."
+    ],
+    [
+     "Pilots flying near the border monitor weather anomalies with extreme caution."
+    ],
+    [
+     "Uncharted valley winds can push aircraft off course without warning."
+    ],
+    [
+     "Navigation systems must maintain absolute precision near forbidden airspace."
+    ],
+    [
+     "A single calculation error pushes a flight into the danger zone."
+    ],
+    [
+     "Airlines invest heavily in advanced route planning software algorithms."
+    ],
+    [
+     "Computers constantly optimize paths around geopolitical and physical boundaries."
+    ],
+    [
+     "Every commercial flight route tells a story of hidden engineering limits."
+    ],
+    [
+     "The sky looks empty, but invisible rules govern every single mile."
+    ],
+    [
+     "Next time you look out an airplane window, consider the terrain below."
+    ],
+    [
+     "Because nature still dictates where human machines dare to travel."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "FUTURE",
+   "name": "Routing Around The Roof",
+   "payoff_hook": "THE NEW PATH",
+   "short_hook": "How planes navigate the ceiling",
+   "fact": "Global air traffic management systems reroute over 50,000 flights annually around Tibet.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Global flight management systems orchestrate millions of safe miles yearly."
+    ],
+    [
+     "Airlines balance economic fuel costs against absolute passenger safety margins."
+    ],
+    [
+     "Avoiding the Tibetan Plateau remains a non-negotiable operational standard."
+    ],
+    [
+     "Engineering triumphs keep modern aviation the safest mode of travel."
+    ],
+    [
+     "Understanding our atmosphere exposes the fragile limits of human flight."
+    ],
+    [
+     "Pilots respect the invisible barriers drawn by altitude and terrain."
+    ],
+    [
+     "Technology bridges many gaps, but mountain physics remains undefeated."
+    ],
+    [
+     "The roof of the world will continue to guard its pristine skies."
+    ],
+    [
+     "Commercial jets will circle the fortress, respecting the lethal altitude."
+    ],
+    [
+     "Safe passages exist only where the earth drops away below us."
+    ],
+    [
+     "This delicate balance between thrust and gravity defines modern aviation."
+    ],
+    [
+     "Every successful journey relies on knowing when not to fly."
+    ],
+    [
+     "The sky is vast, but it demands absolute respect for planetary limits."
+    ],
+    [
+     "Our journey across extreme engineering frontiers continues right now."
+    ],
+    [
+     "Wait until you see what happens when an animal turns its weapons inward."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "Thin air and jagged peaks force every airliner to turn away."
+    ],
+    [
+     "Next, we crack open Why Venomous Snakes Don't Die When They Bite Themselves — and what is inside breaks the rules."
+    ]
+   ]
+  }
+ ]
+}
